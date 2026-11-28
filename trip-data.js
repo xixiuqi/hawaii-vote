@@ -87,7 +87,7 @@ window.TRIP = {
       price: "$870.16", status: "已订已付", maps: "Hilo Hawaii" },
     kvc: { name: "火山国家公园 · Crater Rim", en: "Kīlauea Visitor Center", island: "big", type: "sight", ll: [19.42958, -155.25706], wiki: "Hawaiʻi Volcanoes National Park", star: true,
       desc: "12/9 上午的起点。沿 Crater Rim 看基拉韦厄火山口。", price: "门票 $30/车",
-      links: [["NPS 行前须知", "https://www.nps.gov/havo/planyourvisit/index.htm"]], maps: "Kilauea Visitor Center" },
+      links: [["NPS 行前须知", "https://www.nps.gov/havo/planyourvisit/index.htm"], ["USGS Kīlauea 最新动态", "https://www.usgs.gov/volcanoes/kilauea"], ["山顶网络摄像头", "https://www.usgs.gov/volcanoes/kilauea/summit-webcams"], ["订喷发通知（VNS）", "https://volcanoes.usgs.gov/vns2/"]], maps: "Kilauea Visitor Center" },
     kiki: { name: "Kīlauea Iki", island: "big", type: "sight", ll: [19.41661, -155.24290], wiki: "Kīlauea Iki",
       desc: "从观景台往下看凝固的熔岩湖。", links: [["NPS 行前须知", "https://www.nps.gov/havo/planyourvisit/index.htm"]], maps: "Kilauea Iki Overlook" },
     thurston: { name: "Thurston 熔岩管", en: "Nāhuku", island: "big", type: "sight", ll: [19.41452, -155.23727],
@@ -206,9 +206,9 @@ window.TRIP = {
         { t: "约 4:45 PM", s: "koaap", x: "走 Saddle Road 直接开去 Hilo，不绕 Waimea" },
         { t: "约 7:15 PM", s: "hilo_stay", x: "到 Hilo Airbnb 入住，晚饭在 Hilo 吃" }
       ],
-      tips: ["已删：Sea Scooter 浮潜。白天浮潜只玩一次，下水组选了 12/12 大岛 Two Step（免费、珊瑚好）；这个上午只排可选的日出，其他人收拾行李。"],
+      tips: ["开喷预案：落地时如果正在喷，可以不走 Saddle Road，改走南边 11 号公路经过火山公园再到 Hilo（多开约 1 小时）。刚坐完飞机又开夜路，大家累就别去，后面几天还有机会。", "已删：Sea Scooter 浮潜。白天浮潜只玩一次，下水组选了 12/12 大岛 Two Step（免费、珊瑚好）；这个上午只排可选的日出，其他人收拾行李。"],
       route: [["koa", "iao", "ogg"], ["koaap", "hilo_stay"]],
-      optRoute: [["koa", "kam3", "koa"]],
+      optRoute: [["koaap", "kvc", "hilo_stay"], ["koa", "kam3", "koa"]],
       warn: ["早八晚八：落地后在 Kona 机场附近早点吃晚饭（约 5:00–5:45）再走，到 Hilo 大约 8 点多，进门就休息。", "Kona 机场到 Hilo 开车约 2.5 小时，后半程天黑。坐了飞机又开夜路，换人开、别赶。"],
       flight: { from: "ogg", to: "koaap", label: "AS1250 · 3:47–4:23 PM" } },
 
@@ -222,7 +222,7 @@ window.TRIP = {
         { t: "约 3:00 PM", s: "kazumura", x: "Kazumura 熔岩洞（在回 Hilo 的路上，电话约时间）" },
         { t: "约 5:30 PM", s: "hilo_stay", x: "回 Hilo" }
       ],
-      tips: ["火山喷发：Kīlauea 现在是一段一段地喷，每次喷泉一般不到 12 小时，两次之间通常隔两周以上（浦妮也提醒过）。12 月初看 USGS HVO 的下一次预报窗口；如果落在 12/9–12/12，12/11 自由日直接去火山公园看；也可以把火山这天和 12/10 对调。住 Hilo 到公园只要 45 分钟，喷的时候可以临时赶过去。", "只想看看火山口、不执着于看喷发，就按原计划走，不用改。", "Chain of Craters 公路下到海边往返约 2 小时，这天排不下了；想去的话放到 12/11 自由日，住 Hilo 到公园只要 45 分钟。", "熔岩洞改成 Kazumura：原来的 Kula Kai 在 Ocean View，从公园过去再回 Hilo 要多开约 4 小时。Kula Kai 留作备选。"],
+      tips: ["开喷预案：这天本来就在园里，最理想。正在喷或快喷了，就在园里多待、天黑后看红光，Punaluʻu 和熔岩洞砍掉。下风方向的观景点可能临时关闭，按园方指示走。", "只想看看火山口、不执着于看喷发，就按原计划走，不用改。", "Chain of Craters 公路下到海边往返约 2 小时，这天排不下了。", "熔岩洞改成 Kazumura：原来的 Kula Kai 在 Ocean View，从公园过去再回 Hilo 要多开约 4 小时。Kula Kai 留作备选。"],
       route: [["hilo_stay", "kvc", "kiki", "thurston", "punaluu", "kazumura", "hilo_stay"]] },
 
     { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo + Mauna Kea 日落星空", sub: "白天轻松逛 Hilo，傍晚上 Mauna Kea 游客中心",
@@ -237,7 +237,8 @@ window.TRIP = {
         { t: "约 7:00 PM", s: "mkvis", x: "下山（按早八晚八，不等到最黑；想多看银河的话晚半小时走）" },
         { t: "约 8:00 PM", s: "hilo_stay", x: "回 Hilo 休息" }
       ],
-      tips: ["游客中心海拔约 2,800 米（9,200 英尺），普通租车走普通路就能开到；租车合同不允许开过游客中心往山顶走。只到游客中心，不上山顶：山顶要四驱、必须是老司机。到了先歇 30 分钟，头疼恶心就早点下山；多喝水。", "晴天晚上约 6–10 点有免费公众观星，天气不好会临时取消，当天早上和傍晚各看一次状态。天黑后只有 0–5 °C，带厚外套。", "和茂宜 Haleakalā 不重复：那边看日落云海，这边看星空。", "火山喷发的话，优先用 12/11 自由日去看。"],
+      tips: ["开喷预案：住 Hilo 到公园 45 分钟。白天开喷就把 Hilo 这些地方都扔掉，直接去公园；傍晚才开喷的话，Mauna Kea 看星星和去看喷发二选一。", "游客中心海拔约 2,800 米（9,200 英尺），普通租车走普通路就能开到；租车合同不允许开过游客中心往山顶走。只到游客中心，不上山顶：山顶要四驱、必须是老司机。到了先歇 30 分钟，头疼恶心就早点下山；多喝水。", "晴天晚上约 6–10 点有免费公众观星，天气不好会临时取消，当天早上和傍晚各看一次状态。天黑后只有 0–5 °C，带厚外套。", "和茂宜 Haleakalā 不重复：那边看日落云海，这边看星空。", "火山喷发的话，优先用 12/11 自由日去看。"],
+      optRoute: [["hilo_stay", "kvc", "hilo_stay"]],
       route: [["hilo_stay", "akaka", "htbg", "suisan", "hilotown", "hilo_stay"], ["hilo_stay", "mkvis", "hilo_stay"]] },
 
     { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Kona 南边：Two Step 浮潜 + Puʻuhonua + 咖啡园", sub: "全体一起去，下水组浮潜、陆地组逛公园，下午咖啡园，晚饭前回 Hilo",
@@ -249,7 +250,8 @@ window.TRIP = {
         { t: "约 3:00 PM", s: "greenwell", x: "走 Saddle Road 回 Hilo" },
         { t: "约 5:15 PM", s: "hilo_stay", x: "回到 Hilo，晚饭后早点休息" }
       ],
-      tips: ["Two Step 没有救生员，进出水注意脚下的熔岩台阶；自带或在 Kona 租面镜脚蹼。Puʻuhonua 有洗手间，没有淋浴，带毛巾和干衣服。", "火山喷发：如果 HVO 的喷发窗口落在 12/11，这天和 12/10 对调，或者改去火山公园，Kona 南边挪到 12/13（顺路去机场）。"],
+      tips: ["开喷预案：这天离公园最远（Kona 南边开过去约 2 小时）。早上出发前看一眼 HVO：已经在喷或快喷了，就和 12/10 对调，或者直接去公园，Kona 南边挪到 12/13 去机场的路上。", "Two Step 没有救生员，进出水注意脚下的熔岩台阶；自带或在 Kona 租面镜脚蹼。Puʻuhonua 有洗手间，没有淋浴，带毛巾和干衣服。"],
+      optRoute: [["hilo_stay", "kvc", "hilo_stay"]],
       route: [["hilo_stay", "puho", "greenwell", "hilo_stay"]] },
 
     { id: "d8", date: "12/12", dow: "周六", island: "big", title: "Hilo 农夫市集 + Kona + 魔鬼鱼夜潜", sub: "早上逛 Hilo 周六大集，中午到 Kona，傍晚下水组看魔鬼鱼，陆地组接送",
@@ -264,8 +266,9 @@ window.TRIP = {
         { t: "约 8:00 PM", s: "manta", x: "陆地组回港口接下水组" },
         { t: "约 10:15 PM", s: "hilo_stay", x: "走 Saddle Road 回 Hilo，陆地组开车" }
       ],
-      tips: ["下水组：袁新蕊、sierra、Shiyi；陆地组：丹丹、Jie bao、刘钰晔，负责开车送和接。", "魔鬼鱼要提前订，订的时候说清楚几个人下水。开船前两个工作日下午 3 点后取消要付全款：12/12 周六的团，截止是 12/10 周四 3 PM。"],
+      tips: ["开喷预案：魔鬼鱼 12/10 下午 3 点后就不能免费取消，这天不改去 Kona。上午开喷就先去公园（45 分钟），看完从公园沿 11 号公路去 Kona（约 2 小时），傍晚 5:15 前到港口来得及；农夫市集不去了。", "下水组：袁新蕊、sierra、Shiyi；陆地组：丹丹、Jie bao、刘钰晔，负责开车送和接。", "魔鬼鱼要提前订，订的时候说清楚几个人下水。开船前两个工作日下午 3 点后取消要付全款：12/12 周六的团，截止是 12/10 周四 3 PM。"],
       warn: ["晚上从 Kona 开回 Hilo 约 2 小时，Saddle Road 全程天黑、山上有雾。下水的人会累，让陆地组的人开车。"],
+      optRoute: [["hilo_stay", "kvc", "kona"]],
       route: [["hilo_stay", "kona", "manta", "kona", "manta", "hilo_stay"]] },
 
     { id: "d9", date: "12/13", dow: "周日", island: "big", title: "Kahaluʻu 海龟 + 返程", sub: "8 点退房去 Kona，Kahaluʻu 看海龟，镇上午饭、逛逛，再去机场",
@@ -276,15 +279,17 @@ window.TRIP = {
         { t: "3:15–3:30 PM", fixed: true, s: "koaap", x: "到机场还车（不要卡 4:30 的预约时间）" },
         { t: "4:47 PM", fixed: true, s: "koaap", x: "AS404 起飞，11:59 PM 到 SFO" }
       ],
-      tips: ["行李整天在车里：放后备箱、盖好，停车时车里别留贵重东西。", "咖啡园和 Puʻuhonua 已经挪到 12/11，这天只开车去机场。"],
+      tips: ["开喷预案：最好的后手。正在喷或刚喷过，8 点从 Hilo 出发走南边：8:45–10:00 在火山公园，再沿 11 号公路去 Kona（约 2 小时），Kahaluʻu 就在这条路上，12 点多到 Kona 镇，3:15 还车来得及。", "行李整天在车里：放后备箱、盖好，停车时车里别留贵重东西。", "咖啡园和 Puʻuhonua 已经挪到 12/11，这天只开车去机场。"],
+      optRoute: [["hilo_stay", "kvc", "kahaluu"]],
       route: [["hilo_stay", "kahaluu", "kona", "koaap"]],
       flight: { from: "koaap", to: "SFO", label: "AS404 · 4:47–11:59 PM" } }
   ],
 
   changes: {
-    version: "2026-11-09",
-    by: "组织者改茂宜行程；下面也保留第 1 轮取舍的改动",
+    version: "2026-11-28",
+    by: "组织者：火山开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "按 11/28 HVO 第 58 次喷发预报，大岛每天加了「开喷预案」：12/9 在园里多待；12/10 扔掉 Hilo 直接去；12/11 出发前看 HVO 决定对不对调；12/12 先去公园再去 Kona；12/13 返程走南边经过公园。地图上虚线是开喷时的走法。", day: "d5" },
       { x: "加回 Road to Hana，改成环线：12/6 早上从南边走，先到 Kīpahulu 走 Pīpīwai Trail（大榕树、竹林、Waimoku Falls），下午 Hāna 小镇，傍晚走北边 Hāna Highway 回，路过 Hoʻokipa 看海龟。", day: "d2" },
       { x: "Haleakalā 日落云海从 12/6 挪到 12/7 下午：上午照样冲浪，午饭后全体上山。门票 12/6 在 Kīpahulu 买，3 天有效。", day: "d3" },
       { x: "Waiʻānapanapa 黑沙滩加回来做可选：就在 Hāna 旁边，回程顺路，要提前预约。", day: "d2" },
@@ -335,7 +340,9 @@ window.TRIP = {
     { date: "2026-12-01", x: "取消 Costco 茂宜套餐（全额退 $1,152.20）" },
     { date: "2026-12-04", x: "取消 Costco 大岛套餐（全额退 $1,839.16）" },
     { date: "2026-12-04", x: "Hilo Airbnb 把人数改成 6 人，或跟房东确认", stop: "hilo_stay" },
-    { date: "2026-12-01", x: "看 USGS HVO 的 Kīlauea 喷发预报窗口，决定 12/9 和 12/10 要不要对调" },
+    { date: "2026-11-29", x: "订 USGS 喷发通知（Volcano Notification Service，选 Kīlauea），开喷会马上收到邮件", stop: "kvc", urgent: true },
+    { date: "2026-12-04", x: "12/4–12/7 每晚看 HVO：如果第 58 次已经喷完，下一次至少两周后，大岛就按原计划走，不用留后手", stop: "kvc" },
+    { date: "2026-12-08", x: "到大岛后每晚 9 点看 HVO 更新和山顶网络摄像头，决定第二天按不按「开喷预案」走", stop: "kvc" },
     { date: "2026-12-04", x: "订 Kazumura 熔岩洞；12/7 冲浪、12/12 魔鬼鱼夜潜按参加人数订" },
     { date: "2026-12-10", x: "Iruka 魔鬼鱼（如果订）：12/10 周四 3 PM 后取消要付全款", stop: "manta" }
   ],
@@ -358,6 +365,7 @@ window.TRIP = {
   },
 
   notes: [
+    { hot: true, title: "火山喷发（第 58 次）", x: "11/28 HVO 预报：第 58 次喷发最可能在 12/4–12/14（Big Island Video News 转述为 12/4–12/12，放宽到 12/3–12/17），预警 ADVISORY / YELLOW，目前暂停、活动只在火山口里，公园正常开放。我们在大岛的每一天（12/8 晚到 12/13）都在窗口里。但每次喷泉一般不到 12 小时，两次之间至少隔两周，所以：12/4–12/8 白天就喷了，这趟就看不到喷发了，只看喷完的火山口和夜里的红光；12/8 晚到 12/13 上午之间喷，才看得到，粗算大概四成；更晚就赶不上。开喷前火山口一般先有几小时到一天的溢流和喷溅，每晚看一眼 HVO 更新和网络摄像头，基本能提前半天知道。每天怎么改，看各天的「开喷预案」。喷的时候下风方向会落火山渣和细玻璃丝，二氧化硫高的时候，有哮喘等呼吸道问题的人少待。" },
     { hot: true, title: "12/13 还车时间", x: "还车预约是 4:30 PM，飞机 4:47 PM 起飞，只隔 17 分钟。建议 3:30–4:00 就到机场还车再办登机，早还不扣钱。" },
     { title: "12/8 Kona 取车", x: "4:23 PM 落地，取车预约 4:30 PM。预约时间只是起始时间，车会留着，下飞机走到柜台晚一点没关系。" },
     { title: "Hilo Airbnb 人数", x: "房源上写的是 1 位客人，6 人入住需要把人数改成 6，或者跟房东确认。" },
