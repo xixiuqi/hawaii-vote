@@ -36,6 +36,7 @@ window.TRIP = {
       desc: "Paia 旁边的长沙滩，12/6 从 Hāna 回来时在 Hoʻokipa 旁边，时间够可以顺路停。", price: "免费", maps: "Baldwin Beach Park Paia" },
     joels: { name: "Joel's 餐车（Hāna）", island: "maui", type: "food", ll: [20.74863, -155.98676], desc: "12/6 午饭。招牌蒜香虾 + 照烧牛肉双拼，4.8★，周日 11:30–5 开。旁边同一片餐车区还有 Capt Sam's（laulau、kalua pork 等夏威夷传统菜）。", price: "$15–25/人", maps: "Joel's Plate Lunch Hana" },
     hanafarms: { name: "Hāna Farms 路边摊", island: "maui", type: "food", ll: [20.78211, -156.02046], desc: "回程顺路：香蕉面包、菠萝香蕉面包按片卖，柴火披萨；厨房周日开到 4:30。", maps: "Hana Farms Roadside Stand" },
+    onotep: { name: "Ono Teppanyaki & Seafood（Kahului）", island: "maui", type: "food", ll: [20.88830, -156.44789], desc: "铁板烧餐车，4.8★：铁板虾、牛排、扇贝、龙虾，招牌是牛排 + 金枪鱼 + 虾 + 扇贝拼盘。每天 11–8 点，不订位，户外座位，傍晚会排队。12/6 从 Hāna 回来正好路过 Kahului。", price: "$20–30/人", maps: "Ono Teppanyaki Seafood 591 Haleakala Hwy Kahului" },
     nalus: { name: "Nalu's South Shore Grill", island: "maui", type: "food", ll: [20.74935, -156.45692], desc: "12/6 晚饭。离住处 3 分钟，loco moco、Island Style Ribs，晚上有夏威夷现场音乐；不订位，每天开到 9 点。", price: "$20–30/人", maps: "Nalu's South Shore Grill Kihei" },
     temple: { name: "The Temple Kitchen + Bar（Hilo）", island: "big", type: "food", ll: [19.72601, -155.08822], desc: "12/8 晚饭的备选：ahi tacos、猪五花 poke，开到 11 点，能订位。", price: "$20–50/人", maps: "The Temple Kitchen Bar Hilo" },
     pineapples: { name: "Pineapples Island Fresh Cuisine（Hilo）", island: "big", type: "food", ll: [19.72276, -155.08613], desc: "12/8 晚饭。Hilo 市中心开放式餐厅，Hilo Local Plate、Poke Tower；周二到周日开到 9 点，建议订位（7 人）。", price: "$20–30/人", maps: "Pineapples Hilo Keawe St" },
@@ -190,7 +191,8 @@ window.TRIP = {
         { t: "约 2:20 PM", s: "hanafarms", x: "Hāna Farms 路边摊：买香蕉面包当路上的零食", opt: true },
         { t: "约 2:30 PM", s: "hana", x: "走北边 Hāna Highway 回，也就是常说的 Road to Hana 反着开；下午这边车少" },
         { t: "约 5:15 PM", s: "hookipa", x: "Hoʻokipa 短停，傍晚常有海龟上岸" },
-        { t: "约 6:30 PM", s: "nalus", x: "晚饭 Nalu's South Shore Grill：离住处 3 分钟，loco moco、烤排骨，有夏威夷现场音乐，不用订位" }
+        { t: "约 6:00 PM", s: "onotep", x: "晚饭 Ono Teppanyaki（Kahului，回 Kihei 路上，8 点关门）：铁板牛排、虾、扇贝拼盘。来不及就回 Kihei 吃 Nalu's（开到 9 点）" },
+        { t: "约 7:15 PM", s: "koa", x: "回住处，早点睡（明早 7:00 冲浪）" }
       ],
       tips: ["为什么这样走：早上南边几乎没车，先到 Kīpahulu 好停车、步道人少；Road to Hana 的车流都是上午进 Hāna，我们下午反方向出来正好错开。", "租车：茂宜是 Alamo，合同允许开铺装公路和「合适的平整道路」；南边这条现在几乎全铺装，只有很短一段碎石路。前一晚看天气，下大雨碎石段会有泥坑，就改成北边进出。", "步道又泥又滑：穿防滑鞋，带雨衣、驱蚊、水和零食；瀑布下面不要下水。", "Hāna 和南边路上基本没有加油站，出发前加满。"],
       warn: ["全天开车约 5.5 小时（Kihei 到 Kīpahulu 约 2.5 小时，Hāna 回 Kihei 约 2.5–3 小时），两边都是窄路、盲弯和单车道桥。浦妮说过不适合新手司机：让老司机开，中途换人。"],
