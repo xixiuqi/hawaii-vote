@@ -190,7 +190,7 @@ window.TRIP = {
         { t: "", s: "hamoa", x: "可选：Hamoa Beach（不用预约）。只有时间比计划早才去，否则跳过", opt: true },
         { t: "约 2:15 PM", s: "joels", x: "Hāna 午饭：Joel's 蒜香虾 + 照烧牛肉双拼（开到 5 点）；想吃夏威夷传统菜就去旁边 Capt Sam's。点完尽快吃" },
         { t: "最晚 3:00 PM", s: "hana", x: "从 Hāna 出发，走北边 Hāna Highway 回（Road to Hana 反着开）。窄路和单车道桥要趁天亮开完" },
-        { t: "约 3:10 PM", s: "hanafarms", x: "Hāna Farms 路边摊买香蕉面包，路上吃（5 分钟，赶就跳过）", opt: true },
+        { t: "约 3:10 PM", s: "hanafarms", x: "Hāna Farms 路边摊买香蕉面包，路上吃（周日开到 5 点）。路过 Keʻanae 的 Aunty Sandy's 周日不开、平时 2:30 就关，今天只能在这家买", opt: true },
         { t: "约 5:15 PM", s: "hookipa", x: "Hoʻokipa 短停看海龟，5:45 日落" },
         { t: "约 6:00 PM", s: "onotep", x: "晚饭 Ono Teppanyaki（Kahului，回 Kihei 路上，8 点关门）：铁板牛排、虾、扇贝拼盘。7 点后才到就改回 Kihei 吃 Nalu's（开到 9 点）" },
         { t: "约 7:15 PM", s: "koa", x: "回住处，早点睡（明早 7:00 冲浪）" }
