@@ -35,6 +35,7 @@ window.TRIP = {
     baldwin: { name: "Baldwin Beach", island: "maui", type: "sight", ll: [20.91331, -156.39238],
       desc: "Paia 旁边的长沙滩，12/6 从 Hāna 回来时在 Hoʻokipa 旁边，时间够可以顺路停。", price: "免费", maps: "Baldwin Beach Park Paia" },
     joels: { name: "Joel's 餐车（Hāna）", island: "maui", type: "food", ll: [20.74863, -155.98676], desc: "12/6 午饭。招牌蒜香虾 + 照烧牛肉双拼，4.8★，周日 11:30–5 开。旁边同一片餐车区还有 Capt Sam's（laulau、kalua pork 等夏威夷传统菜）。", price: "$15–25/人", maps: "Joel's Plate Lunch Hana" },
+    auntysandy: { name: "Aunty Sandy's Banana Bread（Keʻanae）", island: "maui", type: "food", ll: [20.86316, -156.14726], desc: "Road to Hana 上最有名的香蕉面包，4.7★，在 Keʻanae 半岛。周一到周六 8:30–2:30，周日不开；常常卖完，早去。还有 kalua pork 三明治、果昔。没有厕所和座位。", price: "$10–20", maps: "Aunty Sandy's Banana Bread Keanae" },
     hanafarms: { name: "Hāna Farms 路边摊", island: "maui", type: "food", ll: [20.78211, -156.02046], desc: "回程顺路：香蕉面包、菠萝香蕉面包按片卖，柴火披萨；厨房周日开到 4:30。", maps: "Hana Farms Roadside Stand" },
     onotep: { name: "Ono Teppanyaki & Seafood（Kahului）", island: "maui", type: "food", ll: [20.88830, -156.44789], desc: "铁板烧餐车，4.8★：铁板虾、牛排、扇贝、龙虾，招牌是牛排 + 金枪鱼 + 虾 + 扇贝拼盘。每天 11–8 点，不订位，户外座位，傍晚会排队。12/6 从 Hāna 回来正好路过 Kahului。", price: "$20–30/人", maps: "Ono Teppanyaki Seafood 591 Haleakala Hwy Kahului" },
     nalus: { name: "Nalu's South Shore Grill", island: "maui", type: "food", ll: [20.74935, -156.45692], desc: "12/6 晚饭。离住处 3 分钟，loco moco、Island Style Ribs，晚上有夏威夷现场音乐；不订位，每天开到 9 点。", price: "$20–30/人", maps: "Nalu's South Shore Grill Kihei" },
@@ -221,7 +222,9 @@ window.TRIP = {
 
     { id: "d4", date: "12/8", dow: "周二", island: "both", title: "茂宜 → 大岛",
       items: [
-        { t: "6:50 AM", s: "kam3", x: "可选：Kam III 看日出（10 分钟车程），想看的去，其他人吃早饭、收拾行李", opt: true },
+        { t: "7:00 AM", s: "koa", x: "出发去 Keʻanae（约 1.5 小时）。行李前一晚收好，早饭车上吃；路上看 Haleakalā 那边的日出" },
+        { t: "8:30 AM", s: "auntysandy", x: "Aunty Sandy's 一开门就买香蕉面包（周二营业，8:30–2:30），顺便看一眼 Keʻanae 半岛海岸，15 分钟" },
+        { t: "约 8:45 AM", s: "auntysandy", x: "原路回 Kihei（约 1.5 小时）" },
         { t: "10:30 AM", s: "koa", x: "退房出发" },
         { t: "11:00 AM–12:30 PM", s: "iao", x: "ʻĪao Valley（去机场途中）" },
         { t: "12:45 PM", s: "tinroof", x: "午饭再来一次 Tin Roof（外带，没有座位）：Fat Chow Funn、Dry Mein、蒜香虾" },
@@ -232,7 +235,7 @@ window.TRIP = {
         { t: "约 7:15 PM", s: "hilo_stay", x: "到 Hilo Airbnb 入住" },
         { t: "约 7:45 PM", s: "pineapples", x: "晚饭 Pineapples（Hilo 市中心，开到 9 点，先订 7:45 的位）；晚了就去 The Temple Kitchen + Bar（开到 11 点）" }
       ],
-      tips: ["开喷预案：落地时如果正在喷，可以不走 Saddle Road，改走南边 11 号公路经过火山公园再到 Hilo（多开约 1.5 小时，到 Hilo 总共约 4 小时）。刚坐完飞机又开夜路，大家累就别去，后面几天还有机会。", "已删：Sea Scooter 浮潜。白天浮潜只玩一次，下水组选了 12/12 大岛 Two Step（免费、珊瑚好）；这个上午只排可选的日出，其他人收拾行李。"],
+      tips: ["Aunty Sandy's 这一趟专门放在退房前，后面的安排一点不动：7:00 出发，10:15 左右回到住处。前一晚把行李收好；保险起见，提前问房东能不能 11 点退房。路上要是耽误了，就直接带着行李去 ʻĪao，不回住处。", "开喷预案：落地时如果正在喷，可以不走 Saddle Road，改走南边 11 号公路经过火山公园再到 Hilo（多开约 1.5 小时，到 Hilo 总共约 4 小时）。刚坐完飞机又开夜路，大家累就别去，后面几天还有机会。", "已删：Sea Scooter 浮潜。白天浮潜只玩一次，下水组选了 12/12 大岛 Two Step（免费、珊瑚好）；这个上午只排可选的日出，其他人收拾行李。"],
       route: [["koa", "iao", "ogg"], ["koaap", "hilo_stay"]],
       optRoute: [["koaap", "kvc", "hilo_stay"], ["koa", "kam3", "koa"]],
       warn: ["早八晚八：落地后在 Kona 机场附近早点吃晚饭（约 5:00–5:45）再走，到 Hilo 大约 8 点多，进门就休息。", "Kona 机场到 Hilo 开车约 2.5 小时，后半程天黑。坐了飞机又开夜路，换人开、别赶。"],
@@ -322,6 +325,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/8 早上加 Aunty Sandy's 香蕉面包（周日不开，所以没放在 12/6）：7:00 出发，8:30 开门就买，10:15 回住处退房，后面 ʻĪao、Tin Roof、还车、航班都不变。可选的 Kam III 日出取消。", day: "d4" },
       { x: "12/6 实际 7:45 出发，全天往后推：10:15 到 Kīpahulu，步道 10:25–1:25，2:15 Hāna 午饭，最晚 3 点从 Hāna 往回开；Hamoa Beach、Hāna Farms 只在时间够时去；晚饭改成回程路上 Kahului 的 Ono Teppanyaki。", day: "d2" },
       { x: "12/6 Waiʻānapanapa 黑沙滩没约上，不去了；换成去 Hāna 路上的 Wailua Falls 和 Hamoa Beach（不用预约）。黑沙滩和海龟 12/9 在大岛 Punaluʻu 看。", day: "d2" },
       { x: "12/5 晚饭的烤鱼偏柴，所以把之后每一顿都重新挑了一遍：口味重、本地人常去、做得用心的小店优先，每家都核对过那天开门和关门时间，写进了当天行程。", day: "d2" },
