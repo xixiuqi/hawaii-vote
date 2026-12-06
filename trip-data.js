@@ -72,6 +72,10 @@ window.TRIP = {
     pipiwai: { name: "Pīpīwai Trail：大榕树 + 竹林 + Waimoku Falls", en: "Pīpīwai Trail", island: "maui", type: "sight", ll: [20.67400, -156.05900], approx: true, wiki: "Waimoku Falls", star: true,
       desc: "来回约 4 英里（6.4 公里），爬升约 240 米，留 3 小时。约半英里先到大榕树 banyan tree，再过 Makahiku 瀑布观景点、竹林栈道，终点是约 120 米高的 Waimoku Falls。泥、滑，穿防滑鞋，带雨衣、驱蚊；瀑布下面不要下水，会有落石和山洪。",
       price: "含在 $30/车门票里", links: [["Shaka Guide 攻略", "https://www.shakaguide.com/article/pipiwai-trail-waimoku-falls-travel-guide"]], maps: "Pipiwai Trail" },
+    wailuaf: { name: "Wailua Falls（路边瀑布）", island: "maui", type: "sight", ll: [20.69800, -156.04300], approx: true, wiki: "Wailua Falls (Maui)",
+      desc: "Kīpahulu 往 Hāna 方向路边就能看到的瀑布，下车拍照 10 分钟。路边车位很少，别停在桥上。", maps: "Wailua Falls Hana Highway" },
+    hamoa: { name: "Hamoa Beach", island: "maui", type: "sight", ll: [20.72080, -155.98580], approx: true, wiki: "Hāna, Hawaii",
+      desc: "Hāna 南边的弯月形沙滩，被叫作茂宜最美的海滩之一，不用预约。浪大时别下水。", maps: "Hamoa Beach Hana" },
     hana: { name: "Hāna 小镇", island: "maui", type: "town", ll: [20.75760, -155.98870], wiki: "Hāna, Hawaii",
       desc: "Hāna Bay、Hasegawa 杂货店，吃午饭歇脚。加油站少，出发前在 Kihei 加满。",
       links: [["Road to Hana 攻略", "https://thehawaiivacationguide.com/road-to-hana-guide/"]], maps: "Hana Bay Maui" },
@@ -182,7 +186,7 @@ window.TRIP = {
         { t: "9:00 AM–12:00 PM", s: "pipiwai", x: "Pīpīwai Trail：大榕树 → 竹林 → Waimoku Falls，来回约 4 英里、3 小时" },
         { t: "约 12:00 PM", s: "kipahulu", x: "ʻOheʻo 七池走一小圈（不能下水），20 分钟" },
         { t: "约 12:45 PM", s: "joels", x: "Hāna 午饭：Joel's 蒜香虾 + 照烧牛肉双拼；想吃夏威夷传统菜就去旁边 Capt Sam's（laulau、kalua pork）。然后 Hāna Bay 走走" },
-        { t: "约 2:00 PM", s: "waian", x: "可选：Waiʻānapanapa 黑沙滩（要提前预约时段）", opt: true },
+        { t: "", s: "wailuaf", x: "去 Hāna 路上顺路：Wailua Falls 路边瀑布、Hamoa Beach（不用预约，代替没约上的 Waiʻānapanapa 黑沙滩）", opt: true },
         { t: "约 2:20 PM", s: "hanafarms", x: "Hāna Farms 路边摊：买香蕉面包当路上的零食", opt: true },
         { t: "约 2:30 PM", s: "hana", x: "走北边 Hāna Highway 回，也就是常说的 Road to Hana 反着开；下午这边车少" },
         { t: "约 5:15 PM", s: "hookipa", x: "Hoʻokipa 短停，傍晚常有海龟上岸" },
@@ -191,7 +195,7 @@ window.TRIP = {
       tips: ["为什么这样走：早上南边几乎没车，先到 Kīpahulu 好停车、步道人少；Road to Hana 的车流都是上午进 Hāna，我们下午反方向出来正好错开。", "租车：茂宜是 Alamo，合同允许开铺装公路和「合适的平整道路」；南边这条现在几乎全铺装，只有很短一段碎石路。前一晚看天气，下大雨碎石段会有泥坑，就改成北边进出。", "步道又泥又滑：穿防滑鞋，带雨衣、驱蚊、水和零食；瀑布下面不要下水。", "Hāna 和南边路上基本没有加油站，出发前加满。"],
       warn: ["全天开车约 5.5 小时（Kihei 到 Kīpahulu 约 2.5 小时，Hāna 回 Kihei 约 2.5–3 小时），两边都是窄路、盲弯和单车道桥。浦妮说过不适合新手司机：让老司机开，中途换人。"],
       route: [["koa", "kaupo", "kipahulu", "hana", "hookipa", "koa"]],
-      optRoute: [["hana", "waian"]] },
+      optRoute: [["kipahulu", "wailuaf", "hamoa", "hana"]] },
 
     { id: "d3", date: "12/7", dow: "周一", island: "maui", title: "上午冲浪，下午 Haleakalā 日落云海", sub: "早上冲浪组上课，其他人海边散步；午饭后全体上山",
       items: [
@@ -315,6 +319,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/6 Waiʻānapanapa 黑沙滩没约上，不去了；换成去 Hāna 路上的 Wailua Falls 和 Hamoa Beach（不用预约）。黑沙滩和海龟 12/9 在大岛 Punaluʻu 看。", day: "d2" },
       { x: "12/5 晚饭的烤鱼偏柴，所以把之后每一顿都重新挑了一遍：口味重、本地人常去、做得用心的小店优先，每家都核对过那天开门和关门时间，写进了当天行程。", day: "d2" },
       { x: "按 12/4 HVO 预报（最可能 12/9–12/10 开喷）：12/10 晚上改去火山公园看夜景，Mauna Kea 日落星空挪到 12/11 从 Kona 回来的路上（Saddle Road 本来就经过）。12/9 晚上如果开喷，可以再回公园。", day: "d6" },
       { x: "按 11/28 HVO 第 58 次喷发预报，大岛每天加了「开喷预案」：12/9 在园里多待；12/10 扔掉 Hilo 直接去；12/11 出发前看 HVO 决定对不对调；12/12 先去公园再去 Kona；12/13 返程走南边经过公园。地图上虚线是开喷时的走法。", day: "d5" },
