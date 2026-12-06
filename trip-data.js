@@ -193,7 +193,7 @@ window.TRIP = {
         { t: "约 3:10 PM", s: "hanafarms", x: "Hāna Farms 路边摊买香蕉面包，路上吃（周日开到 5 点）。路过 Keʻanae 的 Aunty Sandy's 周日不开、平时 2:30 就关，今天只能在这家买", opt: true },
         { t: "约 5:15 PM", s: "hookipa", x: "Hoʻokipa 短停看海龟，5:45 日落" },
         { t: "约 6:00 PM", s: "onotep", x: "晚饭 Ono Teppanyaki（Kahului，回 Kihei 路上，8 点关门）：铁板牛排、虾、扇贝拼盘。7 点后才到就改回 Kihei 吃 Nalu's（开到 9 点）" },
-        { t: "约 7:15 PM", s: "koa", x: "回住处，早点睡（明早 7:00 冲浪）" }
+        { t: "约 7:15 PM", s: "koa", x: "回住处，早点睡（明早 7:30 冲浪）" }
       ],
       tips: ["为什么这样走：早上南边几乎没车，先到 Kīpahulu 好停车、步道人少；Road to Hana 的车流都是上午进 Hāna，我们下午反方向出来正好错开。", "租车：茂宜是 Alamo，合同允许开铺装公路和「合适的平整道路」；南边这条现在几乎全铺装，只有很短一段碎石路。前一晚看天气，下大雨碎石段会有泥坑，就改成北边进出。", "步道又泥又滑：穿防滑鞋，带雨衣、驱蚊、水和零食；瀑布下面不要下水。", "Hāna 和南边路上基本没有加油站，出发前加满。"],
       warn: ["全天开车约 5.5 小时（Kihei 到 Kīpahulu 约 2.5 小时，Hāna 回 Kihei 约 2.5–3 小时），两边都是窄路、盲弯和单车道桥。浦妮说过不适合新手司机：让老司机开，中途换人。"],
@@ -202,7 +202,8 @@ window.TRIP = {
 
     { id: "d3", date: "12/7", dow: "周一", island: "maui", title: "上午冲浪，下午 Haleakalā 日落云海", sub: "早上冲浪组上课，其他人海边散步；午饭后全体上山",
       items: [
-        { t: "7:00–9:30 AM", s: "kalama", x: "冲浪组：冲浪课（夏威夷后花园同事：茂宜冲浪很好）", opt: true },
+        { t: "7:05 AM", s: "koa", x: "送冲浪组去集合点（2021 S Kihei Rd，5 分钟），提前 15 分钟到" },
+        { t: "7:30–9:30 AM", fixed: true, s: "kalama", x: "冲浪组：Maui Waveriders 半私人冲浪课，4 人，已订已付（夏威夷后花园同事：茂宜冲浪很好）" },
         { t: "上午", s: "kam3", x: "其他人 Kihei 海边散步、吃早饭" },
         { t: "12:00 PM", s: "koa", x: "回住处午饭，带上干粮、水和厚衣服" },
         { t: "1:30 PM", s: "koa", x: "出发上山（公园建议日落前 3 小时到门口，满了会被劝返）" },
@@ -214,7 +215,7 @@ window.TRIP = {
         { t: "5:45 PM", fixed: true, s: "summit", x: "山顶日落 + 云海，然后跟着车队慢慢下山" },
         { t: "约 8:15 PM", s: "monkeypod", x: "晚饭 Monkeypod Kitchen（Wailea，开到 10 点）：kalua pork 菠萝披萨、poke tacos、招牌 Mai Tai。7 个人提前订位" }
       ],
-      tips: ["分头：冲浪组（袁新蕊、sierra、Shiyi、刘钰晔，4 人）7:00 上课，集合点离住处 5 分钟，送过去后车留给其他人，9:30 再去接。", "山路弯很多，不适合新手司机，开慢点、开小心（浦妮）。看日落比看日出好开：上山时天还亮，下山有很多车跟着走。", "门票用 12/6 在 Kīpahulu 买的那张（3 天有效）。山顶天黑后很冷，带保暖衣服。"],
+      tips: ["分头：冲浪组（袁新蕊、sierra、Shiyi、刘钰晔，4 人）7:30 上课（已订），集合点离住处 5 分钟，送过去后车留给其他人，9:30 再去接。", "山路弯很多，不适合新手司机，开慢点、开小心（浦妮）。看日落比看日出好开：上山时天还亮，下山有很多车跟着走。", "门票用 12/6 在 Kīpahulu 买的那张（3 天有效）。山顶天黑后很冷，带保暖衣服。"],
       warn: ["12/6 早出、12/7 晚归，两个长天连着。12/8 上午不排事，慢慢收拾。"],
       route: [["koa", "hosmer", "leleiwi", "kalahaku", "summit", "koa"]],
       optRoute: [["koa", "kalama"]] },
@@ -357,7 +358,7 @@ window.TRIP = {
   bookingNote: "租车是 Costco Travel「先订后付」报价，到店付款以实际为准。两个 Costco 套餐取消后共退回 $2,991.36。",
 
   activities: [
-    { name: "Maui Waveriders 冲浪课", price: "半私人 $109.95/人；私人 $157.07/人（2 小时）", when: "12/7 早上，约 3 人", state: "未订", stop: "kalama" },
+    { name: "Maui Waveriders 冲浪课", price: "半私人 $109.95/人；私人 $157.07/人（2 小时）", when: "12/7 7:30–9:30 AM，4 人半私人", state: "已订已付 $473.47", stop: "kalama" },
     { name: "Two Step 浮潜（下水组）", price: "免费（自带或租面镜脚蹼）", when: "12/11 上午 10:30–12:30", state: "不用预约", stop: "puho" },
     { name: "Kazumura 熔岩洞（替代 Kula Kai）", price: "$60 现金 / $65 刷卡", when: "12/9 下午，回 Hilo 路上", state: "未订", stop: "kazumura" },
     { name: "Iruka 魔鬼鱼夜潜（可选，跟冲浪一样）", price: "约 $125/人下水；不下水的可以 ride-along 上船看", when: "12/12 傍晚 5:30 Honokōhau 港签到，2–2.5 小时", state: "未订", stop: "manta" },
@@ -380,7 +381,7 @@ window.TRIP = {
     { date: "2026-11-29", x: "订 USGS 喷发通知（Volcano Notification Service，选 Kīlauea），开喷会马上收到邮件", stop: "kvc", urgent: true },
     { date: "2026-12-04", x: "12/4–12/7 每晚看 HVO：如果第 58 次已经喷完，下一次至少两周后，大岛就按原计划走，不用留后手", stop: "kvc" },
     { date: "2026-12-08", x: "到大岛后每晚 9 点看 HVO 更新和山顶网络摄像头，决定第二天按不按「开喷预案」走", stop: "kvc" },
-    { date: "2026-12-04", x: "订 Kazumura 熔岩洞；12/7 冲浪、12/12 魔鬼鱼夜潜按参加人数订" },
+    { date: "2026-12-04", x: "订 Kazumura 熔岩洞；12/7 冲浪（已订）、12/12 魔鬼鱼夜潜按参加人数订" },
     { date: "2026-12-10", x: "Iruka 魔鬼鱼（如果订）：12/10 周四 3 PM 后取消要付全款", stop: "manta" }
   ],
 
