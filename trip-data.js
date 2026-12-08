@@ -21,6 +21,7 @@ window.TRIP = {
       desc: "12/5 午餐，大家都说好吃。12/8 去机场前再来一次：Fat Chow Funn、Dry Mein、蒜香虾、辣鸡三明治。周二到周六 10–8 点，没有座位，外带。", maps: "Tin Roof Maui 360 Papa Pl Kahului" },
     kepaniwai: { name: "Kepaniwai Park & Heritage Gardens", island: "maui", type: "sight", ll: [20.88301, -156.53489], wiki: "Kepaniwai Park", desc: "进 ʻĪao 前最后一站，免费，每天 7:00–5:30。各族群的传统园林和亭子（中国、日本、葡萄牙等），还有孙中山铜像，旁边有小溪。12 月部分被风暴损坏的亭子在拆除、围挡。", maps: "Kepaniwai Park 870 Iao Valley Rd" },
     kanaha: { name: "Kanahā Beach Park", island: "maui", type: "sight", ll: [20.89970, -156.44059], desc: "离机场 5 分钟的海滩公园，大草坪、树荫、洗手间和冲脚淋浴，能看风筝冲浪。每天 7–8 点。停车场砸窗多：车停在看得见的地方，留一个人看车。", maps: "Kanaha Beach Park Kahului" },
+    ktahilo: { name: "KTA Super Stores（Puainako，Hilo）", island: "big", type: "food", ll: [19.69424, -155.06688], desc: "Saddle Road 进 Hilo 就在路边的本地大超市，每天开到 10 点。亚洲货多（酱油、米、豆腐、面条）、本地蔬菜和鱼肉，还有大熟食吧。要中式调料可以先去 5 分钟外的 Kilauea Market（周一到周六开到 8 点）。", maps: "KTA Super Stores Puainako Hilo" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
     koa: { name: "Koa Resort（茂宜住处）", island: "maui", type: "stay", ll: [20.76157, -156.45786], wiki: "Kihei, Hawaii",
@@ -231,10 +232,11 @@ window.TRIP = {
         { t: "12:55 PM", s: "costco", x: "Costco 加油站加满油" },
         { t: "约 1:10 PM", fixed: true, s: "ogg", x: "Kahului 还车（最晚 1:30），在还车处重新装箱，坐电车去航站楼，值机后吃饭" },
         { t: "3:47 PM", fixed: true, s: "ogg", x: "AS1250 飞往 Kona，4:23 PM 落地" },
-        { t: "4:30 PM", fixed: true, s: "koaap", x: "Kona 取车（Budget Mini Van）" },
-        { t: "约 4:45 PM", s: "koaap", x: "走 Saddle Road 直接开去 Hilo，不绕 Waimea" },
-        { t: "约 7:15 PM", s: "hilo_stay", x: "到 Hilo Airbnb 入住" },
-        { t: "约 7:45 PM", s: "pineapples", x: "晚饭 Pineapples（Hilo 市中心，开到 9 点，先订 7:45 的位）；晚了就去 The Temple Kitchen + Bar（开到 11 点）" }
+        { t: "4:30 PM", fixed: true, s: "koaap", x: "Kona 取车（Budget Mini Van），先在 Kona 加满油（Saddle Road 上没有加油站）" },
+        { t: "约 4:50 PM", s: "koaap", x: "走 Saddle Road 去 Hilo：后半段天黑、可能有雾，开雾灯、慢开，换人开" },
+        { t: "约 7:00 PM", s: "ktahilo", x: "KTA Puainako 买菜和酱油（30 分钟）；要中式调料先去 Kilauea Market（8 点关）" },
+        { t: "约 7:40 PM", s: "hilo_stay", x: "到 Hilo Airbnb 入住，自己做饭" },
+        { t: "", s: "pineapples", x: "今晚改成自己做饭；订了 Pineapples 的话记得取消", opt: true }
       ],
       tips: ["开喷预案：落地时如果正在喷，可以不走 Saddle Road，改走南边 11 号公路经过火山公园再到 Hilo（多开约 1.5 小时，到 Hilo 总共约 4 小时）。刚坐完飞机又开夜路，大家累就别去，后面几天还有机会。", "已删：Sea Scooter 浮潜。白天浮潜只玩一次，下水组选了 12/12 大岛 Two Step（免费、珊瑚好）；这个上午只排可选的日出，其他人收拾行李。"],
       route: [["koa", "iao", "ogg"], ["koaap", "hilo_stay"]],
