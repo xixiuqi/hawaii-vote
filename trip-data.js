@@ -19,6 +19,7 @@ window.TRIP = {
       desc: "茂宜主机场。12/5 落地后在这里取车，12/8 下午还车后飞大岛。", maps: "Kahului Airport" },
     tinroof: { name: "Tin Roof", island: "maui", type: "food", ll: [20.88503, -156.45372],
       desc: "12/5 午餐，大家都说好吃。12/8 去机场前再来一次：Fat Chow Funn、Dry Mein、蒜香虾、辣鸡三明治。周二到周六 10–8 点，没有座位，外带。", maps: "Tin Roof Maui 360 Papa Pl Kahului" },
+    kepaniwai: { name: "Kepaniwai Park & Heritage Gardens", island: "maui", type: "sight", ll: [20.88301, -156.53489], wiki: "Kepaniwai Park", desc: "进 ʻĪao 前最后一站，免费，每天 7:00–5:30。各族群的传统园林和亭子（中国、日本、葡萄牙等），还有孙中山铜像，旁边有小溪。12 月部分被风暴损坏的亭子在拆除、围挡。", maps: "Kepaniwai Park 870 Iao Valley Rd" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
     koa: { name: "Koa Resort（茂宜住处）", island: "maui", type: "stay", ll: [20.76157, -156.45786], wiki: "Kihei, Hawaii",
@@ -221,7 +222,8 @@ window.TRIP = {
     { id: "d4", date: "12/8", dow: "周二", island: "both", title: "茂宜 → 大岛",
       items: [
         { t: "9:30 AM", s: "koa", x: "实际 9:30 就退房出发了（比计划早 1 小时）" },
-        { t: "9:50–10:50 AM", s: "costco", x: "Costco：10 点开门，早上人最少；买完放后备箱。液体超过 100ml 要放托运" },
+        { t: "10:00–10:20 AM", s: "costco", x: "Costco：10 点开门，买 20 分钟；买完放后备箱。液体超过 100ml 要放托运" },
+        { t: "10:40–11:10 AM", s: "kepaniwai", x: "Kepaniwai 公园：免费的族群园林，有孙中山铜像，就在 ʻĪao 入口前 2 分钟。部分亭子在施工围挡；围得太多就直接去 ʻĪao 停车场等" },
         { t: "11:15 AM–12:15 PM", fixed: true, s: "iao", x: "ʻĪao Valley（已约 11:15–12:45 时段）：11:15 入园，12:15 离开。行李和购物袋放后备箱盖好，留一个人看车" },
         { t: "12:30 PM", s: "tinroof", x: "Tin Roof 取外带（离开 ʻĪao 时打电话点好）" },
         { t: "12:40 PM", s: "costco", x: "Costco 加油站加满油" },
