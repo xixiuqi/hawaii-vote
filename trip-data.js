@@ -220,12 +220,12 @@ window.TRIP = {
 
     { id: "d4", date: "12/8", dow: "周二", island: "both", title: "茂宜 → 大岛",
       items: [
-        { t: "6:50 AM", s: "kam3", x: "可选：Kam III 看日出（10 分钟车程），想看的去，其他人吃早饭、收拾行李", opt: true },
-        { t: "10:30 AM", s: "koa", x: "退房出发，直接去 ʻĪao（约 35 分钟）" },
-        { t: "11:10 AM–12:00 PM", fixed: true, s: "iao", x: "ʻĪao Valley（已约 11:15–12:45 时段，门票 $5/人 + 停车 $10，要提前在线买好）：看 ʻĪao Needle 走一圈，12:00 离开。行李放后备箱盖好，留一个人看车" },
-        { t: "12:15 PM", s: "tinroof", x: "午饭 Tin Roof 外带（没有座位）：离开 ʻĪao 时打电话点好，到了直接拿" },
-        { t: "12:30–1:05 PM", s: "costco", x: "Costco 买东西，限时 30 分钟；顺便在 Costco 加油站加满油再还车。液体超过 100ml 要放托运行李" },
-        { t: "1:30 PM", fixed: true, s: "ogg", x: "Kahului 还车（改成 1:30）" },
+        { t: "9:30 AM", s: "koa", x: "实际 9:30 就退房出发了（比计划早 1 小时）" },
+        { t: "9:50–10:50 AM", s: "costco", x: "Costco：10 点开门，早上人最少；买完放后备箱。液体超过 100ml 要放托运" },
+        { t: "11:15 AM–12:15 PM", fixed: true, s: "iao", x: "ʻĪao Valley（已约 11:15–12:45 时段）：11:15 入园，12:15 离开。行李和购物袋放后备箱盖好，留一个人看车" },
+        { t: "12:30 PM", s: "tinroof", x: "Tin Roof 取外带（离开 ʻĪao 时打电话点好）" },
+        { t: "12:40 PM", s: "costco", x: "Costco 加油站加满油" },
+        { t: "约 12:55 PM", fixed: true, s: "ogg", x: "Kahului 还车（最晚 1:30），在还车处重新装箱，坐电车去航站楼，值机后吃饭" },
         { t: "3:47 PM", fixed: true, s: "ogg", x: "AS1250 飞往 Kona，4:23 PM 落地" },
         { t: "4:30 PM", fixed: true, s: "koaap", x: "Kona 取车（Budget Mini Van）" },
         { t: "约 4:45 PM", s: "koaap", x: "走 Saddle Road 直接开去 Hilo，不绕 Waimea" },
@@ -322,6 +322,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/8 实际 9:30 出发：先去 Costco（10 点开门人少），11:15 进 ʻĪao，12:30 Tin Roof，加油后 12:55 还车。独立 agent 复核过，之前那个午饭后去 Costco 的方案作废。", day: "d4" },
       { x: "12/8 加 Costco：路线改成 ʻĪao → Tin Roof → Costco（就在机场旁边，限时 30 分钟、顺便加油）→ 1:30 还车。这个顺序是请独立 agent 复核后定的：一路往机场方向走，不走回头路，买的东西也不会留在 ʻĪao 的停车场。", day: "d4" },
       { x: "12/8 还车改成 1:30：ʻĪao 约了 11:15–12:45 时段，12:10 离开，12:30 Tin Roof 拿外带，1:30 还车。", day: "d4" },
       { x: "12/6 南边的路封了，没去成 Kīpahulu 和 Hāna：改成中午 Ulupalakua 吃汉堡、Kēōkea 孙中山公园，下午回住处休息，傍晚 Hoʻokipa 看海龟，晚饭照旧 Ono Teppanyaki。Haleakalā 还是 12/7（12/6 山上下雨的概率更高）。", day: "d2" },
