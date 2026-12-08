@@ -221,10 +221,10 @@ window.TRIP = {
     { id: "d4", date: "12/8", dow: "周二", island: "both", title: "茂宜 → 大岛",
       items: [
         { t: "6:50 AM", s: "kam3", x: "可选：Kam III 看日出（10 分钟车程），想看的去，其他人吃早饭、收拾行李", opt: true },
-        { t: "10:30 AM", s: "koa", x: "退房出发" },
-        { t: "11:00 AM–12:30 PM", s: "iao", x: "ʻĪao Valley（去机场途中）" },
-        { t: "12:45 PM", s: "tinroof", x: "午饭再来一次 Tin Roof（外带，没有座位）：Fat Chow Funn、Dry Mein、蒜香虾" },
-        { t: "2:00 PM", fixed: true, s: "ogg", x: "Kahului 还车" },
+        { t: "10:30 AM", s: "koa", x: "退房出发，直接去 ʻĪao（约 35 分钟）" },
+        { t: "11:15 AM–12:10 PM", fixed: true, s: "iao", x: "ʻĪao Valley（已约 11:15–12:45 时段，门票 $5/人 + 停车 $10）：看 ʻĪao Needle 走一圈，最晚 12:10 离开" },
+        { t: "12:30 PM", s: "tinroof", x: "午饭 Tin Roof 外带（没有座位）：从 ʻĪao 出发前先打电话点好，到了直接拿；排队太长就跳过，去机场附近吃" },
+        { t: "1:30 PM", fixed: true, s: "ogg", x: "Kahului 还车（改成 1:30）" },
         { t: "3:47 PM", fixed: true, s: "ogg", x: "AS1250 飞往 Kona，4:23 PM 落地" },
         { t: "4:30 PM", fixed: true, s: "koaap", x: "Kona 取车（Budget Mini Van）" },
         { t: "约 4:45 PM", s: "koaap", x: "走 Saddle Road 直接开去 Hilo，不绕 Waimea" },
@@ -321,6 +321,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/8 还车改成 1:30：ʻĪao 约了 11:15–12:45 时段，12:10 离开，12:30 Tin Roof 拿外带，1:30 还车。", day: "d4" },
       { x: "12/6 南边的路封了，没去成 Kīpahulu 和 Hāna：改成中午 Ulupalakua 吃汉堡、Kēōkea 孙中山公园，下午回住处休息，傍晚 Hoʻokipa 看海龟，晚饭照旧 Ono Teppanyaki。Haleakalā 还是 12/7（12/6 山上下雨的概率更高）。", day: "d2" },
       { x: "12/6 实际 7:45 出发，全天往后推：10:15 到 Kīpahulu，步道 10:25–1:25，2:15 Hāna 午饭，最晚 3 点从 Hāna 往回开；Hamoa Beach、Hāna Farms 只在时间够时去；晚饭改成回程路上 Kahului 的 Ono Teppanyaki。", day: "d2" },
       { x: "12/6 Waiʻānapanapa 黑沙滩没约上，不去了；换成去 Hāna 路上的 Wailua Falls 和 Hamoa Beach（不用预约）。黑沙滩和海龟 12/9 在大岛 Punaluʻu 看。", day: "d2" },
