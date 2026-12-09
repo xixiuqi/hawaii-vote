@@ -22,6 +22,7 @@ window.TRIP = {
     kepaniwai: { name: "Kepaniwai Park & Heritage Gardens", island: "maui", type: "sight", ll: [20.88301, -156.53489], wiki: "Kepaniwai Park", desc: "进 ʻĪao 前最后一站，免费，每天 7:00–5:30。各族群的传统园林和亭子（中国、日本、葡萄牙等），还有孙中山铜像，旁边有小溪。12 月部分被风暴损坏的亭子在拆除、围挡。", maps: "Kepaniwai Park 870 Iao Valley Rd" },
     kanaha: { name: "Kanahā Beach Park", island: "maui", type: "sight", ll: [20.89970, -156.44059], desc: "离机场 5 分钟的海滩公园，大草坪、树荫、洗手间和冲脚淋浴，能看风筝冲浪。每天 7–8 点。停车场砸窗多：车停在看得见的地方，留一个人看车。", maps: "Kanaha Beach Park Kahului" },
     ktahilo: { name: "KTA Super Stores（Puainako，Hilo）", island: "big", type: "food", ll: [19.69424, -155.06688], desc: "Saddle Road 进 Hilo 就在路边的本地大超市，每天开到 10 点。亚洲货多（酱油、米、豆腐、面条）、本地蔬菜和鱼肉，还有大熟食吧。要中式调料可以先去 5 分钟外的 Kilauea Market（周一到周六开到 8 点）。", maps: "KTA Super Stores Puainako Hilo" },
+    berrybird: { name: "BerryBird Coffee", island: "big", type: "food", ll: [19.61380, -155.98115], desc: "Aliʻi Drive 海边的咖啡小摊，5★，有人说是大岛最好喝的咖啡。招牌 dirty coffee、香草拿铁。周二到周日 8:30–2:30，周一不开。", price: "$5–10", maps: "BerryBird Coffee 75-6129 Alii Dr Kailua-Kona" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
     koa: { name: "Koa Resort（茂宜住处）", island: "maui", type: "stay", ll: [20.76157, -156.45786], wiki: "Kihei, Hawaii",
@@ -297,7 +298,8 @@ window.TRIP = {
         { t: "8:00 AM", s: "hilotown", x: "Hilo 农夫市集（周六是大集）：水果、早饭、小吃" },
         { t: "约 10:00 AM", s: "hilo_stay", x: "全体出发去 Kona（约 2 小时），陆地组开车" },
         { t: "约 12:00 PM", s: "onoloa", x: "午饭 Island Ono Loa Grill（Aliʻi Drive）：kalua pork loco moco" },
-        { t: "下午", s: "kona", x: "Kona 镇（Aliʻi Drive）逛街、喝咖啡，下水组找地方歇一下" },
+        { t: "约 1:00 PM", s: "berrybird", x: "BerryBird Coffee 喝咖啡（Aliʻi Drive，离午饭的店 2 分钟，2:30 关门）：dirty coffee、香草拿铁" },
+        { t: "下午", s: "kona", x: "Kona 镇（Aliʻi Drive）逛街，下水组找地方歇一下" },
         { t: "4:00 PM", s: "brokedamouth", x: "早晚饭 Broke Da Mouth Grindz（4 点开门就去）：蒜香 furikake 炸鸡、蒜香虾。下水组别吃太撑" },
         { t: "5:15 PM", s: "manta", x: "陆地组把下水组送到 Honokōhau 港，5:30 签到看魔鬼鱼（浦妮：很好，不要删）" },
         { t: "5:45 PM", s: "kona", x: "陆地组：回 Kona 镇海边看日落" },
@@ -313,6 +315,7 @@ window.TRIP = {
       items: [
         { t: "8:00 AM", s: "hilo_stay", x: "退房出发，走 Saddle Road 去 Kona（约 2 小时）" },
         { t: "约 10:15–11:30 AM", s: "kahaluu", x: "Kahaluʻu 海滩看海龟（岸上看，返程日不下水）" },
+        { t: "", s: "berrybird", x: "12/12 没喝上的话：从 Kahaluʻu 去吃午饭的路上顺路买 BerryBird（周日开）", opt: true },
         { t: "约 12:00 PM", s: "tantes", x: "午饭 Tante's Local Grindz：牛尾 loco moco（周日 3 点关门）" },
         { t: "约 1:15 PM", s: "kona", x: "Kona 镇海边步道、买伴手礼" },
         { t: "3:15–3:30 PM", fixed: true, s: "koaap", x: "到机场还车（不要卡 4:30 的预约时间）" },
@@ -328,6 +331,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "加了 BerryBird Coffee：12/12 午饭后 1 点去（Aliʻi Drive，2:30 关门）；没喝上的话 12/13 从 Kahaluʻu 去吃午饭的路上顺路补。", day: "d8" },
       { x: "12/8 实际 9:30 出发：先去 Costco（10 点开门人少），11:15 进 ʻĪao，12:30 Tin Roof，加油后 12:55 还车。独立 agent 复核过，之前那个午饭后去 Costco 的方案作废。", day: "d4" },
       { x: "12/8 加 Costco：路线改成 ʻĪao → Tin Roof → Costco（就在机场旁边，限时 30 分钟、顺便加油）→ 1:30 还车。这个顺序是请独立 agent 复核后定的：一路往机场方向走，不走回头路，买的东西也不会留在 ʻĪao 的停车场。", day: "d4" },
       { x: "12/8 还车改成 1:30：ʻĪao 约了 11:15–12:45 时段，12:10 离开，12:30 Tin Roof 拿外带，1:30 还车。", day: "d4" },
