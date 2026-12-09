@@ -27,7 +27,7 @@ window.TRIP = {
     aliigardens: { name: "Aliʻi Gardens Marketplace", island: "big", type: "sight", ll: [19.61393, -155.98092], desc: "BerryBird Coffee 就在这个户外市集里：本地水果、花、手工艺品、熔岩糖、夏威夷豆松饼粉，还有鱼塔可摊。免费停车，有洗手间。营业时间去之前在地图上看一眼。", maps: "Alii Gardens Marketplace 75-6129 Alii Dr" },
     tknoodle: { name: "TK Noodle House（Kona）", island: "big", type: "food", ll: [19.63973, -155.99221], desc: "4.7★ 亚洲面馆，量大：牛尾河粉、香脆整条红鲷鱼、辣牛小排拉面、牛尾泡菜炒饭。午市 12–3，晚市 5–10:30。只收现金；柜台点餐，7 人可能要分桌。", price: "$20–30/人", maps: "TK Noodle House 75 Hanama Pl Kailua-Kona" },
     costcokona: { name: "Costco（Kona）", island: "big", type: "food", ll: [19.68495, -156.01643], desc: "大岛唯一一家 Costco，在机场和 Kona 镇之间，Hwy 19 旁边。周一到周五 10–8:30，加油站开到 10 点。", maps: "Costco 73-5600 Maiau St Kailua-Kona" },
-    therim: { name: "The Rim（Volcano House）", island: "big", type: "food", ll: [19.42856, -155.25837], desc: "公园里 Volcano House 酒店的餐厅，窗外就是火山口，天黑后边吃边看红光或喷泉。晚市 5–8:30，要订位。", price: "$20–60/人", maps: "The Rim Volcano House" },
+    therim: { name: "The Rim（Volcano House）", island: "big", type: "food", ll: [19.42856, -155.25837], desc: "公园里 Volcano House 酒店的餐厅，窗外就是火山口，天黑后边吃边看红光或喷泉。晚市 5–8:30，必须订位：(808) 930-6910。", price: "$20–60/人", maps: "The Rim Volcano House" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
     koa: { name: "Koa Resort（茂宜住处）", island: "maui", type: "stay", ll: [20.76157, -156.45786], wiki: "Kihei, Hawaii",
@@ -259,9 +259,9 @@ window.TRIP = {
         { t: "10:30–11:30 AM", s: "kiki", x: "Kīlauea Iki 观景台 + Thurston 熔岩管（都是短路）" },
         { t: "约 11:45 AM", s: "tuktuk", x: "Tuk Tuk Thai 外带午饭（Volcano 高尔夫球场那边，周三 11–6，最好带现金）" },
         { t: "12:45–1:45 PM", s: "punaluu", x: "去 Punaluʻu 黑沙滩看海龟，在海边吃午饭（离公园 55 分钟；喷泉一喷就是好几个小时，来得及赶回去）。离海龟 3 米以上；开喷时下风方向可能落火山渣，留意风向" },
-        { t: "约 3:30 PM", s: "kvc", x: "回到公园，在游客中心 / Volcano House 大堂歇脚，看展览" },
-        { t: "5:00 PM", s: "therim", x: "晚饭 The Rim（Volcano House，窗外就是火山口）：现在就打电话订 7 人桌，订不到就去 Volcano 村的 Kīlauea Lodge" },
-        { t: "5:45–7:00 PM", s: "uekahuna", x: "Kīlauea Overlook / Uēkahuna 看日落和火山口夜光；开喷后停车场很快满，提前占好位置；满了就停 Uēkahuna Bluff 那边的停车场，或者停游客中心走过去。Keanakākoʻi 和老 Crater Rim Drive 一带因为火山活动封闭了，别去。已经开喷就多待，看完再走" },
+        { t: "约 3:30 PM", s: "kvc", x: "回到公园，在 Volcano House 大堂（有壁炉、礼品店）或 Kīlauea Military Camp 的临时欢迎中心歇脚（Kīlauea 游客中心装修关着）" },
+        { t: "5:00 PM", s: "therim", x: "晚饭 The Rim（Volcano House，窗外就是火山口；晚市 5–8:30，必须订位）：电话 (808) 930-6910 或官网在线订。订不到就去 Volcano 村的 Kīlauea Lodge" },
+        { t: "5:45–7:00 PM", s: "uekahuna", x: "Kīlauea Overlook / Uēkahuna 看日落和火山口夜光；开喷后停车场很快满，提前占好位置；满了就停 Uēkahuna Bluff 那边的停车场，或者停 Volcano House / Kīlauea Military Camp 走过去（Kīlauea 游客中心在装修，关着）。公园提醒 5–9 点 Kīlauea Overlook 一带车会排满 Crater Rim Drive，早点到。Keanakākoʻi 和老 Crater Rim Drive 一带因为火山活动封闭了，别去。已经开喷就多待，看完再走" },
         { t: "约 7:45 PM", s: "hilo_stay", x: "回 Hilo 休息" },
         { t: "夜里", s: "uekahuna", x: "夜里的规则：10 点前开喷就去。半夜才开喷：收到 USGS 通知的人看一眼摄像头，还在喷就叫大家 4:30 起床出发，天亮前到（天黑最好看，也比熬夜轻松）。有的喷发不到 6 小时就停，别等到天亮以后。油箱保持半箱以上，夜里换没累着的人开车", opt: true }
       ],
@@ -271,7 +271,7 @@ window.TRIP = {
     { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo 轻松日 + 火山待命", sub: "白天 Akaka Falls 和 poke，下午休息；傍晚开喷就去，没喷就在家吃火锅",
       items: [
         { t: "睡到自然醒", s: "hilo_stay", x: "昨晚看过火山口夜景了，今天早上不赶" },
-        { t: "约 10:00 AM", s: "akaka", x: "Akaka Falls" },
+        { t: "约 10:00 AM", s: "akaka", x: "Akaka Falls（8:30–5，非居民 $5/人 + 停车 $10，只收卡，7 人共 $45；厕所关着，只有流动厕所）。一圈步道 0.4 英里" },
         { t: "约 11:15 AM", s: "htbg", x: "Hawaii Tropical Bioreserve Garden（不想走就跳过）", opt: true },
         { t: "12:30 PM", s: "suisan", x: "Suisan poke 午饭" },
         { t: "下午", s: "hilotown", x: "回住处休息，随时刷 USGS 摄像头" },
@@ -286,7 +286,7 @@ window.TRIP = {
         { t: "白天", s: "hilotown", x: "Hilo 轻松逛：Liliʻuokalani 日式公园、海边、买伴手礼；随时刷 USGS 摄像头" },
         { t: "白天开喷", s: "uekahuna", x: "白天一开喷就直接去火山公园，待到天黑看夜里的喷泉", opt: true },
         { t: "约 4:15 PM", s: "hilo_stay", x: "傍晚二选一：正在喷 → 去火山公园（45 分钟）；没喷 → 上 Mauna Kea 游客中心看日落和星星（约 1 小时）" },
-        { t: "约 5:45 PM", s: "mkvis", x: "Mauna Kea 游客中心日落、天黑后看星星（浦妮推荐）；只到游客中心，不上山顶" },
+        { t: "约 5:45 PM", s: "mkvis", x: "Mauna Kea 游客中心日落、天黑后看星星（浦妮推荐）；只到游客中心，不上山顶。游客中心每天 9–9 点，免费；12 月常因结冰、大风临时封路，出发前打天气热线 (808) 935-6268" },
         { t: "约 8:00 PM", s: "hilo_stay", x: "回 Hilo 休息" }
       ],
       tips: ["开喷预案：这天离公园最远。早上出发前看一眼 HVO：正在喷或快喷了，就先去火山公园，Kona 南边挪到 12/13 去机场的路上；Mauna Kea 能顺上就顺，顺不上就算了。", "Mauna Kea 游客中心海拔约 2,800 米（9,200 英尺），普通租车走普通路就能开到；只到游客中心，不上山顶：山顶要四驱、必须是老司机，租车合同也不允许。到了先歇 30 分钟，头疼恶心就早点下山；多喝水。刚浮潜完、又是高海拔，下水组注意别太累。", "晴天晚上约 6–10 点有免费公众观星，天气不好会临时取消，当天上午看一次状态。天黑后只有 0–5 °C，带厚外套。", "Two Step 没有救生员，进出水注意脚下的熔岩台阶；自带或在 Kona 租面镜脚蹼。Puʻuhonua 有洗手间，没有淋浴，带毛巾和干衣服。"],
@@ -332,6 +332,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "主动核对了接下来几天：Kīlauea 游客中心在装修关着（临时欢迎中心在 Kīlauea Military Camp），停车改停 Volcano House / KMC；The Rim 晚市必须订位，写上了电话；Akaka Falls 收费和厕所情况；Mauna Kea 游客中心冬天可能临时封路，写上了天气热线。", day: "d5" },
       { x: "12/9 小修：Keanakākoʻi 一带因火山活动封闭，不再当备选，停车满了改停 Uēkahuna Bluff 或游客中心；Tuk Tuk Thai 带现金；Punaluʻu Bake Shop 大概率关着，拿掉。", day: "d5" },
       { x: "12/9 早上 HVO：夜里活动加强、凌晨开始轻微回落，最早今天就可能开喷。所以 12/9 傍晚就在火山口边吃晚饭、看夜光（原来是 12/10 的安排）；12/10 改成 Hilo 轻松日 + 傍晚待命。夜里的规则：10 点前开喷就去，半夜开喷就天亮再去。", day: "d5" },
       { x: "12/8 USGS 把 Kīlauea 预警升到 WATCH/橙色，第 58 次喷发的前兆已经开始，最可能 12/10–11 开喷。行程改成：12/9 白天照常去公园、不去熔岩洞，早点回 Hilo 待命；12/10 晚上看火山口；12/11 改成待命日，傍晚正在喷就去火山、没喷就去 Mauna Kea；原来 12/11 的 Kona 南边挪到 12/12。", day: "d7" },
