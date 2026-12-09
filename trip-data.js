@@ -252,21 +252,21 @@ window.TRIP = {
       warn: ["早八晚八：落地后在 Kona 机场附近早点吃晚饭（约 5:00–5:45）再走，到 Hilo 大约 8 点多，进门就休息。", "Kona 机场到 Hilo 开车约 2.5 小时，后半程天黑。坐了飞机又开夜路，换人开、别赶。"],
       flight: { from: "ogg", to: "koaap", label: "AS1250 · 3:47–4:23 PM" } },
 
-    { id: "d5", date: "12/9", dow: "周三", island: "big", title: "火山公园 + 火山口晚饭", sub: "10:45 才从 Hilo 出发：中午进公园，下午轻松兜风，傍晚在火山口边吃晚饭、看夜光；黑沙滩挪到 12/12",
+    { id: "d5", date: "12/9", dow: "周三", island: "big", title: "火山可能今天开喷：直奔火山口", sub: "10:25 北火口已经持续低喷泉，马上出发，直接去火山口边占位置，一直待到天黑",
       items: [
-        { t: "早上", s: "hilotown", x: "Hilo 农夫市集、咖啡店，慢慢来" },
-        { t: "10:45 AM", s: "hilo_stay", x: "从 Hilo 出发去火山公园（45 分钟）" },
-        { t: "约 11:30 AM", s: "kvc", x: "进火山公园：$30/车，7 天有效（收据留好；Puʻuhonua 另买）。Kīlauea 游客中心有消息说 12 月刚重新开放，没开的话地图和厕所在 Kīlauea Military Camp 的临时欢迎中心" },
-        { t: "11:30 AM–12:30 PM", s: "kiki", x: "Kīlauea Iki 观景台 + Thurston 熔岩管（都是短路）。中午熔岩管停车场很难停，车停 Kīlauea Iki 观景台，走 0.5 英里过去" },
-        { t: "约 12:45 PM", s: "tuktuk", x: "午饭 Tuk Tuk Thai（Volcano 高尔夫球场那边，带现金），坐着吃" },
-        { t: "1:30–3:30 PM", s: "holei", x: "Chain of Craters Road 开车兜风看熔岩原（开着就去，坐车也是休息；Hōlei 海拱 9 月已经塌了）。不想开就去 Volcano 村逛酒庄、喝咖啡", opt: true },
-        { t: "3:30–4:45 PM", s: "kvc", x: "Volcano Art Center 画廊、Volcano House 大堂歇脚" },
+        { t: "10:35 AM", s: "hilo_stay", x: "10:25 直播：北火口变成持续低喷泉，可能一两个小时内正式开喷。马上从 Hilo 出发，在 Hilo 买好午饭和水带走；油不到半箱就出城前顺路加一下。带外套、雨具；有哮喘的人别在下风向待" },
+        { t: "约 11:20 AM", s: "kvc", x: "进火山公园（$30/车，7 天有效），直接开到火山口边，别先去别的点" },
+        { t: "约 11:30 AM", s: "uekahuna", x: "先去 Uēkahuna（在信风上风向，一般不会落火山渣和细玻璃丝）停好车、占好位置；那里停车场小，停不进就退到 Kīlauea Overlook 或 Volcano House。HVO 一发开喷通知，停车场很快就满" },
+        { t: "中午", s: "therim", x: "午饭：车里吃带来的饭，或者 The Rim 午市（11–2:30，窗外就是火山口），轮流去吃，别丢了车位" },
+        { t: "等待时", s: "kiki", x: "还没开喷、又有人看着车位的话，可以去 Kīlauea Iki 观景台（开车 5 分钟）转一下；Chain of Craters 今天不去", opt: true },
+        { t: "开喷后", s: "uekahuna", x: "一直待到天黑：白天看喷泉和羽流，5:45 以后看夜里的火光。一次喷发只有 6–12 小时，中午开喷的话天黑前可能就停了，白天看到就算看到，别只等晚上" },
         { t: "5:00 PM", s: "therim", x: "晚饭 The Rim（Volcano House，窗外就是火山口；晚市 5–8:30，必须订位）：电话 (808) 930-6910 或官网在线订。订不到就去 Volcano 村的 Kīlauea Lodge" },
         { t: "5:45–7:00 PM", s: "uekahuna", x: "Kīlauea Overlook / Uēkahuna 看日落和火山口夜光；开喷后停车场很快满，提前占好位置；满了就停 Uēkahuna Bluff 那边的停车场，或者停 Volcano House / Kīlauea Military Camp 走过去。公园提醒 5–9 点 Kīlauea Overlook 一带车会排满 Crater Rim Drive，早点到。Keanakākoʻi 和老 Crater Rim Drive 一带因为火山活动封闭了，别去。已经开喷就多待，看完再走" },
-        { t: "夜里", s: "uekahuna", x: "夜里的规则：10 点前开喷就去。半夜才开喷：收到 USGS 通知的人看一眼摄像头，还在喷就叫大家 4:30 起床出发，天亮前到（天黑最好看，也比熬夜轻松）。有的喷发不到 6 小时就停，别等到天亮以后。油箱保持半箱以上，夜里换没累着的人开车", opt: true }
+        { t: "夜里", s: "uekahuna", x: "夜里的规则：10 点前开喷就去。半夜才开喷：收到 USGS 通知的人看一眼摄像头，还在喷就叫大家 4:30 起床出发，天亮前到（天黑最好看，也比熬夜轻松）。有的喷发不到 6 小时就停，别等到天亮以后。油箱保持半箱以上，夜里换没累着的人开车", opt: true },
+        { t: "约 8:00 PM", s: "hilo_stay", x: "回 Hilo，换没累着的人开车" }
       ],
       tips: ["开喷预案：这天本来就在园里，最理想。正在喷或快喷了，就在园里多待、天黑后看红光，Punaluʻu 和熔岩洞砍掉。下风方向的观景点可能临时关闭，按园方指示走。", "只想看看火山口、不执着于看喷发，就按原计划走，不用改。", "Chain of Craters 公路下到海边往返约 2 小时，这天排不下了。", "熔岩洞改成 Kazumura：原来的 Kula Kai 在 Ocean View，从公园过去再回 Hilo 要多开约 4 小时。Kula Kai 留作备选。"],
-      route: [["hilo_stay", "kvc", "kiki", "tuktuk", "kvc", "uekahuna", "hilo_stay"]] },
+      route: [["hilo_stay", "kvc", "uekahuna", "hilo_stay"]] },
 
     { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo 轻松日 + 火山待命", sub: "白天 Akaka Falls 和 poke，下午休息；傍晚开喷就去，没喷就在家吃火锅",
       items: [
@@ -333,6 +333,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/9 10:25 直播：北火口变成持续低喷泉，按第 54 次的节奏可能一两个小时内开喷。今天改成马上出发、直奔火山口占位置，午饭车里吃或 The Rim 午市，Chain of Craters 不去，一直待到天黑。", day: "d5" },
       { x: "12/9 实际 10:45 才从 Hilo 出发：中午进公园，下午 Chain of Craters 兜风或 Volcano 村，傍晚照旧 The Rim + 火山口夜光；Punaluʻu 黑沙滩挪到 12/12 走南线时顺路看。", day: "d5" },
       { x: "主动核对了接下来几天：Kīlauea 游客中心在装修关着（临时欢迎中心在 Kīlauea Military Camp），停车改停 Volcano House / KMC；The Rim 晚市必须订位，写上了电话；Akaka Falls 收费和厕所情况；Mauna Kea 游客中心冬天可能临时封路，写上了天气热线。", day: "d5" },
       { x: "12/9 小修：Keanakākoʻi 一带因火山活动封闭，不再当备选，停车满了改停 Uēkahuna Bluff 或游客中心；Tuk Tuk Thai 带现金；Punaluʻu Bake Shop 大概率关着，拿掉。", day: "d5" },
