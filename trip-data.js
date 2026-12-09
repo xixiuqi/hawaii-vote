@@ -25,6 +25,7 @@ window.TRIP = {
     berrybird: { name: "BerryBird Coffee", island: "big", type: "food", ll: [19.61380, -155.98115], desc: "Aliʻi Drive 海边的咖啡小摊，5★，有人说是大岛最好喝的咖啡。招牌 dirty coffee、香草拿铁。周二到周日 8:30–2:30，周一不开。", price: "$5–10", maps: "BerryBird Coffee 75-6129 Alii Dr Kailua-Kona" },
     konafm: { name: "Kona Farmers Market", island: "big", type: "sight", ll: [19.63706, -155.99184], desc: "Kona 镇 Aliʻi Drive 上的露天市集，40 多个摊位：水果、花、手工艺品、Kona 咖啡豆。周三到周日 7–4 点。停车收费。", maps: "Kona Farmers Market 75-5767 Alii Dr" },
     aliigardens: { name: "Aliʻi Gardens Marketplace", island: "big", type: "sight", ll: [19.61393, -155.98092], desc: "BerryBird Coffee 就在这个户外市集里：本地水果、花、手工艺品、熔岩糖、夏威夷豆松饼粉，还有鱼塔可摊。免费停车，有洗手间。营业时间去之前在地图上看一眼。", maps: "Alii Gardens Marketplace 75-6129 Alii Dr" },
+    tknoodle: { name: "TK Noodle House（Kona）", island: "big", type: "food", ll: [19.63973, -155.99221], desc: "4.7★ 亚洲面馆，量大：牛尾河粉、香脆整条红鲷鱼、辣牛小排拉面、牛尾泡菜炒饭。午市 12–3，晚市 5–10:30。只收现金；柜台点餐，7 人可能要分桌。", price: "$20–30/人", maps: "TK Noodle House 75 Hanama Pl Kailua-Kona" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
     koa: { name: "Koa Resort（茂宜住处）", island: "maui", type: "stay", ll: [20.76157, -156.45786], wiki: "Kihei, Hawaii",
@@ -236,10 +237,11 @@ window.TRIP = {
         { t: "约 1:10 PM", fixed: true, s: "ogg", x: "Kahului 还车（最晚 1:30），在还车处重新装箱，坐电车去航站楼，值机后吃饭" },
         { t: "3:47 PM", fixed: true, s: "ogg", x: "AS1250 飞往 Kona，4:23 PM 落地" },
         { t: "4:30 PM", fixed: true, s: "koaap", x: "Kona 取车（Budget Mini Van），先在 Kona 加满油（Saddle Road 上没有加油站）" },
-        { t: "约 4:50 PM", s: "koaap", x: "走 Saddle Road 去 Hilo：后半段天黑、可能有雾，开雾灯、慢开，换人开" },
-        { t: "约 7:00 PM", s: "ktahilo", x: "KTA Puainako 买菜和酱油（30 分钟）；要中式调料先去 Kilauea Market（8 点关）" },
-        { t: "约 7:40 PM", s: "hilo_stay", x: "到 Hilo Airbnb 入住，自己做饭" },
-        { t: "", s: "pineapples", x: "今晚改成自己做饭；订了 Pineapples 的话记得取消", opt: true }
+        { t: "约 5:20 PM", s: "tknoodle", x: "晚饭改成 TK Noodle House（Kona，只收现金，7 人约 $150–200，先找 ATM）" },
+        { t: "约 6:20 PM", s: "tknoodle", x: "Kona 加满油，走 Saddle Road 去 Hilo：全程天黑、可能有雾，开雾灯、慢开，换没开过车的人开" },
+        { t: "约 8:15 PM", s: "ktahilo", x: "KTA Puainako 买明天的早饭（10 分钟，开到 10 点）" },
+        { t: "约 8:30 PM", s: "hilo_stay", x: "到 Hilo Airbnb 入住，休息" },
+        { t: "", s: "pineapples", x: "订了 Pineapples 的话记得取消", opt: true }
       ],
       tips: ["开喷预案：落地时如果正在喷，可以不走 Saddle Road，改走南边 11 号公路经过火山公园再到 Hilo（多开约 1.5 小时，到 Hilo 总共约 4 小时）。刚坐完飞机又开夜路，大家累就别去，后面几天还有机会。", "已删：Sea Scooter 浮潜。白天浮潜只玩一次，下水组选了 12/12 大岛 Two Step（免费、珊瑚好）；这个上午只排可选的日出，其他人收拾行李。"],
       route: [["koa", "iao", "ogg"], ["koaap", "hilo_stay"]],
