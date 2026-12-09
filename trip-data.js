@@ -256,13 +256,13 @@ window.TRIP = {
       items: [
         { t: "早上", s: "hilotown", x: "Hilo 农夫市集、咖啡店，慢慢来" },
         { t: "10:45 AM", s: "hilo_stay", x: "从 Hilo 出发去火山公园（45 分钟）" },
-        { t: "约 11:30 AM", s: "kvc", x: "进火山公园：$30/车，7 天有效（收据留好；Puʻuhonua 另买）。Kīlauea 游客中心装修关着，地图和厕所在 Kīlauea Military Camp 的临时欢迎中心" },
-        { t: "11:30 AM–12:30 PM", s: "kiki", x: "Kīlauea Iki 观景台 + Thurston 熔岩管（都是短路）" },
+        { t: "约 11:30 AM", s: "kvc", x: "进火山公园：$30/车，7 天有效（收据留好；Puʻuhonua 另买）。Kīlauea 游客中心有消息说 12 月刚重新开放，没开的话地图和厕所在 Kīlauea Military Camp 的临时欢迎中心" },
+        { t: "11:30 AM–12:30 PM", s: "kiki", x: "Kīlauea Iki 观景台 + Thurston 熔岩管（都是短路）。中午熔岩管停车场很难停，车停 Kīlauea Iki 观景台，走 0.5 英里过去" },
         { t: "约 12:45 PM", s: "tuktuk", x: "午饭 Tuk Tuk Thai（Volcano 高尔夫球场那边，带现金），坐着吃" },
         { t: "1:30–3:30 PM", s: "holei", x: "Chain of Craters Road 开车兜风看熔岩原（开着就去，坐车也是休息；Hōlei 海拱 9 月已经塌了）。不想开就去 Volcano 村逛酒庄、喝咖啡", opt: true },
         { t: "3:30–4:45 PM", s: "kvc", x: "Volcano Art Center 画廊、Volcano House 大堂歇脚" },
         { t: "5:00 PM", s: "therim", x: "晚饭 The Rim（Volcano House，窗外就是火山口；晚市 5–8:30，必须订位）：电话 (808) 930-6910 或官网在线订。订不到就去 Volcano 村的 Kīlauea Lodge" },
-        { t: "5:45–7:00 PM", s: "uekahuna", x: "Kīlauea Overlook / Uēkahuna 看日落和火山口夜光；开喷后停车场很快满，提前占好位置；满了就停 Uēkahuna Bluff 那边的停车场，或者停 Volcano House / Kīlauea Military Camp 走过去（Kīlauea 游客中心在装修，关着）。公园提醒 5–9 点 Kīlauea Overlook 一带车会排满 Crater Rim Drive，早点到。Keanakākoʻi 和老 Crater Rim Drive 一带因为火山活动封闭了，别去。已经开喷就多待，看完再走" },
+        { t: "5:45–7:00 PM", s: "uekahuna", x: "Kīlauea Overlook / Uēkahuna 看日落和火山口夜光；开喷后停车场很快满，提前占好位置；满了就停 Uēkahuna Bluff 那边的停车场，或者停 Volcano House / Kīlauea Military Camp 走过去。公园提醒 5–9 点 Kīlauea Overlook 一带车会排满 Crater Rim Drive，早点到。Keanakākoʻi 和老 Crater Rim Drive 一带因为火山活动封闭了，别去。已经开喷就多待，看完再走" },
         { t: "夜里", s: "uekahuna", x: "夜里的规则：10 点前开喷就去。半夜才开喷：收到 USGS 通知的人看一眼摄像头，还在喷就叫大家 4:30 起床出发，天亮前到（天黑最好看，也比熬夜轻松）。有的喷发不到 6 小时就停，别等到天亮以后。油箱保持半箱以上，夜里换没累着的人开车", opt: true }
       ],
       tips: ["开喷预案：这天本来就在园里，最理想。正在喷或快喷了，就在园里多待、天黑后看红光，Punaluʻu 和熔岩洞砍掉。下风方向的观景点可能临时关闭，按园方指示走。", "只想看看火山口、不执着于看喷发，就按原计划走，不用改。", "Chain of Craters 公路下到海边往返约 2 小时，这天排不下了。", "熔岩洞改成 Kazumura：原来的 Kula Kai 在 Ocean View，从公园过去再回 Hilo 要多开约 4 小时。Kula Kai 留作备选。"],
@@ -297,10 +297,10 @@ window.TRIP = {
       items: [
         { t: "7:45 AM", s: "hilo_stay", x: "走南线（经过火山公园，比 Saddle Road 多约 20 分钟）去 Kona 南边；路过公园顺便看一眼火山" },
         { t: "9:30–10:00 AM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟（从 12/9 挪过来，就在南线路上），离海龟 3 米以上" },
-        { t: "约 11:15 AM–12:00 PM", s: "puho", x: "全体：Puʻuhonua o Hōnaunau 国家历史公园走一圈。晚上要坐魔鬼鱼船的人不下 Two Step（一天两次下水加夜路太累）" },
-        { t: "12:15 PM", s: "superj", x: "午饭 Kaʻaloa's Super J's：laulau、kalua pig（周六 10–3）" },
-        { t: "约 1:15 PM", s: "greenwell", x: "Greenwell Farms 咖啡园，免费导览" },
-        { t: "约 2:00 PM", s: "aliigardens", x: "BerryBird Coffee（2:30 关门）+ Aliʻi Gardens 市集" },
+        { t: "约 11:30 AM–12:15 PM", s: "puho", x: "全体：Puʻuhonua o Hōnaunau 国家历史公园走一圈。晚上要坐魔鬼鱼船的人不下 Two Step（一天两次下水加夜路太累）" },
+        { t: "12:30 PM", s: "superj", x: "午饭 Kaʻaloa's Super J's：laulau、kalua pig（周六 10–3）" },
+        { t: "", s: "greenwell", x: "可选：Greenwell Farms 咖啡园（这天太满，默认不去，BerryBird 喝咖啡就行）", opt: true },
+        { t: "约 1:45 PM", s: "aliigardens", x: "BerryBird Coffee（2:30 关门）+ Aliʻi Gardens 市集" },
         { t: "下午", s: "kona", x: "Kona 镇海边歇一下，下水组休息" },
         { t: "4:00 PM", s: "brokedamouth", x: "早晚饭 Broke Da Mouth Grindz（4 点开门）。下水组别吃太饱" },
         { t: "5:15 PM", s: "manta", x: "陆地组把下水组送到 Honokōhau 港，5:30 签到看魔鬼鱼" },
@@ -311,7 +311,7 @@ window.TRIP = {
       tips: ["开喷预案：魔鬼鱼 12/10 下午 3 点后就不能免费取消，这天不改去 Kona。上午开喷就先去公园（45 分钟），看完从公园沿 11 号公路去 Kona（约 2.5 小时），11:30 前离开公园，傍晚 5:15 前到港口来得及；农夫市集不去了。", "下水组：袁新蕊、sierra、Shiyi；陆地组：丹丹、Jie bao、刘钰晔，负责开车送和接。", "魔鬼鱼要提前订，订的时候说清楚几个人下水。开船前两个工作日下午 3 点后取消要付全款：12/12 周六的团，截止是 12/10 周四 3 PM。"],
       warn: ["晚上从 Kona 开回 Hilo 约 2 小时，Saddle Road 全程天黑、山上有雾。下水的人会累，让陆地组的人开车。"],
       optRoute: [["hilo_stay", "kvc", "kona"]],
-      route: [["hilo_stay", "kvc", "punaluu", "puho", "superj", "greenwell", "aliigardens", "manta", "hilo_stay"]] },
+      route: [["hilo_stay", "kvc", "punaluu", "puho", "superj", "aliigardens", "manta", "hilo_stay"]] },
 
     { id: "d9", date: "12/13", dow: "周日", island: "big", title: "Kahaluʻu 海龟 + 返程", sub: "8 点退房去 Kona，Kahaluʻu 看海龟，镇上午饭、逛逛，再去机场",
       items: [
