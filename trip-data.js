@@ -27,6 +27,7 @@ window.TRIP = {
     aliigardens: { name: "Aliʻi Gardens Marketplace", island: "big", type: "sight", ll: [19.61393, -155.98092], desc: "BerryBird Coffee 就在这个户外市集里：本地水果、花、手工艺品、熔岩糖、夏威夷豆松饼粉，还有鱼塔可摊。免费停车，有洗手间。营业时间去之前在地图上看一眼。", maps: "Alii Gardens Marketplace 75-6129 Alii Dr" },
     tknoodle: { name: "TK Noodle House（Kona）", island: "big", type: "food", ll: [19.63973, -155.99221], desc: "4.7★ 亚洲面馆，量大：牛尾河粉、香脆整条红鲷鱼、辣牛小排拉面、牛尾泡菜炒饭。午市 12–3，晚市 5–10:30。只收现金；柜台点餐，7 人可能要分桌。", price: "$20–30/人", maps: "TK Noodle House 75 Hanama Pl Kailua-Kona" },
     costcokona: { name: "Costco（Kona）", island: "big", type: "food", ll: [19.68495, -156.01643], desc: "大岛唯一一家 Costco，在机场和 Kona 镇之间，Hwy 19 旁边。周一到周五 10–8:30，加油站开到 10 点。", maps: "Costco 73-5600 Maiau St Kailua-Kona" },
+    therim: { name: "The Rim（Volcano House）", island: "big", type: "food", ll: [19.42856, -155.25837], desc: "公园里 Volcano House 酒店的餐厅，窗外就是火山口，天黑后边吃边看红光或喷泉。晚市 5–8:30，要订位。", price: "$20–60/人", maps: "The Rim Volcano House" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
     koa: { name: "Koa Resort（茂宜住处）", island: "maui", type: "stay", ll: [20.76157, -156.45786], wiki: "Kihei, Hawaii",
@@ -251,35 +252,34 @@ window.TRIP = {
       warn: ["早八晚八：落地后在 Kona 机场附近早点吃晚饭（约 5:00–5:45）再走，到 Hilo 大约 8 点多，进门就休息。", "Kona 机场到 Hilo 开车约 2.5 小时，后半程天黑。坐了飞机又开夜路，换人开、别赶。"],
       flight: { from: "ogg", to: "koaap", label: "AS1250 · 3:47–4:23 PM" } },
 
-    { id: "d5", date: "12/9", dow: "周三", island: "big", title: "火山国家公园 + 黑沙滩", sub: "白天逛火山公园和 Punaluʻu 黑沙滩，下午早点回 Hilo 休息；晚上一开喷就回公园",
+    { id: "d5", date: "12/9", dow: "周三", island: "big", title: "火山公园全天 + 黑沙滩 + 火山口晚饭", sub: "最可能今天或明天开喷：白天逛公园和黑沙滩，傍晚在火山口边吃晚饭、看夜光",
       items: [
-        { t: "7:30–8:00 AM", s: "hilotown", x: "Hilo 农夫市集（周三也是大集），逛 30 分钟买早饭和水果。出发前看一眼 USGS 摄像头：已经在喷就直接去公园" },
-        { t: "约 8:45 AM", s: "kvc", x: "Volcanoes NP：Crater Rim（门口 $30/车）。现在是喷发前兆期，火山口会冒强光、溅熔岩、间歇溢流" },
-        { t: "", s: "kiki", x: "Kīlauea Iki" },
-        { t: "约 11:45 AM", s: "thurston", x: "Thurston 熔岩管，然后往南" },
-        { t: "12:45–1:30 PM", s: "punaluu", x: "Punaluʻu 黑沙滩，常有海龟上岸" },
-        { t: "约 1:45 PM", s: "punbake", x: "午饭：往南 10 分钟到 Punaluʻu Bake Shop，三明治 + malasada" },
-        { t: "约 3:45 PM", s: "hilo_stay", x: "直接回 Hilo 休息（Kazumura 熔岩洞不去了），早点吃晚饭" },
-        { t: "约 5:30 PM", s: "hscafe", x: "晚饭 Hawaiian Style Cafe：Pulehu 烤牛小排、loco moco" },
-        { t: "晚上", s: "uekahuna", x: "开喷就去：手机开着 USGS 通知、刷摄像头，一旦喷泉开始，45 分钟开到公园看（喷泉常在半夜开始，一次不到 12 小时）", opt: true }
+        { t: "7:30–8:30 AM", s: "hilotown", x: "Hilo 农夫市集（周三大集），买早饭和水果" },
+        { t: "约 9:15 AM", s: "kvc", x: "进火山公园（$30/车）。今天可能就开喷：手机开着 USGS 通知" },
+        { t: "10:30–11:30 AM", s: "kiki", x: "Kīlauea Iki 观景台 + Thurston 熔岩管（都是短路）" },
+        { t: "约 11:45 AM", s: "tuktuk", x: "Tuk Tuk Thai 外带午饭（公园边，周三 11–6）" },
+        { t: "12:45–1:45 PM", s: "punaluu", x: "去 Punaluʻu 黑沙滩看海龟，在海边吃午饭（离公园 55 分钟；喷泉一喷就是好几个小时，来得及赶回去）。离海龟 3 米以上；开喷时下风方向可能落火山渣，留意风向" },
+        { t: "", s: "punbake", x: "可选：Punaluʻu Bake Shop 买 malasada", opt: true },
+        { t: "约 3:30 PM", s: "kvc", x: "回到公园，在游客中心 / Volcano House 大堂歇脚，看展览" },
+        { t: "5:00 PM", s: "therim", x: "晚饭 The Rim（Volcano House，窗外就是火山口）：现在就打电话订 7 人桌，订不到就去 Volcano 村的 Kīlauea Lodge" },
+        { t: "5:45–7:00 PM", s: "uekahuna", x: "Kīlauea Overlook / Uēkahuna 看日落和火山口夜光；开喷后停车场很快满，提前占好位置，满了就去 Keanakākoʻi。已经开喷就多待，看完再走" },
+        { t: "约 7:45 PM", s: "hilo_stay", x: "回 Hilo 休息" },
+        { t: "夜里", s: "uekahuna", x: "夜里的规则：10 点前开喷就去。半夜才开喷：收到 USGS 通知的人看一眼摄像头，还在喷就叫大家 4:30 起床出发，天亮前到（天黑最好看，也比熬夜轻松）。有的喷发不到 6 小时就停，别等到天亮以后。油箱保持半箱以上，夜里换没累着的人开车", opt: true }
       ],
       tips: ["开喷预案：这天本来就在园里，最理想。正在喷或快喷了，就在园里多待、天黑后看红光，Punaluʻu 和熔岩洞砍掉。下风方向的观景点可能临时关闭，按园方指示走。", "只想看看火山口、不执着于看喷发，就按原计划走，不用改。", "Chain of Craters 公路下到海边往返约 2 小时，这天排不下了。", "熔岩洞改成 Kazumura：原来的 Kula Kai 在 Ocean View，从公园过去再回 Hilo 要多开约 4 小时。Kula Kai 留作备选。"],
-      route: [["hilo_stay", "kvc", "kiki", "thurston", "punaluu", "kazumura", "hilo_stay"]] },
+      route: [["hilo_stay", "kvc", "kiki", "tuktuk", "punaluu", "kvc", "uekahuna", "hilo_stay"]] },
 
-    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo + 晚上火山口夜景", sub: "白天轻松逛 Hilo，傍晚去火山公园看火山口红光（12/9–12/10 是最可能开喷的两天）",
+    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo 轻松日 + 火山待命", sub: "白天 Akaka Falls 和 poke，下午休息；傍晚开喷就去，没喷就在家吃火锅",
       items: [
-        { t: "8:00 AM", s: "hilo_stay", x: "出发" },
-        { t: "8:45–10:00 AM", s: "akaka", x: "Akaka Falls" },
-        { t: "10:15–11:45 AM", s: "htbg", x: "Hawaii Tropical Bioreserve Garden" },
-        { t: "12:00 PM", s: "suisan", x: "Suisan poke（尽量中午前）" },
-        { t: "下午", s: "hilotown", x: "Hilo 小镇逛一会儿，回住处歇一下，带上厚外套、雨衣、头灯" },
-        { t: "约 4:30 PM", s: "hilo_stay", x: "出发去火山公园（45 分钟）" },
-        { t: "约 5:15 PM", s: "tuktuk", x: "晚饭：公园边 Tuk Tuk Thai 外带（6 点关门，可以先打电话预约），带到观景点边吃边等天黑" },
-        { t: "5:45–8:00 PM", s: "uekahuna", x: "天黑前到，看日落后火山口的红光；正在喷的话就是喷泉。暂停的时候夜里也常有通红的火山口" },
-        { t: "约 9:00 PM", s: "hilo_stay", x: "回 Hilo 休息" }
+        { t: "睡到自然醒", s: "hilo_stay", x: "昨晚看过火山口夜景了，今天早上不赶" },
+        { t: "约 10:00 AM", s: "akaka", x: "Akaka Falls" },
+        { t: "约 11:15 AM", s: "htbg", x: "Hawaii Tropical Bioreserve Garden（不想走就跳过）", opt: true },
+        { t: "12:30 PM", s: "suisan", x: "Suisan poke 午饭" },
+        { t: "下午", s: "hilotown", x: "回住处休息，随时刷 USGS 摄像头" },
+        { t: "傍晚", s: "uekahuna", x: "待命：开喷了就去火山公园（45 分钟）看夜里的喷泉；没喷就在家吃火锅，早点睡" }
       ],
       tips: ["开喷预案：白天开喷就把 Hilo 这些地方都扔掉，直接去公园，在园里待到天黑。", "为什么改：HVO 12/4 的预报最可能在 12/9–12/10 开喷，喷泉一般不到 12 小时，夜里看最震撼。所以这天晚上留给火山，Mauna Kea 星空挪到 12/11 从 Kona 回来的路上。", "开喷的时候停车场会满、路上会堵，早点到；按园方指示走，下风方向的观景点可能临时关闭，会落火山渣和细玻璃丝。二氧化硫高的时候，有哮喘等呼吸道问题的人少待。"],
-      route: [["hilo_stay", "akaka", "htbg", "suisan", "hilotown", "hilo_stay"], ["hilo_stay", "uekahuna", "hilo_stay"]] },
+      route: [["hilo_stay", "akaka", "htbg", "suisan", "hilo_stay"]] },
 
     { id: "d7", date: "12/11", dow: "周五", island: "big", title: "火山待命日 + Mauna Kea 星空", sub: "最可能开喷的日子：不出远门，白天在 Hilo 慢慢逛，傍晚看情况去火山或上 Mauna Kea",
       items: [
@@ -333,6 +333,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/9 早上 HVO：夜里活动加强、凌晨开始轻微回落，最早今天就可能开喷。所以 12/9 傍晚就在火山口边吃晚饭、看夜光（原来是 12/10 的安排）；12/10 改成 Hilo 轻松日 + 傍晚待命。夜里的规则：10 点前开喷就去，半夜开喷就天亮再去。", day: "d5" },
       { x: "12/8 USGS 把 Kīlauea 预警升到 WATCH/橙色，第 58 次喷发的前兆已经开始，最可能 12/10–11 开喷。行程改成：12/9 白天照常去公园、不去熔岩洞，早点回 Hilo 待命；12/10 晚上看火山口；12/11 改成待命日，傍晚正在喷就去火山、没喷就去 Mauna Kea；原来 12/11 的 Kona 南边挪到 12/12。", day: "d7" },
       { x: "加了 BerryBird Coffee：12/12 午饭后 1 点去（Aliʻi Drive，2:30 关门）；没喝上的话 12/13 从 Kahaluʻu 去吃午饭的路上顺路补。", day: "d8" },
       { x: "12/8 实际 9:30 出发：先去 Costco（10 点开门人少），11:15 进 ʻĪao，12:30 Tin Roof，加油后 12:55 还车。独立 agent 复核过，之前那个午饭后去 Costco 的方案作废。", day: "d4" },
