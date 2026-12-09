@@ -298,7 +298,7 @@ window.TRIP = {
         { t: "8:00 AM", s: "hilotown", x: "Hilo 农夫市集（周六是大集）：水果、早饭、小吃" },
         { t: "约 10:00 AM", s: "hilo_stay", x: "全体出发去 Kona（约 2 小时），陆地组开车" },
         { t: "约 12:00 PM", s: "onoloa", x: "午饭 Island Ono Loa Grill（Aliʻi Drive）：kalua pork loco moco" },
-        { t: "约 1:00 PM", s: "berrybird", x: "BerryBird Coffee 喝咖啡（Aliʻi Drive，离午饭的店 2 分钟，2:30 关门）：dirty coffee、香草拿铁" },
+        { t: "约 1:00 PM", s: "berrybird", x: "BerryBird Coffee 喝咖啡（Aliʻi Drive，从午饭的店往南开车约 5 分钟，2:30 关门）：dirty coffee、香草拿铁" },
         { t: "下午", s: "kona", x: "Kona 镇（Aliʻi Drive）逛街，下水组找地方歇一下" },
         { t: "4:00 PM", s: "brokedamouth", x: "早晚饭 Broke Da Mouth Grindz（4 点开门就去）：蒜香 furikake 炸鸡、蒜香虾。下水组别吃太撑" },
         { t: "5:15 PM", s: "manta", x: "陆地组把下水组送到 Honokōhau 港，5:30 签到看魔鬼鱼（浦妮：很好，不要删）" },
