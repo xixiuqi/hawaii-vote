@@ -238,9 +238,9 @@ window.TRIP = {
         { t: "约 1:10 PM", fixed: true, s: "ogg", x: "Kahului 还车（最晚 1:30），在还车处重新装箱，坐电车去航站楼，值机后吃饭" },
         { t: "3:47 PM", fixed: true, s: "ogg", x: "AS1250 飞往 Kona，4:23 PM 落地" },
         { t: "4:30 PM", fixed: true, s: "koaap", x: "Kona 取车（Budget Mini Van），先在 Kona 加满油（Saddle Road 上没有加油站）" },
-        { t: "约 5:15 PM", s: "costcokona", x: "Costco（机场去 Kona 镇的路上）：买东西 25 分钟，顺便买明天的早饭；在 Costco 加油站加满油" },
-        { t: "约 5:50 PM", s: "tknoodle", x: "晚饭改成 TK Noodle House（Kona，只收现金，7 人约 $150–200，先找 ATM）" },
-        { t: "约 6:50 PM", s: "tknoodle", x: "走 Saddle Road 去 Hilo：全程天黑、可能有雾，开雾灯、慢开，换没开过车的人开" },
+        { t: "约 5:20 PM", s: "tknoodle", x: "晚饭改成 TK Noodle House（Kona，只收现金，7 人约 $150–200，先找 ATM）" },
+        { t: "约 6:25–6:55 PM", s: "costcokona", x: "回头往北 10 分钟到 Costco（开到 8:30）：买东西 + 明天早饭，加油站加满油" },
+        { t: "约 7:00 PM", s: "costcokona", x: "从 Hina Lani St 上 190 号公路接 Saddle Road 去 Hilo：全程天黑、可能有雾，开雾灯、慢开，换没开过车的人开" },
         { t: "", s: "ktahilo", x: "Costco 没买到早饭的话：KTA Puainako 就在进 Hilo 的路上（开到 10 点）", opt: true },
         { t: "约 8:45 PM", s: "hilo_stay", x: "到 Hilo Airbnb 入住，休息" },
         { t: "", s: "pineapples", x: "订了 Pineapples 的话记得取消", opt: true }
