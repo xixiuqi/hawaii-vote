@@ -29,6 +29,11 @@ window.TRIP = {
     costcokona: { name: "Costco（Kona）", island: "big", type: "food", ll: [19.68495, -156.01643], desc: "大岛唯一一家 Costco，在机场和 Kona 镇之间，Hwy 19 旁边。周一到周五 10–8:30，加油站开到 10 点。", maps: "Costco 73-5600 Maiau St Kailua-Kona" },
     steamvents: { name: "Steam Vents / Steaming Bluff（Kūkamāhuākea / Wahinekapu）", island: "big", type: "sight", ll: [19.431324, -155.2679173], desc: "火山口边的蒸汽口，平路几分钟走到 Steaming Bluff 看火山口；开喷时也是观景点。没有厕所。Sulphur Banks 木栈道从这一头进（桥封了）。", price: "含在公园门票里", maps: "Steam Vents Hawaii Volcanoes National Park" },
     volcanostore: { name: "Volcano Store（加油）+ Lanikai Brewing", island: "big", type: "food", ll: [19.4284706, -155.2354681], desc: "Volcano 村里离公园最近的加油站，5 AM–6:30 PM，油价偏贵，没厕所。隔壁 Lanikai Brewing 能打包晚饭（厨房 11–8:30）。", price: "", maps: "Volcano Store 19 Haunani Rd Volcano HI" },
+    kiki_trail: { name: "Kīlauea Iki 步道（走进火山口底）", island: "big", type: "sight", ll: [19.4161, -155.2421], desc: "4 英里环线：从林子里下到 1959 年熔岩湖凝固后的火山口底，横穿过去再上来。7 个人按 3 小时算。Kīlauea Iki 观景台有旱厕。", price: "含在公园门票里", maps: "Kilauea Iki Trailhead" },
+    mauna_ulu: { name: "Mauna Ulu / Puʻu Huluhulu", island: "big", type: "sight", ll: [19.3733, -155.2138], desc: "Chain of Craters 路上的步道，走熔岩地到 Puʻu Huluhulu 小山顶，看 Mauna Ulu 盾状火山和东裂谷。往返 2.5 英里，约 1.5 小时。", price: "含在公园门票里", maps: "Mauna Ulu Trailhead" },
+    puuloa: { name: "Puʻu Loa 岩画", island: "big", type: "sight", ll: [19.2975, -155.1078], desc: "Chain of Craters 下段，木栈道看几千个古夏威夷岩画。往返约 45 分钟，要在天亮时走。", price: "含在公园门票里", maps: "Puu Loa Petroglyphs" },
+    holei: { name: "Chain of Craters 路尽头 · Hōlei 海崖", island: "big", type: "sight", ll: [19.2930, -155.0880], desc: "公路尽头的黑色熔岩海崖，看日落。Hōlei 海拱 2026 年 9 月已经塌了。尽头有旱厕；沿路大多没有手机信号，没有加油、吃饭、饮水的地方。", price: "含在公园门票里", maps: "End of Chain of Craters Road" },
+    lanikai: { name: "Lanikai Brewing（Volcano 村）", island: "big", type: "food", ll: [19.4283927, -155.2355041], desc: "公园门口 Volcano 村的精酿啤酒餐厅，披萨、本地鱼；厨房开到 8:30，人多要等，提前打电话。", price: "$20–30/人", maps: "Lanikai Brewing Company Volcano" },
     therim: { name: "The Rim（Volcano House）", island: "big", type: "food", ll: [19.42856, -155.25837], desc: "公园里 Volcano House 酒店的餐厅，窗外就是火山口，天黑后边吃边看红光或喷泉。晚市 5–8:30，必须订位：(808) 930-6910。", price: "$20–60/人", maps: "The Rim Volcano House" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
@@ -276,18 +281,23 @@ window.TRIP = {
       route: [["hilo_stay", "kvc", "uekahuna", "hilo_stay"]],
       optRoute: [["kvc", "volcanostore", "uekahuna"]] },
 
-    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Punaluʻu 黑沙滩 + 路过火山（待命）", sub: "今天白天开喷概率约 30%（三天里最高）：走火山公园这条线去黑沙滩看海龟，来回两次经过公园，一触发就留下",
+    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "火山公园一整天：走进火山口 + 熔岩海崖日落 + 夜光", sub: "排满：Kīlauea Iki 火山口底、Chain of Craters 一路到海边看日落，回火山口看夜光，Volcano 村吃晚饭",
       items: [
-        { t: "出发前", s: "hilo_stay", x: "看 HVO 和直播：正在喷就直接去公园待着，Punaluʻu 不去了。也看一眼风向：开喷时火山渣、火山灰往南飘，11 号公路以前因此封过路，在 Punaluʻu 可能被挡在封路的另一边" },
-        { t: "9:30 AM", s: "hilo_stay", x: "出发。路过 KTA Puainako（11 号公路边，5:30 开门）买 7 份便当和水，中午在海边野餐" },
-        { t: "约 10:30 AM", s: "uekahuna", x: "进公园（12/9 买的 $30 门票 7 天有效，带好凭证）。平静就只在 Uēkahuna 看 15 分钟，有动静就多待", opt: true },
-        { t: "约 12:00–1:15 PM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟、野餐。离海龟 3 米以上，黑沙不能带走。一有出发信号就马上往回开" },
-        { t: "约 2:00 PM", s: "kvc", x: "回程再经过公园：一触发就留下，按停车顺序找位置。没动静的话，想下车就去 Steam Vents / Steaming Bluff 走 15 分钟（12/9 没去成），不想就直接回家" },
-        { t: "约 3:30–4:00 PM", s: "hilo_stay", x: "回 Hilo 休息。没喷的话晚上在家吃火锅，留一个不喝酒的司机" },
-        { t: "晚上", s: "uekahuna", x: "老规矩：9:30 前有出发信号，想去的人去；更晚的看直播，还在喷就 4:30 起床", opt: true }
+        { t: "出发信号", s: "uekahuna", x: "一整天都在公园里。任何时候 HVO 发「58 号开始」、倾斜仪急降，或者直播里看到竖直的高喷泉，就扔下手上的事去 Uēkahuna / Kīlauea Overlook。Chain of Craters 沿路大多没信号，回到山顶第一件事看通知" },
+        { t: "10:00 AM", s: "hilo_stay", x: "出发：在 Hilo 加满油，KTA Puainako 买 7 份便当、零食、每人 2 升水（公园里买不到吃的）" },
+        { t: "约 10:45 AM", s: "kiki_trail", x: "打 (808) 985-6011 问两件事：Kīlauea Iki 步道开不开、Mauna Ulu 到 Puʻu Huluhulu 的步道开不开" },
+        { t: "11:00 AM–2:00 PM", s: "kiki_trail", x: "Kīlauea Iki 环线 4 英里：下到 1959 年熔岩湖凝固后的火山口底，横穿过去再上来。在步道口先吃便当。观景台有旱厕" },
+        { t: "2:15 PM", s: "kvc", x: "开下 Chain of Craters Road，一路停：" },
+        { t: "约 2:45–4:15 PM", s: "mauna_ulu", x: "Mauna Ulu → Puʻu Huluhulu 小山顶，往返 2.5 英里，看盾状火山和东裂谷。步道关了就只在停车场看" },
+        { t: "约 4:30–5:15 PM", s: "puuloa", x: "Puʻu Loa 岩画，木栈道往返约 45 分钟，趁天亮走" },
+        { t: "约 5:30–6:00 PM", s: "holei", x: "路的尽头 · Hōlei 熔岩海崖看日落（约 5:50）。尽头有旱厕" },
+        { t: "6:00–6:45 PM", s: "kvc", x: "慢慢开回山顶：弯多、坡陡、没路灯，常有夏威夷雁横穿马路。回到有信号的地方先看通知" },
+        { t: "6:45–7:30 PM", s: "uekahuna", x: "Uēkahuna / Kīlauea Overlook 看火山口夜光。正在喷就多待" },
+        { t: "7:45 PM", s: "lanikai", x: "晚饭 Lanikai Brewing（Volcano 村，厨房开到 8:30，下午先打电话说 7 个人）。Lava Rock 8 点关门，来不及" },
+        { t: "约 9:00 PM", s: "hilo_stay", x: "回 Hilo，换精神好的人开车。半夜开喷：看直播，还在喷就 4:30 起床" }
       ],
-      tips: ["出发信号：HVO 发「58 号开始」通知、倾斜仪急降，或者直播里看到竖直的高喷泉。低喷泉不算。", "Hilo → 公园约 1 小时，公园 → Punaluʻu 约 45 分钟。整天开车约 4 小时，下午早点回家歇着，明天是轻松日。"],
-      route: [["hilo_stay", "kvc", "punaluu", "kvc", "hilo_stay"]] },
+      tips: ["Punaluʻu 黑沙滩挪到 12/13 去机场的路上（走南线，顺便最后看一眼火山）。火锅挪到 12/11。", "12/9 的门票 7 天有效，带好凭证。"],
+      route: [["hilo_stay", "kiki_trail", "mauna_ulu", "puuloa", "holei", "uekahuna", "lanikai", "hilo_stay"]] },
 
     { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Hilo 轻松日 + Mauna Kea 星空（待命）", sub: "上午 Akaka 和 Suisan poke，下午休息，傍晚没喷就上 Mauna Kea 游客中心看日落和星星",
       items: [
@@ -298,7 +308,7 @@ window.TRIP = {
         { t: "约 11:45 AM", s: "suisan", x: "Suisan poke（周五 9–3，周三周日休息；没有座位，好的早卖完）。拿到对面 Liliʻuokalani 日式公园吃，顺便走到椰子岛；下雨就在车里吃" },
         { t: "12:45–4:00 PM", s: "hilo_stay", x: "回家午睡休息。想出门就去 5 分钟外的 Rainbow Falls 看一眼" },
         { t: "白天开喷", s: "uekahuna", x: "出发信号一来就直接去公园：路上在 KTA Puainako（11 号公路边，开到 10 点）买便当，油保持半箱以上。停车顺序：Uēkahuna → Kīlauea Overlook → KMC → Steam Vents → 游客中心 / Volcano House", opt: true },
-        { t: "约 4:45 PM", s: "mkvis", x: "还没喷：上 Mauna Kea 游客中心（约 1 小时，海拔约 2,800 米）看日落（约 5:50）和星星，只到游客中心不上山顶。出发前看 Mauna Kea 天气预报（MKWC）和游客中心网站，12 月常因结冰、大风临时封路；封了就在家休息。到游客中心是铺装路，普通车能开，再往上要四驱，租车合同也不允许。晚饭带便当上山或回来吃，约 8:30 回 Hilo。天黑后 0–5 °C，带厚外套；到了先歇 30 分钟，头疼恶心就下山" },
+        { t: "约 4:45 PM", s: "mkvis", x: "还没喷：上 Mauna Kea 游客中心（约 1 小时，海拔约 2,800 米）看日落（约 5:50）和星星，只到游客中心不上山顶。出发前看 Mauna Kea 天气预报（MKWC）和游客中心网站，12 月常因结冰、大风临时封路；封了就在家休息。到游客中心是铺装路，普通车能开，再往上要四驱，租车合同也不允许。晚饭吃火锅：中午后在家先吃，或者看完星星回来吃，约 8:30 回 Hilo。天黑后 0–5 °C，带厚外套；到了先歇 30 分钟，头疼恶心就下山" },
         { t: "夜里", s: "uekahuna", x: "晚上 9:30 前有出发信号：想去的人去。更晚才开喷：收到通知的人看一眼直播，还在喷就 4:30 叫大家起床", opt: true }
       ],
       tips: ["开喷预案：白天开喷就把 Hilo 这些地方都扔掉，直接去公园，在园里待到天黑。", "为什么改：HVO 12/4 的预报最可能在 12/9–12/10 开喷，喷泉一般不到 12 小时，夜里看最震撼。所以这天晚上留给火山，Mauna Kea 星空挪到 12/11 从 Kona 回来的路上。", "开喷的时候停车场会满、路上会堵，早点到；按园方指示走，下风方向的观景点可能临时关闭，会落火山渣和细玻璃丝。二氧化硫高的时候，有哮喘等呼吸道问题的人少待。"],
@@ -321,19 +331,18 @@ window.TRIP = {
       optRoute: [["hilo_stay", "kvc", "puho", "manta"]],
       route: [["hilo_stay", "aliigardens", "superj", "puho", "konafm", "brokedamouth", "manta", "hilo_stay"]] },
 
-    { id: "d9", date: "12/13", dow: "周日", island: "big", title: "Kahaluʻu 海龟 + 返程", sub: "8 点退房去 Kona，Kahaluʻu 看海龟，镇上午饭、逛逛，再去机场",
+    { id: "d9", date: "12/13", dow: "周日", island: "big", title: "南线去机场：最后看一眼火山 + Punaluʻu 黑沙滩", sub: "7:30 退房，经过火山公园和黑沙滩，沿 11 号公路去 Kona，Tante's 午饭，3:15 还车",
       items: [
-        { t: "8:00 AM", s: "hilo_stay", x: "退房出发，走 Saddle Road 去 Kona（约 2 小时）" },
-        { t: "约 10:15–11:30 AM", s: "kahaluu", x: "Kahaluʻu 海滩看海龟（岸上看，返程日不下水）" },
-        { t: "", s: "berrybird", x: "12/12 没喝上的话：从 Kahaluʻu 去吃午饭的路上顺路买 BerryBird（周日开）", opt: true },
-        { t: "约 12:00 PM", s: "tantes", x: "午饭 Tante's Local Grindz：牛尾 loco moco（周日 3 点关门）" },
-        { t: "约 1:15 PM", s: "kona", x: "Kona 镇海边步道、买伴手礼" },
-        { t: "3:15–3:30 PM", fixed: true, s: "koaap", x: "到机场还车（不要卡 4:30 的预约时间）" },
+        { t: "7:30 AM", s: "hilo_stay", x: "退房出发，走南线（11 号公路）" },
+        { t: "约 8:30 AM", s: "uekahuna", x: "火山公园最后看一眼（正在喷就多待，但最晚 11:30 离开公园直奔机场）" },
+        { t: "约 9:30–10:15 AM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟（离 3 米以上，黑沙不能带走）。车里全是行李，留 1 个人看车" },
+        { t: "约 12:45 PM", s: "tantes", x: "沿 11 号公路到 Kona（约 2 小时 15 分），午饭 Tante's Local Grindz（周日 10–3）" },
+        { t: "约 1:45 PM", s: "kona", x: "Kona 镇海边步道、买伴手礼；加油" },
+        { t: "3:15–3:30 PM", fixed: true, s: "koaap", x: "到机场还车" },
         { t: "4:47 PM", fixed: true, s: "koaap", x: "AS404 起飞，11:59 PM 到 SFO" }
       ],
-      tips: ["开喷预案：最好的后手。正在喷或刚喷过，8 点从 Hilo 出发走南边：8:45 起在火山公园，最晚 11:30 离开，沿 11 号公路直奔 Kona 机场（约 2 小时 20 分），Kahaluʻu 和 Tante's 都取消，3:15 前还车。", "行李整天在车里：放后备箱、盖好，停车时车里别留贵重东西。", "Puʻuhonua 和 Super J\u2019s 在 12/12（Super J\u2019s 周日不开）。"],
-      optRoute: [["hilo_stay", "kvc", "kahaluu"]],
-      route: [["hilo_stay", "kahaluu", "kona", "koaap"]],
+      tips: ["备用：火山灰让 11 号公路封了，就从公园退回 Hilo，走 Saddle Road 去机场（约 2.5 小时），3:15 前还车来得及。", "行李整天在车里：放后备箱盖好，停车时车里别留贵重东西。", "Kahaluʻu 拿掉了，海龟在 Punaluʻu 看。"],
+      route: [["hilo_stay", "uekahuna", "punaluu", "tantes", "kona", "koaap"]],
       flight: { from: "koaap", to: "SFO", label: "AS404 · 4:47–11:59 PM" } }
   ],
 
@@ -341,6 +350,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/10 9:45 改成排满的火山日：Kīlauea Iki 火山口底、Chain of Craters 一路到海崖看日落、回火山口看夜光、Volcano 村晚饭。Punaluʻu 挪到 12/13 走南线去机场的路上，Kahaluʻu 拿掉。", day: "d6" },
       { x: "12/10 8:06 大家嫌今天无聊：今天和明天对调。今天就走火山公园这条线去 Punaluʻu 黑沙滩（今天白天开喷概率最高，顺路守着），晚上火锅；12/11 改成 Akaka + Suisan + 傍晚上 Mauna Kea 看日落和星星。", day: "d6" },
       { x: "12/10 重排后三天：12/11 走火山公园这条线去 Punaluʻu 黑沙滩（开喷就留在公园）；12/12 睡到 9:30 再走 Saddle Road 去 Kona，BerryBird、Super J\u2019s、Puʻuhonua、Broke Da Mouth、魔鬼鱼；12/13 不变。要先确认魔鬼鱼是浮潜还是背气瓶潜水。", day: "d8" },
       { x: "12/10 7:40 火口很平静，倾斜仪没泄压，58 号是推迟了，没有取消。今天改成看到真开喷（HVO 通知、倾斜仪急降、直播里的高喷泉）再出发，低喷泉不算。上午 Akaka 和 Suisan，下午休息，没喷就吃火锅。", day: "d6" },
