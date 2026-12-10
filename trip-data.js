@@ -276,17 +276,20 @@ window.TRIP = {
       route: [["hilo_stay", "kvc", "uekahuna", "hilo_stay"]],
       optRoute: [["kvc", "volcanostore", "uekahuna"]] },
 
-    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo 轻松日 + 火山待命", sub: "白天 Akaka Falls 和 poke，下午休息；傍晚开喷就去，没喷就在家吃火锅",
+    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo 轻松日 + 火山待命", sub: "昨天在园里等了 7 小时没喷。今天看到真开喷再出发：上午 Akaka 和 poke，下午休息，没喷就在家吃火锅",
       items: [
-        { t: "睡到自然醒", s: "hilo_stay", x: "昨晚看过火山口夜景了，今天早上不赶" },
-        { t: "约 10:00 AM", s: "akaka", x: "Akaka Falls（8:30–5，非居民 $5/人 + 停车 $10，只收卡，7 人共 $45；厕所关着，只有流动厕所）。一圈步道 0.4 英里" },
-        { t: "约 11:15 AM", s: "htbg", x: "Hawaii Tropical Bioreserve Garden（不想走就跳过）", opt: true },
-        { t: "12:30 PM", s: "suisan", x: "Suisan poke 午饭" },
-        { t: "下午", s: "hilotown", x: "回住处休息，随时刷 USGS 摄像头" },
-        { t: "傍晚", s: "uekahuna", x: "待命：开喷了就去火山公园（45 分钟）看夜里的喷泉；没喷就在家吃火锅，早点睡" }
+        { t: "出发信号", s: "uekahuna", x: "昨天的教训：低喷泉不算出发信号，昨天等了 7 小时也没喷。今天三种情况才出发：HVO 发「58 号开始」通知；倾斜仪开始急降；有人在直播里看到竖直的高喷泉。HVO 通知通常晚 30–60 分钟，看到直播确认就先走。一次喷发 6–12 小时，开喷后 1.5–2 小时到也来得及" },
+        { t: "7:45–9:30 AM", s: "hilo_stay", x: "在家慢慢吃早饭。7:40 两个火口都很平静，倾斜仪没泄压，今天白天开喷约三成、今晚约两成。9 点以后看 HVO 今天的每日更新。出门前确认昨晚在 Keaʻau 把油加满了" },
+        { t: "约 9:45 AM", s: "akaka", x: "出发去 Akaka Falls（10:15–11:00）：8:30–5 开放，非居民 $5/人 + 停车 $10，只收卡；厕所关着，只有流动厕所。一圈 0.4 英里，有台阶。从这里开喷了直接去公园约 1 小时 20 分钟" },
+        { t: "约 11:15 AM", s: "htbg", x: "Hawaii Tropical Bioreserve Garden：建议跳过，留体力给火山", opt: true },
+        { t: "约 11:45 AM", s: "suisan", x: "Suisan poke（周四 9–3，周三周日休息；没有座位，好的早卖完）。拿到对面 Liliʻuokalani 日式公园吃，顺便走到椰子岛；下雨就在车里吃" },
+        { t: "12:45–4:00 PM", s: "hilo_stay", x: "回家午睡休息。想出门就去 5 分钟外的 Rainbow Falls 看一眼" },
+        { t: "白天开喷", s: "uekahuna", x: "出发信号一来就直接去公园：路上在 KTA Puainako（11 号公路边，开到 10 点）买便当，油保持半箱以上。停车顺序：Uēkahuna → Kīlauea Overlook → KMC → Steam Vents → 游客中心 / Volcano House", opt: true },
+        { t: "约 5:30 PM", s: "hilo_stay", x: "还没喷：在家吃火锅，留一个不喝酒的司机，早点睡" },
+        { t: "夜里", s: "uekahuna", x: "晚上 9:30 前有出发信号：想去的人去。更晚才开喷：收到通知的人看一眼直播，还在喷就 4:30 叫大家起床", opt: true }
       ],
       tips: ["开喷预案：白天开喷就把 Hilo 这些地方都扔掉，直接去公园，在园里待到天黑。", "为什么改：HVO 12/4 的预报最可能在 12/9–12/10 开喷，喷泉一般不到 12 小时，夜里看最震撼。所以这天晚上留给火山，Mauna Kea 星空挪到 12/11 从 Kona 回来的路上。", "开喷的时候停车场会满、路上会堵，早点到；按园方指示走，下风方向的观景点可能临时关闭，会落火山渣和细玻璃丝。二氧化硫高的时候，有哮喘等呼吸道问题的人少待。"],
-      route: [["hilo_stay", "akaka", "htbg", "suisan", "hilo_stay"]] },
+      route: [["hilo_stay", "akaka", "suisan", "hilo_stay"]] },
 
     { id: "d7", date: "12/11", dow: "周五", island: "big", title: "火山待命日 + Mauna Kea 星空", sub: "最可能开喷的日子：不出远门，白天在 Hilo 慢慢逛，傍晚看情况去火山或上 Mauna Kea",
       items: [
@@ -341,6 +344,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/10 7:40 火口很平静，倾斜仪没泄压，58 号是推迟了，没有取消。今天改成看到真开喷（HVO 通知、倾斜仪急降、直播里的高喷泉）再出发，低喷泉不算。上午 Akaka 和 Suisan，下午休息，没喷就吃火锅。", day: "d6" },
       { x: "12/9 15:15 改成先看油表：续航 50 英里以上就不出园，回 Hilo 时在 Keaʻau Shell 加；不够就 7 个人一起出园加油、在 Volcano 村早吃晚饭，4:45 前回来。不分头。", day: "d5" },
       { x: "12/9 15:09 活动变弱，今晚到明天最可能开喷。不回 Hilo：大部分人留在 Uēkahuna 看，车出园加油、打包晚饭，4:45 碰头，在观景位吃晚饭看夜光，7:30 还没喷就回 Hilo，火锅挪到明天。", day: "d5" },
       { x: "12/9 13:29 西南火口又持续低喷，估计 2–4 点开喷：不去 Steam Vents 了，在 Uēkahuna 原地等着，上厕所分批走路去，Steam Vents / Steaming Bluff 改成备选。", day: "d5" },
