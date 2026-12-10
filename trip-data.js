@@ -282,22 +282,22 @@ window.TRIP = {
       route: [["hilo_stay", "kvc", "uekahuna", "hilo_stay"]],
       optRoute: [["kvc", "volcanostore", "uekahuna"]] },
 
-    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "火山公园舒服的一天：边吃边看火山口、品酒、海崖日落、夜光", sub: "不爬山不走熔岩地：游客中心、The Rim 窗边午饭、酒庄、Chain of Craters 开车兜风到海边看日落，回火山口看夜光",
+    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Kīlauea Iki 火山口底 + 岩画 + 海崖日落 + 夜光", sub: "先走 Kīlauea Iki 环线，下午 Chain of Craters 看岩画、海崖日落，回火山口看夜光",
       items: [
         { t: "出发信号", s: "uekahuna", x: "任何时候 HVO 发「58 号开始」、倾斜仪急降，或者直播里看到竖直的高喷泉，就去 Uēkahuna / Kīlauea Overlook" },
-        { t: "约 11:00 AM", s: "kvc", x: "Kīlauea 游客中心（12/9 去过，开着）看展；然后 Steam Vents → Steaming Bluff 平路走几分钟看火山口" },
-        { t: "12:00 PM", s: "therim", x: "午饭 The Rim（11–2:30），坐窗边看火山口。先打 (808) 930-6910 说 7 个人" },
-        { t: "约 1:15 PM", s: "therim", x: "隔壁 Volcano Art Center 画廊逛一下" },
-        { t: "约 1:45 PM", s: "kiki", x: "Kīlauea Iki 观景台：车边走几步就能看到整个火山口", opt: true },
-        { t: "约 2:30–3:30 PM", s: "winery", x: "Volcano Winery 品酒（12–5:30），开车的人不喝" },
-        { t: "约 3:45 PM", s: "holei", x: "开 Chain of Craters Road 兜风下到海边，路上在 Pauahi 火山口、Kealakomo 观景台停车看看，都是下车就到" },
-        { t: "约 5:15–6:00 PM", s: "holei", x: "路尽头的熔岩海崖看日落（约 5:50），尽头有厕所。沿路没信号，回到山顶先看通知" },
+        { t: "约 11:00 AM–1:45 PM", s: "kiki_trail", x: "Kīlauea Iki 环线 3.3 英里：下到 1959 年的熔岩湖底，横穿再上来，回程多是上坡。观景台停车场满了就停 Nāhuku 或 Devastation。观景台有厕所" },
+        { t: "约 2:00 PM", s: "therim", x: "午饭：带了便当就在步道口吃。没带就去 The Rim（午市 2:30 结束，在步道上先打 (808) 930-6910 订 7 人），订不上就去 KMC 杂货店买" },
+        { t: "约 2:30 PM", s: "kvc", x: "开 Chain of Craters Road 下山" },
+        { t: "3:00–4:30 PM", s: "mauna_ulu", x: "看腿决定：还有劲就走 Puʻu Huluhulu 小山顶（往返 2.5 英里，熔岩地）。走不动就在 Mauna Ulu 停车场下车看看，直接去岩画", opt: true },
+        { t: "约 3:30–4:30 PM", s: "puuloa", x: "Puʻu Loa 岩画，木栈道往返约 45 分钟（走了 Mauna Ulu 就改成 4:50–5:40）" },
+        { t: "约 5:50 PM", s: "holei", x: "路尽头的熔岩海崖看日落，尽头有厕所。沿路没信号，回到山顶先看通知" },
         { t: "约 6:45 PM", s: "uekahuna", x: "Uēkahuna / Kīlauea Overlook 看火山口夜光，正在喷就多待" },
         { t: "约 7:30 PM", s: "lanikai", x: "晚饭 Lanikai Brewing（Volcano 村，厨房开到 8:30，先打电话说 7 个人）" },
         { t: "约 9:00 PM", s: "hilo_stay", x: "回 Hilo" }
       ],
       tips: ["Punaluʻu 黑沙滩挪到 12/13 去机场的路上。火锅挪到 12/11。", "12/9 的门票 7 天有效，带好凭证。"],
-      route: [["hilo_stay", "kvc", "therim", "winery", "holei", "uekahuna", "lanikai", "hilo_stay"]] },
+      route: [["hilo_stay", "kiki_trail", "therim", "puuloa", "holei", "uekahuna", "lanikai", "hilo_stay"]],
+      optRoute: [["therim", "mauna_ulu", "puuloa"]] },
 
     { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Hilo 轻松日 + Mauna Kea 星空（待命）", sub: "上午 Akaka 和 Suisan poke，下午休息，傍晚没喷就上 Mauna Kea 游客中心看日落和星星",
       items: [
@@ -350,6 +350,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/10 10:10 大家决定：先走 Kīlauea Iki 环线，下午 Chain of Craters 看岩画和海崖日落；Mauna Ulu 看体力再定；酒庄不去了。", day: "d6" },
       { x: "12/10 10:02 改成舒服版：不爬山，游客中心、The Rim 窗边午饭、酒庄品酒、Chain of Craters 开车兜风到海崖看日落、火山口夜光、Lanikai 晚饭。", day: "d6" },
       { x: "12/10 9:45 改成排满的火山日：Kīlauea Iki 火山口底、Chain of Craters 一路到海崖看日落、回火山口看夜光、Volcano 村晚饭。Punaluʻu 挪到 12/13 走南线去机场的路上，Kahaluʻu 拿掉。", day: "d6" },
       { x: "12/10 8:06 大家嫌今天无聊：今天和明天对调。今天就走火山公园这条线去 Punaluʻu 黑沙滩（今天白天开喷概率最高，顺路守着），晚上火锅；12/11 改成 Akaka + Suisan + 傍晚上 Mauna Kea 看日落和星星。", day: "d6" },
