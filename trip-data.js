@@ -263,16 +263,18 @@ window.TRIP = {
         { t: "12:04 更新", s: "uekahuna", x: "12:04 直播还没开喷，北火口一阵强一阵弱。HVO 早上 9:22 说今天或明天最可能。下午的原则：一直待在离火山口 15 分钟以内，不出公园（出去再进要排入口的队，一开喷入口就堵），每 10 分钟看一次直播" },
         { t: "1:30 PM 更新", s: "uekahuna", x: "13:29 西南火口又回到持续低喷泉加溢流，估计 2–4 点之间正式开喷。下午不去 Steam Vents 了，车别挪：已经在 Uēkahuna 或 Kīlauea Overlook 停好车的，就原地等，轮流在车里休息；还没停车的，先开到 Kīlauea Military Camp 上厕所，再去 Uēkahuna 占位。上厕所分批走路去（到 KMC 单程约 20 分钟），车和至少 2 个人一直留在观景位" },
         { t: "备选", s: "steamvents", x: "Uēkahuna 停不进、风向变了或者园方临时封闭，就退到 Steam Vents 停车，走平路到 Steaming Bluff 看。这里没有厕所", opt: true },
-        { t: "3:15 PM 分头", s: "uekahuna", x: "15:09 活动变弱，下午开喷可能变小，今晚到明天最可能。不回 Hilo，分头行动：4–5 个人留在 Uēkahuna 观景位继续看（带水、零食、外套雨具，要上厕所的先让车顺路放到 KMC）；司机带 1–2 人开车出园加油、买晚饭。约好 4:45 在 Uēkahuna 碰头，信号不好也知道去哪找人" },
-        { t: "约 3:30 PM", s: "volcanostore", x: "Volcano Store 加油（5 AM–6:30 PM，贵一点，没厕所）。隔壁 Lanikai Brewing 打包 7 人晚饭（厨房开到 8:30，披萨等，可以顺便上厕所）；或者先打电话 (808) 967-8526 给 Lava Rock Cafe 订外带。门票凭证放仪表盘上，再进园出示" },
-        { t: "约 4:30 PM", s: "uekahuna", x: "车回来：Uēkahuna 有位就停，没位就停 KMC 或 Kīlauea Overlook，走过去会合。车不在时开喷了也不怕，人已经在最好的观景位上" },
-        { t: "5:00 PM", s: "uekahuna", x: "在观景位或车里吃打包的晚饭，车位不用挪。The Rim 订了的话打电话取消。（原计划：The Rim（Volcano House，窗外就是火山口；晚市 5–8:30，必须订位）：电话 (808) 930-6910 或官网在线订。订不到就去 Volcano 村的 Kīlauea Lodge。5 点前就开喷的话，可以照常去 The Rim 边吃边看，也可以留一个人守着观景位，把饭打包带过去" },
+        { t: "3:20 PM 先看油表", s: "uekahuna", x: "车上显示的续航按八折算。还能跑 50 英里以上 → 走 A：现在不出园加油，车位不动，回 Hilo 路上在 Keaʻau 的 Shell（24 小时，就在 11 号公路边）加满。不到 50 英里 → 走 B：7 个人一起现在出园加油，顺便早点吃晚饭。不分头" },
+        { t: "A：不出园", s: "therim", x: "车位不动。4:30 在 The Rim 下单打包（开喷那晚打包要等很久），5:00 订了位的就在 The Rim 吃，窗外就是火山口。然后 5:45–7:00 看夜光" },
+        { t: "B：约 3:25–4:45", s: "volcanostore", x: "全车一起出园，到 Volcano Store 6–8 分钟（营业到 6:30，过了今天就加不了）。路上打 (808) 967-8526 给 Lava Rock Cafe 订 7 人桌或打包，有厕所、暖和；隔壁 Lanikai Brewing 也行。点菜时就买单，开喷了打包就走，到公园门口 5–8 分钟。4:45 前进园，比 5–9 点下班看夜光的车早" },
+        { t: "停车顺序", s: "uekahuna", x: "进园或开喷时按这个顺序找车位：Uēkahuna → Kīlauea Overlook → KMC（走到 Overlook）→ Steam Vents / Steaming Bluff → 游客中心 / Volcano House 火山口边" },
+        { t: "5:00 PM", s: "uekahuna", x: "晚饭见上面 A / B。（The Rim（Volcano House，窗外就是火山口；晚市 5–8:30，必须订位）：电话 (808) 930-6910 或官网在线订。订不到就去 Volcano 村的 Kīlauea Lodge。5 点前就开喷的话，可以照常去 The Rim 边吃边看，也可以留一个人守着观景位，把饭打包带过去" },
         { t: "5:45–7:00 PM", s: "uekahuna", x: "Kīlauea Overlook / Uēkahuna 看日落和火山口夜光；开喷后停车场很快满，提前占好位置；满了就停 Uēkahuna Bluff 那边的停车场，或者停 Volcano House / Kīlauea Military Camp 走过去。公园提醒 5–9 点 Kīlauea Overlook 一带车会排满 Crater Rim Drive，早点到。Keanakākoʻi 和老 Crater Rim Drive 一带因为火山活动封闭了，别去。已经开喷就多待，看完再走" },
         { t: "夜里", s: "uekahuna", x: "夜里的规则：10 点前开喷就去。半夜才开喷：收到 USGS 通知的人看一眼摄像头，还在喷就叫大家 4:30 起床出发，天亮前到（天黑最好看，也比熬夜轻松）。有的喷发不到 6 小时就停，别等到天亮以后。油箱保持半箱以上，夜里换没累着的人开车", opt: true },
-        { t: "约 7:30 PM", s: "hilo_stay", x: "到 7:30 还没开喷就回 Hilo（油已经加满），换没累着的人开车。火锅挪到明天" }
+        { t: "约 7:30 PM", s: "hilo_stay", x: "到 7:30 还没开喷就回 Hilo，换没累着的人开车；走 A 的一定在 Keaʻau Shell 加满。开喷了最晚待到 9:30–10 点再回。火锅挪到明天" }
       ],
       tips: ["开喷预案：这天本来就在园里，最理想。正在喷或快喷了，就在园里多待、天黑后看红光，Punaluʻu 和熔岩洞砍掉。下风方向的观景点可能临时关闭，按园方指示走。", "只想看看火山口、不执着于看喷发，就按原计划走，不用改。", "Chain of Craters 公路下到海边往返约 2 小时，这天排不下了。", "熔岩洞改成 Kazumura：原来的 Kula Kai 在 Ocean View，从公园过去再回 Hilo 要多开约 4 小时。Kula Kai 留作备选。"],
-      route: [["hilo_stay", "kvc", "uekahuna", "volcanostore", "uekahuna", "hilo_stay"]] },
+      route: [["hilo_stay", "kvc", "uekahuna", "hilo_stay"]],
+      optRoute: [["kvc", "volcanostore", "uekahuna"]] },
 
     { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo 轻松日 + 火山待命", sub: "白天 Akaka Falls 和 poke，下午休息；傍晚开喷就去，没喷就在家吃火锅",
       items: [
@@ -339,6 +341,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/9 15:15 改成先看油表：续航 50 英里以上就不出园，回 Hilo 时在 Keaʻau Shell 加；不够就 7 个人一起出园加油、在 Volcano 村早吃晚饭，4:45 前回来。不分头。", day: "d5" },
       { x: "12/9 15:09 活动变弱，今晚到明天最可能开喷。不回 Hilo：大部分人留在 Uēkahuna 看，车出园加油、打包晚饭，4:45 碰头，在观景位吃晚饭看夜光，7:30 还没喷就回 Hilo，火锅挪到明天。", day: "d5" },
       { x: "12/9 13:29 西南火口又持续低喷，估计 2–4 点开喷：不去 Steam Vents 了，在 Uēkahuna 原地等着，上厕所分批走路去，Steam Vents / Steaming Bluff 改成备选。", day: "d5" },
       { x: "12/9 12:04 直播还没开喷。下午改成：在公园里轻松逛 Steam Vents / Steaming Bluff，2 点后去 Volcano House 休息，4 点看情况决定去观景点、吃晚饭看夜光，还是早点回 Hilo。不出公园、不去酒庄。", day: "d5" },
