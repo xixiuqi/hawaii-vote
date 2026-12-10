@@ -37,6 +37,7 @@ window.TRIP = {
     winery: { name: "Volcano Winery", island: "big", type: "food", ll: [19.4456972, -155.2848083], desc: "公园门口外几分钟的小酒庄，品酒室很舒服，有本地水果酒和自家茶；12:00–5:30。开车的人别喝。", price: "品酒约 $15–25/人", maps: "Volcano Winery" },
     southpoint: { name: "Ka Lae / South Point（美国最南端）", island: "big", type: "sight", ll: [18.9136, -155.6811], desc: "美国 50 个州的最南端，海崖很高，风很大，傍晚看日落。路是铺装的，但大部分只有一条车道，会车靠右让一下。不去 Green Sand Beach：那段土路租车合同禁止开，走过去来回 5 英里。", price: "免费", maps: "Ka Lae South Point Hawaii" },
     waikoloa_petro: { name: "Waikoloa 岩画区", island: "big", type: "sight", ll: [19.9214, -155.8856], desc: "Kings' Shops 停车场（加油站旁）走 5 分钟到 King's Trail 上的岩画区，免费；路是碎石熔岩地，穿包头鞋，带水。", price: "免费", maps: "Waikoloa Petroglyph Preserve" },
+    kaucoffee: { name: "Kaʻū Coffee Mill（Pāhala）", island: "big", type: "food", ll: [19.2195, -155.4900], desc: "Kaʻū 咖啡（有人觉得不输 Kona）的咖啡园和烘焙厂：免费试喝、看烘焙，夏威夷果。每天 9–4；免费导览周一到周五 11 点和 1 点（约 20 分钟），不用预约。有厕所。", price: "试喝免费", maps: "Kau Coffee Mill Pahala" },
     therim: { name: "The Rim（Volcano House）", island: "big", type: "food", ll: [19.42856, -155.25837], desc: "公园里 Volcano House 酒店的餐厅，窗外就是火山口，天黑后边吃边看红光或喷泉。晚市 5–8:30，必须订位：(808) 930-6910。", price: "$20–60/人", maps: "The Rim Volcano House" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
@@ -288,15 +289,16 @@ window.TRIP = {
       items: [
         { t: "为什么能走远", s: "uekahuna", x: "火口一早很平静、倾斜仪平、地震震颤低，正式开喷前通常还有 1–2 小时的持续低喷泉，所以接下来几个小时开喷可能性小。但 HVO 的窗口仍然包括今天，不能说今天一定不喷。HVO 还说就算开喷，火山渣主要落在封闭区，对道路影响小。离公园最远约 1.5 小时，收到出发信号就往回开" },
         { t: "约 11:15 AM–2:00 PM", s: "kiki_trail", x: "Kīlauea Iki 环线 3.3 英里，带着在 Volcano 村买的午饭和水。观景台停车场满了停 Nāhuku 或 Devastation" },
-        { t: "约 2:00 PM", s: "punaluu", x: "往南开去 Punaluʻu（约 55 分钟）。油不到半箱就先在 Volcano Store 加满" },
-        { t: "约 3:00–3:45 PM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟，离 3 米以上，黑沙不能带走" },
-        { t: "约 4:35–5:55 PM", s: "southpoint", x: "Ka Lae / South Point：美国最南端的海崖，看日落（约 5:50）。路是单车道铺装路，慢慢开。不去 Green Sand Beach" },
+        { t: "约 2:00 PM", s: "kaucoffee", x: "往南开（油不到半箱先在 Volcano Store 加满）" },
+        { t: "约 2:45–3:30 PM", s: "kaucoffee", x: "Kaʻū Coffee Mill 咖啡园：免费试喝、看烘焙，买咖啡豆和夏威夷果（4 点关门，今天的导览赶不上，店里随便逛）。有厕所" },
+        { t: "约 3:40–4:20 PM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟（离咖啡园 10 分钟），离 3 米以上，黑沙不能带走" },
+        { t: "约 5:10–5:55 PM", s: "southpoint", x: "Ka Lae / South Point：美国最南端的海崖，看日落（约 5:50）。路是单车道铺装路，慢慢开。不去 Green Sand Beach" },
         { t: "约 7:20–7:45 PM", s: "uekahuna", x: "开回火山公园（约 1 小时 25 分），Uēkahuna / Kīlauea Overlook 看火山口夜光" },
         { t: "约 8:00 PM", s: "lanikai", x: "晚饭 Lanikai Brewing（厨房开到 8:30，下午先打电话说 7 个人、8 点到）" },
         { t: "约 9:45 PM", s: "hilo_stay", x: "回 Hilo，换精神好的人开车" }
       ],
       tips: ["Puʻu Loa 岩画今天去不了（在反方向），改成 12/13 去机场路上看 Waikoloa 岩画。Chain of Craters 不去了。", "South Point Road 以前有租车公司禁止开，看一眼租车合同的限制条款。", "火锅挪到 12/11。"],
-      route: [["hilo_stay", "kiki_trail", "punaluu", "southpoint", "uekahuna", "lanikai", "hilo_stay"]] },
+      route: [["hilo_stay", "kiki_trail", "kaucoffee", "punaluu", "southpoint", "uekahuna", "lanikai", "hilo_stay"]] },
 
     { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Hilo 轻松日 + Mauna Kea 星空（待命）", sub: "上午 Akaka 和 Suisan poke，下午休息，傍晚没喷就上 Mauna Kea 游客中心看日落和星星",
       items: [
@@ -318,9 +320,10 @@ window.TRIP = {
         { t: "8:30–9:15 AM", s: "hilotown", x: "可选：Hilo 周六农夫市集（周六是大集），买水果", opt: true },
         { t: "9:30 AM", s: "hilo_stay", x: "走 Saddle Road 去 Kona（约 1 小时 45 分）。早上开喷就先去公园，最晚 11:30 离开，沿 11 号公路去 Kona，路上正好经过 Puʻuhonua 和 Super J's" },
         { t: "约 11:15 AM", s: "aliigardens", x: "BerryBird Coffee（2:30 关门）+ Aliʻi Gardens 市集" },
-        { t: "约 12:15 PM", s: "superj", x: "午饭 Kaʻaloa's Super J's：laulau、kalua pig（周六 10–3，周日不开，只能今天吃）" },
-        { t: "约 1:00–2:15 PM", s: "puho", x: "Puʻuhonua o Hōnaunau 走一圈（门票按车算，只收卡）。不下魔鬼鱼的人可以去旁边 Two Step 浮潜；晚上下水的人只看不下" },
-        { t: "约 3:00 PM", s: "konafm", x: "Kona 镇：农夫市集（开到 4 点）、海边步道。下水组休息" },
+        { t: "约 12:00–12:45 PM", s: "greenwell", x: "Greenwell Farms 咖啡园（就在 11 号公路边，BerryBird 往南约 20 分钟）：免费导览随到随走，每天 8:30–4:30，试喝随便喝" },
+        { t: "约 1:00 PM", s: "superj", x: "午饭 Kaʻaloa's Super J's：laulau、kalua pig（周六 10–3，周日不开，只能今天吃）" },
+        { t: "约 1:45–3:00 PM", s: "puho", x: "Puʻuhonua o Hōnaunau 走一圈（门票按车算，只收卡）。不下魔鬼鱼的人可以去旁边 Two Step 浮潜；晚上下水的人只看不下" },
+        { t: "约 3:30 PM", s: "konafm", x: "Kona 镇：农夫市集（开到 4 点）、海边步道。下水组休息" },
         { t: "4:00 PM", s: "brokedamouth", x: "早晚饭 Broke Da Mouth（周六 4–7:30，4 点一开门就去）。下水组别吃太饱" },
         { t: "5:15 PM", s: "manta", x: "陆地组把下水组送到 Honokōhau 港，5:30 签到。陆地组去 Kona 镇看日落，约 8 点回港口接人" },
         { t: "约 8:30 PM", s: "hilo_stay", x: "回 Hilo，让没下水的人开。如果是浮潜：走 Saddle Road，约 10:15 到家（星星 12/11 在 Mauna Kea 看过了）。如果有人背气瓶潜水：不能走 Saddle Road（潜水后短时间内上高海拔有减压病风险），也不看星星，见下面的提示" }
@@ -328,7 +331,7 @@ window.TRIP = {
       tips: ["⚠ 先确认魔鬼鱼是浮潜还是背气瓶潜水。背气瓶的话，潜水后 12–18 小时内别上高海拔：回 Hilo 的三条路都要翻山（Saddle 约 2,000 米、南线过火山约 1,200 米、北线过 Waimea 约 800 米），最稳妥是这一晚住 Kona。浮潜就没这个问题。", "魔鬼鱼免费取消的截止时间是 12/10 周四下午 3 点。人数要变的话，在这之前改。", "早上开喷的话，先去公园，11:30 前离开，沿 11 号公路去 Kona（约 2.5 小时），5:15 前到港口来得及；BerryBird 和农夫市集就不去了。"],
       warn: ["晚上开回 Hilo 约 2 小时，山路天黑，Saddle Road 上可能起雾。下水的人会累，让陆地组开车。"],
       optRoute: [["hilo_stay", "kvc", "puho", "manta"]],
-      route: [["hilo_stay", "aliigardens", "superj", "puho", "konafm", "brokedamouth", "manta", "hilo_stay"]] },
+      route: [["hilo_stay", "aliigardens", "greenwell", "superj", "puho", "konafm", "brokedamouth", "manta", "hilo_stay"]] },
 
     { id: "d9", date: "12/13", dow: "周日", island: "big", title: "Waikoloa 岩画 + Kahaluʻu 海龟 + 返程", sub: "8 点退房走 Saddle Road，先看岩画，再去 Kahaluʻu、Tante's，3:15 还车",
       items: [
@@ -350,6 +353,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/10 10:45 HVO 10:01 通报：窗口改成今天到 12/12，倾斜仪停在平台上，今天白天开喷约一成。加咖啡园：今天往南路上去 Kaʻū Coffee Mill，12/12 在 Kona 加 Greenwell Farms。", day: "d6" },
       { x: "12/10 10:42 不只守在公园：Kīlauea Iki 走完往南，Punaluʻu 黑沙滩（从 12/13 提前）、South Point 美国最南端看日落，晚上回火山口看夜光。12/13 改回 Saddle Road，加 Waikoloa 岩画。", day: "d6" },
       { x: "12/10 10:10 大家决定：先走 Kīlauea Iki 环线，下午 Chain of Craters 看岩画和海崖日落；Mauna Ulu 看体力再定；酒庄不去了。", day: "d6" },
       { x: "12/10 10:02 改成舒服版：不爬山，游客中心、The Rim 窗边午饭、酒庄品酒、Chain of Craters 开车兜风到海崖看日落、火山口夜光、Lanikai 晚饭。", day: "d6" },
