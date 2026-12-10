@@ -285,9 +285,9 @@ window.TRIP = {
     { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Kīlauea Iki 火山口底 + 岩画 + 海崖日落 + 夜光", sub: "先走 Kīlauea Iki 环线，下午 Chain of Craters 看岩画、海崖日落，回火山口看夜光",
       items: [
         { t: "出发信号", s: "uekahuna", x: "任何时候 HVO 发「58 号开始」、倾斜仪急降，或者直播里看到竖直的高喷泉，就去 Uēkahuna / Kīlauea Overlook" },
-        { t: "约 11:00 AM–1:45 PM", s: "kiki_trail", x: "Kīlauea Iki 环线 3.3 英里：下到 1959 年的熔岩湖底，横穿再上来，回程多是上坡。观景台停车场满了就停 Nāhuku 或 Devastation。观景台有厕所" },
-        { t: "约 2:00 PM", s: "therim", x: "午饭：带了便当就在步道口吃。没带就去 The Rim（午市 2:30 结束，在步道上先打 (808) 930-6910 订 7 人），订不上就去 KMC 杂货店买" },
-        { t: "约 2:30 PM", s: "kvc", x: "开 Chain of Craters Road 下山" },
+        { t: "约 10:50 AM", s: "volcanostore", x: "进公园前在 Volcano 村买午饭和水（下了 11 号公路 2 分钟）：Volcano Store（19 Haunani Rd，有现成三明治、musubi、饮料、水）最快；隔壁一条街的 Kilauea General Store（19-3972 Old Volcano Rd，7–7）有现做潜艇三明治、披萨、香蕉面包。每人至少 1 升水，加点零食" },
+        { t: "约 11:15 AM–2:00 PM", s: "kiki_trail", x: "在步道口先吃一半午饭再出发，剩下的带到火山口底吃。Kīlauea Iki 环线 3.3 英里：下到 1959 年的熔岩湖底，横穿再上来，回程多是上坡。观景台停车场满了就停 Nāhuku 或 Devastation。观景台有厕所" },
+                { t: "约 2:30 PM", s: "kvc", x: "开 Chain of Craters Road 下山" },
         { t: "3:00–4:30 PM", s: "mauna_ulu", x: "看腿决定：还有劲就走 Puʻu Huluhulu 小山顶（往返 2.5 英里，熔岩地）。走不动就在 Mauna Ulu 停车场下车看看，直接去岩画", opt: true },
         { t: "约 3:30–4:30 PM", s: "puuloa", x: "Puʻu Loa 岩画，木栈道往返约 45 分钟（走了 Mauna Ulu 就改成 4:50–5:40）" },
         { t: "约 5:50 PM", s: "holei", x: "路尽头的熔岩海崖看日落，尽头有厕所。沿路没信号，回到山顶先看通知" },
