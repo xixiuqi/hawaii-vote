@@ -35,6 +35,8 @@ window.TRIP = {
     holei: { name: "Chain of Craters 路尽头 · Hōlei 海崖", island: "big", type: "sight", ll: [19.2930, -155.0880], desc: "公路尽头的黑色熔岩海崖，看日落。Hōlei 海拱 2026 年 9 月已经塌了。尽头有旱厕；沿路大多没有手机信号，没有加油、吃饭、饮水的地方。", price: "含在公园门票里", maps: "End of Chain of Craters Road" },
     lanikai: { name: "Lanikai Brewing（Volcano 村）", island: "big", type: "food", ll: [19.4283927, -155.2355041], desc: "公园门口 Volcano 村的精酿啤酒餐厅，披萨、本地鱼；厨房开到 8:30，人多要等，提前打电话。", price: "$20–30/人", maps: "Lanikai Brewing Company Volcano" },
     winery: { name: "Volcano Winery", island: "big", type: "food", ll: [19.4456972, -155.2848083], desc: "公园门口外几分钟的小酒庄，品酒室很舒服，有本地水果酒和自家茶；12:00–5:30。开车的人别喝。", price: "品酒约 $15–25/人", maps: "Volcano Winery" },
+    southpoint: { name: "Ka Lae / South Point（美国最南端）", island: "big", type: "sight", ll: [18.9136, -155.6811], desc: "美国 50 个州的最南端，海崖很高，风很大，傍晚看日落。路是铺装的，但大部分只有一条车道，会车靠右让一下。不去 Green Sand Beach：那段土路租车合同禁止开，走过去来回 5 英里。", price: "免费", maps: "Ka Lae South Point Hawaii" },
+    waikoloa_petro: { name: "Waikoloa 岩画区", island: "big", type: "sight", ll: [19.9214, -155.8856], desc: "Kings' Shops 停车场（加油站旁）走 5 分钟到 King's Trail 上的岩画区，免费；路是碎石熔岩地，穿包头鞋，带水。", price: "免费", maps: "Waikoloa Petroglyph Preserve" },
     therim: { name: "The Rim（Volcano House）", island: "big", type: "food", ll: [19.42856, -155.25837], desc: "公园里 Volcano House 酒店的餐厅，窗外就是火山口，天黑后边吃边看红光或喷泉。晚市 5–8:30，必须订位：(808) 930-6910。", price: "$20–60/人", maps: "The Rim Volcano House" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
@@ -282,22 +284,19 @@ window.TRIP = {
       route: [["hilo_stay", "kvc", "uekahuna", "hilo_stay"]],
       optRoute: [["kvc", "volcanostore", "uekahuna"]] },
 
-    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Kīlauea Iki 火山口底 + 岩画 + 海崖日落 + 夜光", sub: "先走 Kīlauea Iki 环线，下午 Chain of Craters 看岩画、海崖日落，回火山口看夜光",
+    { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Kīlauea Iki 火山口底 + Punaluʻu 黑沙滩 + 美国最南端日落 + 火山夜光", sub: "白天不守着公园：走完 Kīlauea Iki 往南玩，黑沙滩看海龟、South Point 看日落，晚上回火山口看夜光",
       items: [
-        { t: "出发信号", s: "uekahuna", x: "任何时候 HVO 发「58 号开始」、倾斜仪急降，或者直播里看到竖直的高喷泉，就去 Uēkahuna / Kīlauea Overlook" },
-        { t: "约 10:50 AM", s: "volcanostore", x: "进公园前在 Volcano 村买午饭和水（下了 11 号公路 2 分钟）：Volcano Store（19 Haunani Rd，有现成三明治、musubi、饮料、水）最快；隔壁一条街的 Kilauea General Store（19-3972 Old Volcano Rd，7–7）有现做潜艇三明治、披萨、香蕉面包。每人至少 1 升水，加点零食" },
-        { t: "约 11:15 AM–2:00 PM", s: "kiki_trail", x: "在步道口先吃一半午饭再出发，剩下的带到火山口底吃。Kīlauea Iki 环线 3.3 英里：下到 1959 年的熔岩湖底，横穿再上来，回程多是上坡。观景台停车场满了就停 Nāhuku 或 Devastation。观景台有厕所" },
-                { t: "约 2:30 PM", s: "kvc", x: "开 Chain of Craters Road 下山" },
-        { t: "3:00–4:30 PM", s: "mauna_ulu", x: "看腿决定：还有劲就走 Puʻu Huluhulu 小山顶（往返 2.5 英里，熔岩地）。走不动就在 Mauna Ulu 停车场下车看看，直接去岩画", opt: true },
-        { t: "约 3:30–4:30 PM", s: "puuloa", x: "Puʻu Loa 岩画，木栈道往返约 45 分钟（走了 Mauna Ulu 就改成 4:50–5:40）" },
-        { t: "约 5:50 PM", s: "holei", x: "路尽头的熔岩海崖看日落，尽头有厕所。沿路没信号，回到山顶先看通知" },
-        { t: "约 6:45 PM", s: "uekahuna", x: "Uēkahuna / Kīlauea Overlook 看火山口夜光，正在喷就多待" },
-        { t: "约 7:30 PM", s: "lanikai", x: "晚饭 Lanikai Brewing（Volcano 村，厨房开到 8:30，先打电话说 7 个人）" },
-        { t: "约 9:00 PM", s: "hilo_stay", x: "回 Hilo" }
+        { t: "为什么能走远", s: "uekahuna", x: "火口一早很平静、倾斜仪平、地震震颤低，正式开喷前通常还有 1–2 小时的持续低喷泉，所以接下来几个小时开喷可能性小。但 HVO 的窗口仍然包括今天，不能说今天一定不喷。HVO 还说就算开喷，火山渣主要落在封闭区，对道路影响小。离公园最远约 1.5 小时，收到出发信号就往回开" },
+        { t: "约 11:15 AM–2:00 PM", s: "kiki_trail", x: "Kīlauea Iki 环线 3.3 英里，带着在 Volcano 村买的午饭和水。观景台停车场满了停 Nāhuku 或 Devastation" },
+        { t: "约 2:00 PM", s: "punaluu", x: "往南开去 Punaluʻu（约 55 分钟）。油不到半箱就先在 Volcano Store 加满" },
+        { t: "约 3:00–3:45 PM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟，离 3 米以上，黑沙不能带走" },
+        { t: "约 4:35–5:55 PM", s: "southpoint", x: "Ka Lae / South Point：美国最南端的海崖，看日落（约 5:50）。路是单车道铺装路，慢慢开。不去 Green Sand Beach" },
+        { t: "约 7:20–7:45 PM", s: "uekahuna", x: "开回火山公园（约 1 小时 25 分），Uēkahuna / Kīlauea Overlook 看火山口夜光" },
+        { t: "约 8:00 PM", s: "lanikai", x: "晚饭 Lanikai Brewing（厨房开到 8:30，下午先打电话说 7 个人、8 点到）" },
+        { t: "约 9:45 PM", s: "hilo_stay", x: "回 Hilo，换精神好的人开车" }
       ],
-      tips: ["Punaluʻu 黑沙滩挪到 12/13 去机场的路上。火锅挪到 12/11。", "12/9 的门票 7 天有效，带好凭证。"],
-      route: [["hilo_stay", "kiki_trail", "therim", "puuloa", "holei", "uekahuna", "lanikai", "hilo_stay"]],
-      optRoute: [["therim", "mauna_ulu", "puuloa"]] },
+      tips: ["Puʻu Loa 岩画今天去不了（在反方向），改成 12/13 去机场路上看 Waikoloa 岩画。Chain of Craters 不去了。", "South Point Road 以前有租车公司禁止开，看一眼租车合同的限制条款。", "火锅挪到 12/11。"],
+      route: [["hilo_stay", "kiki_trail", "punaluu", "southpoint", "uekahuna", "lanikai", "hilo_stay"]] },
 
     { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Hilo 轻松日 + Mauna Kea 星空（待命）", sub: "上午 Akaka 和 Suisan poke，下午休息，傍晚没喷就上 Mauna Kea 游客中心看日落和星星",
       items: [
@@ -331,18 +330,19 @@ window.TRIP = {
       optRoute: [["hilo_stay", "kvc", "puho", "manta"]],
       route: [["hilo_stay", "aliigardens", "superj", "puho", "konafm", "brokedamouth", "manta", "hilo_stay"]] },
 
-    { id: "d9", date: "12/13", dow: "周日", island: "big", title: "南线去机场：最后看一眼火山 + Punaluʻu 黑沙滩", sub: "7:30 退房，经过火山公园和黑沙滩，沿 11 号公路去 Kona，Tante's 午饭，3:15 还车",
+    { id: "d9", date: "12/13", dow: "周日", island: "big", title: "Waikoloa 岩画 + Kahaluʻu 海龟 + 返程", sub: "8 点退房走 Saddle Road，先看岩画，再去 Kahaluʻu、Tante's，3:15 还车",
       items: [
-        { t: "7:30 AM", s: "hilo_stay", x: "退房出发，走南线（11 号公路）" },
-        { t: "约 8:30 AM", s: "uekahuna", x: "火山公园最后看一眼（正在喷就多待，但最晚 11:30 离开公园直奔机场）" },
-        { t: "约 9:30–10:15 AM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟（离 3 米以上，黑沙不能带走）。车里全是行李，留 1 个人看车" },
-        { t: "约 12:45 PM", s: "tantes", x: "沿 11 号公路到 Kona（约 2 小时 15 分），午饭 Tante's Local Grindz（周日 10–3）" },
-        { t: "约 1:45 PM", s: "kona", x: "Kona 镇海边步道、买伴手礼；加油" },
+        { t: "8:00 AM", s: "hilo_stay", x: "退房出发，走 Saddle Road（约 2 小时）" },
+        { t: "约 10:00–10:45 AM", s: "waikoloa_petro", x: "Waikoloa 岩画区：车停 Kings' Shops 加油站旁，走 5 分钟到 King's Trail，免费。碎石熔岩路，穿包头鞋，带水，上午去不晒" },
+        { t: "约 11:30 AM", s: "kahaluu", x: "Kahaluʻu 海滩看海龟（岸上看）" },
+        { t: "约 12:15 PM", s: "tantes", x: "午饭 Tante's Local Grindz（周日 10–3）" },
+        { t: "约 1:30 PM", s: "kona", x: "Kona 镇海边步道、买伴手礼、加油" },
         { t: "3:15–3:30 PM", fixed: true, s: "koaap", x: "到机场还车" },
         { t: "4:47 PM", fixed: true, s: "koaap", x: "AS404 起飞，11:59 PM 到 SFO" }
       ],
-      tips: ["备用：火山灰让 11 号公路封了，就从公园退回 Hilo，走 Saddle Road 去机场（约 2.5 小时），3:15 前还车来得及。", "行李整天在车里：放后备箱盖好，停车时车里别留贵重东西。", "Kahaluʻu 拿掉了，海龟在 Punaluʻu 看。"],
-      route: [["hilo_stay", "uekahuna", "punaluu", "tantes", "kona", "koaap"]],
+      tips: ["开喷预案：正在喷的话 7:30 出发走南线，在火山公园待到最晚 11:30，沿 11 号公路直奔机场，岩画和 Kahaluʻu 取消。", "行李整天在车里：放后备箱盖好，停车时车里别留贵重东西。"],
+      optRoute: [["hilo_stay", "uekahuna", "koaap"]],
+      route: [["hilo_stay", "waikoloa_petro", "kahaluu", "tantes", "kona", "koaap"]],
       flight: { from: "koaap", to: "SFO", label: "AS404 · 4:47–11:59 PM" } }
   ],
 
@@ -350,6 +350,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/10 10:42 不只守在公园：Kīlauea Iki 走完往南，Punaluʻu 黑沙滩（从 12/13 提前）、South Point 美国最南端看日落，晚上回火山口看夜光。12/13 改回 Saddle Road，加 Waikoloa 岩画。", day: "d6" },
       { x: "12/10 10:10 大家决定：先走 Kīlauea Iki 环线，下午 Chain of Craters 看岩画和海崖日落；Mauna Ulu 看体力再定；酒庄不去了。", day: "d6" },
       { x: "12/10 10:02 改成舒服版：不爬山，游客中心、The Rim 窗边午饭、酒庄品酒、Chain of Craters 开车兜风到海崖看日落、火山口夜光、Lanikai 晚饭。", day: "d6" },
       { x: "12/10 9:45 改成排满的火山日：Kīlauea Iki 火山口底、Chain of Craters 一路到海崖看日落、回火山口看夜光、Volcano 村晚饭。Punaluʻu 挪到 12/13 走南线去机场的路上，Kahaluʻu 拿掉。", day: "d6" },
