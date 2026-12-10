@@ -28,6 +28,7 @@ window.TRIP = {
     tknoodle: { name: "TK Noodle House（Kona）", island: "big", type: "food", ll: [19.63973, -155.99221], desc: "4.7★ 亚洲面馆，量大：牛尾河粉、香脆整条红鲷鱼、辣牛小排拉面、牛尾泡菜炒饭。午市 12–3，晚市 5–10:30。只收现金；柜台点餐，7 人可能要分桌。", price: "$20–30/人", maps: "TK Noodle House 75 Hanama Pl Kailua-Kona" },
     costcokona: { name: "Costco（Kona）", island: "big", type: "food", ll: [19.68495, -156.01643], desc: "大岛唯一一家 Costco，在机场和 Kona 镇之间，Hwy 19 旁边。周一到周五 10–8:30，加油站开到 10 点。", maps: "Costco 73-5600 Maiau St Kailua-Kona" },
     steamvents: { name: "Steam Vents / Steaming Bluff（Kūkamāhuākea / Wahinekapu）", island: "big", type: "sight", ll: [19.431324, -155.2679173], desc: "火山口边的蒸汽口，平路几分钟走到 Steaming Bluff 看火山口；开喷时也是观景点。没有厕所。Sulphur Banks 木栈道从这一头进（桥封了）。", price: "含在公园门票里", maps: "Steam Vents Hawaii Volcanoes National Park" },
+    volcanostore: { name: "Volcano Store（加油）+ Lanikai Brewing", island: "big", type: "food", ll: [19.4284706, -155.2354681], desc: "Volcano 村里离公园最近的加油站，5 AM–6:30 PM，油价偏贵，没厕所。隔壁 Lanikai Brewing 能打包晚饭（厨房 11–8:30）。", price: "", maps: "Volcano Store 19 Haunani Rd Volcano HI" },
     therim: { name: "The Rim（Volcano House）", island: "big", type: "food", ll: [19.42856, -155.25837], desc: "公园里 Volcano House 酒店的餐厅，窗外就是火山口，天黑后边吃边看红光或喷泉。晚市 5–8:30，必须订位：(808) 930-6910。", price: "$20–60/人", maps: "The Rim Volcano House" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
@@ -262,15 +263,16 @@ window.TRIP = {
         { t: "12:04 更新", s: "uekahuna", x: "12:04 直播还没开喷，北火口一阵强一阵弱。HVO 早上 9:22 说今天或明天最可能。下午的原则：一直待在离火山口 15 分钟以内，不出公园（出去再进要排入口的队，一开喷入口就堵），每 10 分钟看一次直播" },
         { t: "1:30 PM 更新", s: "uekahuna", x: "13:29 西南火口又回到持续低喷泉加溢流，估计 2–4 点之间正式开喷。下午不去 Steam Vents 了，车别挪：已经在 Uēkahuna 或 Kīlauea Overlook 停好车的，就原地等，轮流在车里休息；还没停车的，先开到 Kīlauea Military Camp 上厕所，再去 Uēkahuna 占位。上厕所分批走路去（到 KMC 单程约 20 分钟），车和至少 2 个人一直留在观景位" },
         { t: "备选", s: "steamvents", x: "Uēkahuna 停不进、风向变了或者园方临时封闭，就退到 Steam Vents 停车，走平路到 Steaming Bluff 看。这里没有厕所", opt: true },
-        { t: "约 4:00 PM", s: "uekahuna", x: "决定点：开喷了就去 Uēkahuna / Kīlauea Overlook，或者留在 Steaming Bluff 看。还没喷就按下面的晚饭和看夜光走；大家都累了也可以现在回 Hilo（但天黑后再进园要排队、停车场会满，路上按 1 小时以上算）" },
-        { t: "开喷后", s: "uekahuna", x: "一直待到天黑：白天看喷泉和羽流，5:45 以后看夜里的火光。一次喷发只有 6–12 小时，中午开喷的话天黑前可能就停了，白天看到就算看到，别只等晚上" },
-        { t: "5:00 PM", s: "therim", x: "晚饭 The Rim（Volcano House，窗外就是火山口；晚市 5–8:30，必须订位）：电话 (808) 930-6910 或官网在线订。订不到就去 Volcano 村的 Kīlauea Lodge。5 点前就开喷的话，可以照常去 The Rim 边吃边看，也可以留一个人守着观景位，把饭打包带过去" },
+        { t: "3:15 PM 分头", s: "uekahuna", x: "15:09 活动变弱，下午开喷可能变小，今晚到明天最可能。不回 Hilo，分头行动：4–5 个人留在 Uēkahuna 观景位继续看（带水、零食、外套雨具，要上厕所的先让车顺路放到 KMC）；司机带 1–2 人开车出园加油、买晚饭。约好 4:45 在 Uēkahuna 碰头，信号不好也知道去哪找人" },
+        { t: "约 3:30 PM", s: "volcanostore", x: "Volcano Store 加油（5 AM–6:30 PM，贵一点，没厕所）。隔壁 Lanikai Brewing 打包 7 人晚饭（厨房开到 8:30，披萨等，可以顺便上厕所）；或者先打电话 (808) 967-8526 给 Lava Rock Cafe 订外带。门票凭证放仪表盘上，再进园出示" },
+        { t: "约 4:30 PM", s: "uekahuna", x: "车回来：Uēkahuna 有位就停，没位就停 KMC 或 Kīlauea Overlook，走过去会合。车不在时开喷了也不怕，人已经在最好的观景位上" },
+        { t: "5:00 PM", s: "uekahuna", x: "在观景位或车里吃打包的晚饭，车位不用挪。The Rim 订了的话打电话取消。（原计划：The Rim（Volcano House，窗外就是火山口；晚市 5–8:30，必须订位）：电话 (808) 930-6910 或官网在线订。订不到就去 Volcano 村的 Kīlauea Lodge。5 点前就开喷的话，可以照常去 The Rim 边吃边看，也可以留一个人守着观景位，把饭打包带过去" },
         { t: "5:45–7:00 PM", s: "uekahuna", x: "Kīlauea Overlook / Uēkahuna 看日落和火山口夜光；开喷后停车场很快满，提前占好位置；满了就停 Uēkahuna Bluff 那边的停车场，或者停 Volcano House / Kīlauea Military Camp 走过去。公园提醒 5–9 点 Kīlauea Overlook 一带车会排满 Crater Rim Drive，早点到。Keanakākoʻi 和老 Crater Rim Drive 一带因为火山活动封闭了，别去。已经开喷就多待，看完再走" },
         { t: "夜里", s: "uekahuna", x: "夜里的规则：10 点前开喷就去。半夜才开喷：收到 USGS 通知的人看一眼摄像头，还在喷就叫大家 4:30 起床出发，天亮前到（天黑最好看，也比熬夜轻松）。有的喷发不到 6 小时就停，别等到天亮以后。油箱保持半箱以上，夜里换没累着的人开车", opt: true },
-        { t: "约 8:00 PM", s: "hilo_stay", x: "回 Hilo，换没累着的人开车" }
+        { t: "约 7:30 PM", s: "hilo_stay", x: "到 7:30 还没开喷就回 Hilo（油已经加满），换没累着的人开车。火锅挪到明天" }
       ],
       tips: ["开喷预案：这天本来就在园里，最理想。正在喷或快喷了，就在园里多待、天黑后看红光，Punaluʻu 和熔岩洞砍掉。下风方向的观景点可能临时关闭，按园方指示走。", "只想看看火山口、不执着于看喷发，就按原计划走，不用改。", "Chain of Craters 公路下到海边往返约 2 小时，这天排不下了。", "熔岩洞改成 Kazumura：原来的 Kula Kai 在 Ocean View，从公园过去再回 Hilo 要多开约 4 小时。Kula Kai 留作备选。"],
-      route: [["hilo_stay", "kvc", "uekahuna", "therim", "uekahuna", "hilo_stay"]] },
+      route: [["hilo_stay", "kvc", "uekahuna", "volcanostore", "uekahuna", "hilo_stay"]] },
 
     { id: "d6", date: "12/10", dow: "周四", island: "big", title: "Hilo 轻松日 + 火山待命", sub: "白天 Akaka Falls 和 poke，下午休息；傍晚开喷就去，没喷就在家吃火锅",
       items: [
@@ -337,6 +339,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/9 15:09 活动变弱，今晚到明天最可能开喷。不回 Hilo：大部分人留在 Uēkahuna 看，车出园加油、打包晚饭，4:45 碰头，在观景位吃晚饭看夜光，7:30 还没喷就回 Hilo，火锅挪到明天。", day: "d5" },
       { x: "12/9 13:29 西南火口又持续低喷，估计 2–4 点开喷：不去 Steam Vents 了，在 Uēkahuna 原地等着，上厕所分批走路去，Steam Vents / Steaming Bluff 改成备选。", day: "d5" },
       { x: "12/9 12:04 直播还没开喷。下午改成：在公园里轻松逛 Steam Vents / Steaming Bluff，2 点后去 Volcano House 休息，4 点看情况决定去观景点、吃晚饭看夜光，还是早点回 Hilo。不出公园、不去酒庄。", day: "d5" },
       { x: "12/9 10:25 直播：北火口变成持续低喷泉，按第 54 次的节奏可能一两个小时内开喷。今天改成马上出发、直奔火山口占位置，午饭车里吃或 The Rim 午市，Chain of Craters 不去，一直待到天黑。", day: "d5" },
