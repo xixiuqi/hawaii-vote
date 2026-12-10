@@ -291,38 +291,35 @@ window.TRIP = {
       tips: ["开喷预案：白天开喷就把 Hilo 这些地方都扔掉，直接去公园，在园里待到天黑。", "为什么改：HVO 12/4 的预报最可能在 12/9–12/10 开喷，喷泉一般不到 12 小时，夜里看最震撼。所以这天晚上留给火山，Mauna Kea 星空挪到 12/11 从 Kona 回来的路上。", "开喷的时候停车场会满、路上会堵，早点到；按园方指示走，下风方向的观景点可能临时关闭，会落火山渣和细玻璃丝。二氧化硫高的时候，有哮喘等呼吸道问题的人少待。"],
       route: [["hilo_stay", "akaka", "suisan", "hilo_stay"]] },
 
-    { id: "d7", date: "12/11", dow: "周五", island: "big", title: "火山待命日 + Mauna Kea 星空", sub: "最可能开喷的日子：不出远门，白天在 Hilo 慢慢逛，傍晚看情况去火山或上 Mauna Kea",
+    { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Punaluʻu 黑沙滩 + 路过火山（待命）", sub: "开喷概率约 25%：走火山公园这条线去黑沙滩看海龟，来回两次经过公园，一触发就留下",
       items: [
-        { t: "上午", s: "hilo_stay", x: "睡到自然醒。12/10–11 是最可能开喷的两天，这天不出远门，离公园 45 分钟待命" },
-        { t: "白天", s: "hilotown", x: "Hilo 轻松逛：Liliʻuokalani 日式公园、海边、买伴手礼；随时刷 USGS 摄像头" },
-        { t: "白天开喷", s: "uekahuna", x: "白天一开喷就直接去火山公园，待到天黑看夜里的喷泉", opt: true },
-        { t: "约 4:15 PM", s: "hilo_stay", x: "傍晚二选一：正在喷 → 去火山公园（45 分钟）；没喷 → 上 Mauna Kea 游客中心看日落和星星（约 1 小时）" },
-        { t: "约 5:45 PM", s: "mkvis", x: "Mauna Kea 游客中心日落、天黑后看星星（浦妮推荐）；只到游客中心，不上山顶。游客中心每天 9–9 点，免费；12 月常因结冰、大风临时封路，出发前打天气热线 (808) 935-6268" },
-        { t: "约 8:00 PM", s: "hilo_stay", x: "回 Hilo 休息" }
+        { t: "出发前", s: "hilo_stay", x: "看 HVO 和直播：正在喷就直接去公园待着，Punaluʻu 不去了。也看一眼风向：开喷时火山渣、火山灰往南飘，11 号公路以前因此封过路，在 Punaluʻu 可能被挡在封路的另一边" },
+        { t: "9:30 AM", s: "hilo_stay", x: "出发。路过 KTA Puainako（11 号公路边，5:30 开门）买 7 份便当和水，中午在海边野餐" },
+        { t: "约 10:30 AM", s: "uekahuna", x: "进公园（12/9 买的 $30 门票 7 天有效，带好凭证）。平静就只在 Uēkahuna 看 15 分钟，有动静就多待", opt: true },
+        { t: "约 12:00–1:15 PM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟、野餐。离海龟 3 米以上，黑沙不能带走。一有出发信号就马上往回开" },
+        { t: "约 2:00 PM", s: "kvc", x: "回程再经过公园：一触发就留下，按停车顺序找位置。没动静的话，想下车就去 Steam Vents / Steaming Bluff 走 15 分钟（12/9 没去成），不想就直接回家" },
+        { t: "约 3:30–4:00 PM", s: "hilo_stay", x: "回 Hilo 休息。Mauna Kea 游客中心的星空夜不单独跑了，改成 12/12 回程路上停一下" },
+        { t: "晚上", s: "uekahuna", x: "老规矩：9:30 前有出发信号，想去的人去；更晚的看直播，还在喷就 4:30 起床", opt: true }
       ],
-      tips: ["开喷预案：这天离公园最远。早上出发前看一眼 HVO：正在喷或快喷了，就先去火山公园，Kona 南边挪到 12/13 去机场的路上；Mauna Kea 能顺上就顺，顺不上就算了。", "Mauna Kea 游客中心海拔约 2,800 米（9,200 英尺），普通租车走普通路就能开到；只到游客中心，不上山顶：山顶要四驱、必须是老司机，租车合同也不允许。到了先歇 30 分钟，头疼恶心就早点下山；多喝水。刚浮潜完、又是高海拔，下水组注意别太累。", "晴天晚上约 6–10 点有免费公众观星，天气不好会临时取消，当天上午看一次状态。天黑后只有 0–5 °C，带厚外套。", "Two Step 没有救生员，进出水注意脚下的熔岩台阶；自带或在 Kona 租面镜脚蹼。Puʻuhonua 有洗手间，没有淋浴，带毛巾和干衣服。"],
-      optRoute: [["hilo_stay", "kvc", "hilo_stay"]],
-      route: [["hilo_stay", "mkvis", "hilo_stay"]] },
+      tips: ["出发信号：HVO 发「58 号开始」通知、倾斜仪急降，或者直播里看到竖直的高喷泉。低喷泉不算。", "Hilo → 公园约 1 小时，公园 → Punaluʻu 约 45 分钟。整天开车约 4 小时，下午早点回家歇着，第二天是长的一天。"],
+      route: [["hilo_stay", "kvc", "punaluu", "kvc", "hilo_stay"]] },
 
-    { id: "d8", date: "12/12", dow: "周六", island: "big", title: "Kona 南边 + 魔鬼鱼夜潜", sub: "Kona 南边的浮潜、Puʻuhonua、咖啡园挪到这天，傍晚看魔鬼鱼",
+    { id: "d8", date: "12/12", dow: "周六", island: "big", title: "Kona 一日 + 魔鬼鱼", sub: "睡到自然醒，9:30 走 Saddle Road 去 Kona：BerryBird、Super J's、Puʻuhonua、Broke Da Mouth，傍晚看魔鬼鱼",
       items: [
-        { t: "7:45 AM", s: "hilo_stay", x: "走南线（经过火山公园，比 Saddle Road 多约 20 分钟）去 Kona 南边；路过公园顺便看一眼火山" },
-        { t: "9:30–10:00 AM", s: "punaluu", x: "Punaluʻu 黑沙滩看海龟（从 12/9 挪过来，就在南线路上），离海龟 3 米以上" },
-        { t: "约 11:30 AM–12:15 PM", s: "puho", x: "全体：Puʻuhonua o Hōnaunau 国家历史公园走一圈。晚上要坐魔鬼鱼船的人不下 Two Step（一天两次下水加夜路太累）" },
-        { t: "12:30 PM", s: "superj", x: "午饭 Kaʻaloa's Super J's：laulau、kalua pig（周六 10–3）" },
-        { t: "", s: "greenwell", x: "可选：Greenwell Farms 咖啡园（这天太满，默认不去，BerryBird 喝咖啡就行）", opt: true },
-        { t: "约 1:45 PM", s: "aliigardens", x: "BerryBird Coffee（2:30 关门）+ Aliʻi Gardens 市集" },
-        { t: "下午", s: "kona", x: "Kona 镇海边歇一下，下水组休息" },
-        { t: "4:00 PM", s: "brokedamouth", x: "早晚饭 Broke Da Mouth Grindz（4 点开门）。下水组别吃太饱" },
-        { t: "5:15 PM", s: "manta", x: "陆地组把下水组送到 Honokōhau 港，5:30 签到看魔鬼鱼" },
-        { t: "5:45 PM", s: "kona", x: "陆地组：回 Kona 镇海边看日落" },
-        { t: "约 8:00 PM", s: "manta", x: "陆地组回港口接下水组" },
-        { t: "约 10:15 PM", s: "hilo_stay", x: "走 Saddle Road 回 Hilo，一定让没下水的人开车" }
+        { t: "8:30–9:15 AM", s: "hilotown", x: "可选：Hilo 周六农夫市集（周六是大集），买水果", opt: true },
+        { t: "9:30 AM", s: "hilo_stay", x: "走 Saddle Road 去 Kona（约 1 小时 45 分）。早上开喷就先去公园，最晚 11:30 离开，沿 11 号公路去 Kona，路上正好经过 Puʻuhonua 和 Super J's" },
+        { t: "约 11:15 AM", s: "aliigardens", x: "BerryBird Coffee（2:30 关门）+ Aliʻi Gardens 市集" },
+        { t: "约 12:15 PM", s: "superj", x: "午饭 Kaʻaloa's Super J's：laulau、kalua pig（周六 10–3，周日不开，只能今天吃）" },
+        { t: "约 1:00–2:15 PM", s: "puho", x: "Puʻuhonua o Hōnaunau 走一圈（门票按车算，只收卡）。不下魔鬼鱼的人可以去旁边 Two Step 浮潜；晚上下水的人只看不下" },
+        { t: "约 3:00 PM", s: "konafm", x: "Kona 镇：农夫市集（开到 4 点）、海边步道。下水组休息" },
+        { t: "4:00 PM", s: "brokedamouth", x: "早晚饭 Broke Da Mouth（周六 4–7:30，4 点一开门就去）。下水组别吃太饱" },
+        { t: "5:15 PM", s: "manta", x: "陆地组把下水组送到 Honokōhau 港，5:30 签到。陆地组去 Kona 镇看日落，约 8 点回港口接人" },
+        { t: "约 8:30 PM", s: "hilo_stay", x: "回 Hilo，让没下水的人开。如果是浮潜：走 Saddle Road，在 Mauna Kea 路口的 Puʻu Huluhulu 停车场停 15 分钟看星星（海拔约 2,000 米，带厚外套），约 10:15 到家。如果有人背气瓶潜水：不能走 Saddle Road（潜水后短时间内上高海拔有减压病风险），也不看星星，见下面的提示" }
       ],
-      tips: ["开喷预案：魔鬼鱼 12/10 下午 3 点后就不能免费取消，这天不改去 Kona。上午开喷就先去公园（45 分钟），看完从公园沿 11 号公路去 Kona（约 2.5 小时），11:30 前离开公园，傍晚 5:15 前到港口来得及；农夫市集不去了。", "下水组：袁新蕊、sierra、Shiyi；陆地组：丹丹、Jie bao、刘钰晔，负责开车送和接。", "魔鬼鱼要提前订，订的时候说清楚几个人下水。开船前两个工作日下午 3 点后取消要付全款：12/12 周六的团，截止是 12/10 周四 3 PM。"],
-      warn: ["晚上从 Kona 开回 Hilo 约 2 小时，Saddle Road 全程天黑、山上有雾。下水的人会累，让陆地组的人开车。"],
-      optRoute: [["hilo_stay", "kvc", "kona"]],
-      route: [["hilo_stay", "kvc", "punaluu", "puho", "superj", "aliigardens", "manta", "hilo_stay"]] },
+      tips: ["⚠ 先确认魔鬼鱼是浮潜还是背气瓶潜水。背气瓶的话，潜水后 12–18 小时内别上高海拔：回 Hilo 的三条路都要翻山（Saddle 约 2,000 米、南线过火山约 1,200 米、北线过 Waimea 约 800 米），最稳妥是这一晚住 Kona。浮潜就没这个问题。", "魔鬼鱼免费取消的截止时间是 12/10 周四下午 3 点。人数要变的话，在这之前改。", "早上开喷的话，先去公园，11:30 前离开，沿 11 号公路去 Kona（约 2.5 小时），5:15 前到港口来得及；BerryBird 和农夫市集就不去了。"],
+      warn: ["晚上开回 Hilo 约 2 小时，山路天黑，Saddle Road 上可能起雾。下水的人会累，让陆地组开车。"],
+      optRoute: [["hilo_stay", "kvc", "puho", "manta"]],
+      route: [["hilo_stay", "aliigardens", "superj", "puho", "konafm", "brokedamouth", "manta", "hilo_stay"]] },
 
     { id: "d9", date: "12/13", dow: "周日", island: "big", title: "Kahaluʻu 海龟 + 返程", sub: "8 点退房去 Kona，Kahaluʻu 看海龟，镇上午饭、逛逛，再去机场",
       items: [
@@ -334,7 +331,7 @@ window.TRIP = {
         { t: "3:15–3:30 PM", fixed: true, s: "koaap", x: "到机场还车（不要卡 4:30 的预约时间）" },
         { t: "4:47 PM", fixed: true, s: "koaap", x: "AS404 起飞，11:59 PM 到 SFO" }
       ],
-      tips: ["开喷预案：最好的后手。正在喷或刚喷过，8 点从 Hilo 出发走南边：8:45 起在火山公园，最晚 11:30 离开，沿 11 号公路直奔 Kona 机场（约 2 小时 20 分），Kahaluʻu 和 Tante's 都取消，3:15 前还车。", "行李整天在车里：放后备箱、盖好，停车时车里别留贵重东西。", "咖啡园和 Puʻuhonua 已经挪到 12/11，这天只开车去机场。"],
+      tips: ["开喷预案：最好的后手。正在喷或刚喷过，8 点从 Hilo 出发走南边：8:45 起在火山公园，最晚 11:30 离开，沿 11 号公路直奔 Kona 机场（约 2 小时 20 分），Kahaluʻu 和 Tante's 都取消，3:15 前还车。", "行李整天在车里：放后备箱、盖好，停车时车里别留贵重东西。", "Puʻuhonua 和 Super J\u2019s 在 12/12（Super J\u2019s 周日不开）。"],
       optRoute: [["hilo_stay", "kvc", "kahaluu"]],
       route: [["hilo_stay", "kahaluu", "kona", "koaap"]],
       flight: { from: "koaap", to: "SFO", label: "AS404 · 4:47–11:59 PM" } }
@@ -344,6 +341,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/10 重排后三天：12/11 走火山公园这条线去 Punaluʻu 黑沙滩（开喷就留在公园）；12/12 睡到 9:30 再走 Saddle Road 去 Kona，BerryBird、Super J\u2019s、Puʻuhonua、Broke Da Mouth、魔鬼鱼，回程停下看星星，取代单独跑 Mauna Kea；12/13 不变。要先确认魔鬼鱼是浮潜还是背气瓶潜水。", day: "d8" },
       { x: "12/10 7:40 火口很平静，倾斜仪没泄压，58 号是推迟了，没有取消。今天改成看到真开喷（HVO 通知、倾斜仪急降、直播里的高喷泉）再出发，低喷泉不算。上午 Akaka 和 Suisan，下午休息，没喷就吃火锅。", day: "d6" },
       { x: "12/9 15:15 改成先看油表：续航 50 英里以上就不出园，回 Hilo 时在 Keaʻau Shell 加；不够就 7 个人一起出园加油、在 Volcano 村早吃晚饭，4:45 前回来。不分头。", day: "d5" },
       { x: "12/9 15:09 活动变弱，今晚到明天最可能开喷。不回 Hilo：大部分人留在 Uēkahuna 看，车出园加油、打包晚饭，4:45 碰头，在观景位吃晚饭看夜光，7:30 还没喷就回 Hilo，火锅挪到明天。", day: "d5" },
