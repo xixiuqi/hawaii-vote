@@ -168,7 +168,7 @@ window.TRIP = {
     puho: { name: "Puʻuhonua o Hōnaunau + Two Step", island: "big", type: "sight", ll: [19.42194, -155.91028], wiki: "Puʻuhonua o Hōnaunau National Historical Park",
       desc: "国家历史公园，旁边就是 Two Step 浮潜点。12/13 去机场路上走一圈；想浮潜的 12/12 下午可选。", links: [["NPS 介绍", "https://www.nps.gov/places/puuhonuaohonaunau.htm"]],
       maps: "Puuhonua o Honaunau National Historical Park" },
-    manta: { name: "Iruka 魔鬼鱼夜潜", en: "Honokōhau Harbor", island: "big", type: "sight", ll: [19.67139, -156.02639], wiki: "Manta ray night dive",
+    manta: { name: "Iruka 魔鬼鱼夜间浮潜", en: "Honokōhau Harbor", island: "big", type: "sight", ll: [19.67139, -156.02639], wiki: "Manta ray night dive",
       desc: "可选，跟冲浪一样：想下水的去浮潜，不想下水的可以买 ride-along 上船看，或者在 Kona 等。Honokōhau 港集合，10–1 月 5:30 PM 签到，全程 2–2.5 小时，3 岁以上可参加；没看到魔鬼鱼可以免费再约一次。",
       price: "约 $125/人", links: [["Iruka 行程评价", "https://hawaiiactivities.com/en/hawaii/big_island/a/167715/reviews"]],
       maps: "Honokohau Harbor Kailua-Kona" },
@@ -323,9 +323,9 @@ window.TRIP = {
         { t: "约 1:45 PM", s: "kona", x: "回到 Kailua-Kona 海边：Kona Heaven Coffee（6 点关门）、海堤、沙滩，坐着吹风看海" },
         { t: "约 4:00 PM", s: "kona", x: "海边早点吃晚饭（Papa Kona、Kai Eats 不用订位），下水组别吃太饱" },
         { t: "5:15 PM", s: "manta", x: "魔鬼鱼：伤腿的人如果伤口有破口就别下海，可以问船家能不能只坐船跟着看。陆地组在海边看日落，约 8 点去港口接人" },
-        { t: "约 8:30 PM", s: "hilo_stay", x: "回 Hilo，让没下水的人开。浮潜就走 Saddle Road；有人背气瓶潜水就不能走 Saddle Road（潜水后上高海拔有减压病风险）" }
+        { t: "约 8:30 PM", s: "hilo_stay", x: "回 Hilo，走 Saddle Road（约 2 小时），让没下水的人开" }
       ],
-      tips: ["⚠ 先确认魔鬼鱼是浮潜还是背气瓶潜水。", "可选：最后一晚改住 Kona，省掉晚上 2 小时山路，也躲开潜水后翻山的问题。代价：当天早上退 Hilo 的房，行李在车里放一整天（海边和码头停车场有砸窗风险）；Hilo 那晚可能退不了钱；12/13 早上万一开喷，从 Kona 到公园 2.5 小时。"],
+      tips: ["已确认是浮潜（不背气瓶），晚上翻 Saddle Road 没问题。具体集合点以确认邮件为准。", "可选：最后一晚改住 Kona，省掉晚上 2 小时山路。代价：当天早上退 Hilo 的房，行李在车里放一整天（海边和码头停车场有砸窗风险）；Hilo 那晚可能退不了钱；12/13 早上万一开喷，从 Kona 到公园 2.5 小时。"],
       warn: ["晚上开回 Hilo 约 2 小时，山路天黑，Saddle Road 上可能起雾。"],
       route: [["hilo_stay", "suisan", "aliigardens", "kona", "manta", "hilo_stay"]] },
 
@@ -348,6 +348,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/11 确认魔鬼鱼是浮潜：Honokōhau 港 5:30 签到，回程照常走 Saddle Road。", day: "d8" },
       { x: "12/10 20:05 有人冲浪伤了腿，后面几天改成开车到点、少走路：12/11 在家火锅，下午开车看火山、The Rim 窗边晚饭、Kīlauea Overlook 夜光；12/12 不去 Akaka，下午回 Kona 海边；12/13 不去岩画，慢慢去机场。", day: "d7" },
       { x: "12/10 15:49 下午改成去 Kona 镇海边：海边咖啡、沿海堤逛，海边餐厅吃晚饭看日落，6:15 去 Mauna Kea 看星星。不去 Puʻuhonua 和 Broke Da Mouth。", day: "d6" },
       { x: "12/10 10:48 大家临时决定今天去 Kona：Super J's、Greenwell 咖啡园、Puʻuhonua、Broke Da Mouth，回程 Mauna Kea 看星星。南线（Kīlauea Iki、Kaʻū 咖啡园、Punaluʻu）挪到 12/11；Akaka、Suisan 挪到 12/12 上午。", day: "d6" },
