@@ -290,14 +290,14 @@ window.TRIP = {
         { t: "10:48 AM", s: "hilo_stay", x: "出发，走 Saddle Road（到 Greenwell 约 1 小时 56 分）。今天白天开喷约一成；晚上万一开喷，从 Kona 到公园约 2.5 小时，从 Mauna Kea 约 1 小时 40 分，一次喷 6–12 小时，来得及" },
         { t: "约 12:55 PM", s: "superj", x: "先吃午饭 Kaʻaloa's Super J's（在 Greenwell 南边 10 分钟；周四 10–3，好卖的会卖完）：laulau、kalua pig" },
         { t: "约 1:50–2:35 PM", s: "greenwell", x: "Greenwell Farms 咖啡园：免费导览随到随走（8:30–4:30），试喝随便喝" },
-        { t: "约 2:55–4:15 PM", s: "puho", x: "Puʻuhonua o Hōnaunau 走一圈（门票按车算，只收卡）" },
-        { t: "约 4:45 PM", s: "brokedamouth", x: "晚饭 Broke Da Mouth（周四晚市 4–7:30）：蒜香辣 furikake 炸鸡" },
-        { t: "约 5:50 PM", s: "kona", x: "Kona 镇海边看日落" },
-        { t: "约 7:40–8:20 PM", s: "mkvis", x: "回程走 Saddle Road，上 Mauna Kea 游客中心看星星（开到 9 点，海拔约 2,800 米，从 Saddle Road 拐上去约 15 分钟）。很冷，穿厚外套；头疼恶心就下山。起雾或封路就直接回家" },
-        { t: "约 9:20 PM", s: "hilo_stay", x: "回 Hilo" }
+        { t: "约 4:30 PM", s: "kona", x: "改了：不去 Puʻuhonua，去 Kailua-Kona 镇海边。Kona Heaven Coffee（海浪就拍在眼前，6 点关门）喝东西，沿海堤逛 Aliʻi Drive" },
+        { t: "约 5:15–6:15 PM", s: "kona", x: "海边吃晚饭看日落（约 5:50），不用订位的：Papa Kona（水上露台，每晚现场音乐）或 Kai Eats + Drinks；最经典的是 Kona Inn（Mai Tai，3–5 快乐时光，停车难）。Broke Da Mouth 不去了" },
+        { t: "6:15 PM", s: "kona", x: "出发走 Saddle Road 去 Mauna Kea（约 1 小时 45 分），游客中心 9 点关门" },
+        { t: "约 8:00–8:45 PM", s: "mkvis", x: "回程走 Saddle Road，上 Mauna Kea 游客中心看星星（开到 9 点，海拔约 2,800 米，从 Saddle Road 拐上去约 15 分钟）。很冷，穿厚外套；头疼恶心就下山。起雾或封路就直接回家" },
+        { t: "约 9:45 PM", s: "hilo_stay", x: "回 Hilo" }
       ],
       tips: ["BerryBird 今天顺不上（2:30 关门），挪到 12/12。", "Kīlauea Iki、Kaʻū 咖啡园、Punaluʻu 挪到 12/11。"],
-      route: [["hilo_stay", "superj", "greenwell", "puho", "brokedamouth", "kona", "mkvis", "hilo_stay"]] },
+      route: [["hilo_stay", "superj", "greenwell", "kona", "mkvis", "hilo_stay"]] },
 
     { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Kīlauea Iki 火山口底 + Kaʻū 咖啡园 + Punaluʻu 黑沙滩 + 火山夜光", sub: "最可能开喷的一天之一，整天在火山公园这条线上；晚上回 Hilo 吃火锅",
       items: [
@@ -348,6 +348,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/10 15:49 下午改成去 Kona 镇海边：海边咖啡、沿海堤逛，海边餐厅吃晚饭看日落，6:15 去 Mauna Kea 看星星。不去 Puʻuhonua 和 Broke Da Mouth。", day: "d6" },
       { x: "12/10 10:48 大家临时决定今天去 Kona：Super J's、Greenwell 咖啡园、Puʻuhonua、Broke Da Mouth，回程 Mauna Kea 看星星。南线（Kīlauea Iki、Kaʻū 咖啡园、Punaluʻu）挪到 12/11；Akaka、Suisan 挪到 12/12 上午。", day: "d6" },
       { x: "12/10 10:45 HVO 10:01 通报：窗口改成今天到 12/12，倾斜仪停在平台上，今天白天开喷约一成。加咖啡园：今天往南路上去 Kaʻū Coffee Mill，12/12 在 Kona 加 Greenwell Farms。", day: "d6" },
       { x: "12/10 10:42 不只守在公园：Kīlauea Iki 走完往南，Punaluʻu 黑沙滩（从 12/13 提前）、South Point 美国最南端看日落，晚上回火山口看夜光。12/13 改回 Saddle Road，加 Waikoloa 岩画。", day: "d6" },
