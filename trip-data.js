@@ -44,6 +44,8 @@ window.TRIP = {
     hapuna: { name: "Hāpuna Beach", island: "big", type: "sight", ll: [19.9934, -155.8255], desc: "大岛最有名的白沙滩：有救生员、厕所、淋浴、凉亭，停车场到沙滩是短路。7:00–7:30 PM；非居民 $5/人 + 停车 $10/车，只收卡。", price: "$5/人 + $10/车", maps: "Hapuna Beach State Recreation Area" },
     kuabay: { name: "Kua Bay（Maniniʻōwali）", island: "big", type: "sight", ll: [19.8130, -156.0090], desc: "机场北边 10 分钟的白沙小海湾，水特别蓝。8:00–6:30，7 点锁门；2026 年起收入园和停车费，只收卡。停车场砸窗多，别留东西。", price: "约 $5/人 + $10/车", maps: "Kua Bay Maniniowali Beach" },
     magicsands: { name: "Magic Sands（Laʻaloa）海滩", island: "big", type: "sight", ll: [19.5960, -155.9720], desc: "Aliʻi Drive 边的小沙滩，看冲浪、晒太阳，旁边就是 Magics Beach Grill。", price: "免费", maps: "Magic Sands Beach Park Kona" },
+    imiloa: { name: "ʻImiloa 天文中心", island: "big", type: "sight", ll: [19.7011173, -155.0886773], desc: "UH Hilo 旁边的天文和夏威夷文化博物馆，有天象厅，全程无障碍，有咖啡厅。周二到周日 9–4:30，收门票。", price: "收门票", maps: "Imiloa Astronomy Center Hilo" },
+    puuhuluhulu: { name: "Puʻu Huluhulu 停车场（Saddle Road × Mauna Kea 路口）", island: "big", type: "sight", ll: [19.6885749, -155.4666857], desc: "Saddle Road 和 Mauna Kea Access Road 路口的停车场，下车就能 360° 看 Mauna Loa 和 Mauna Kea。旁边小火山锥有步道（伤腿的人别爬）。", price: "免费", maps: "Puu Huluhulu parking Saddle Road" },
     therim: { name: "The Rim（Volcano House）", island: "big", type: "food", ll: [19.42856, -155.25837], desc: "公园里 Volcano House 酒店的餐厅，窗外就是火山口，天黑后边吃边看红光或喷泉。晚市 5–8:30，必须订位：(808) 930-6910。", price: "$20–60/人", maps: "The Rim Volcano House" },
     costco: { name: "Costco Kahului", island: "maui", type: "shop", ll: [20.88766, -156.44817],
       desc: "12/5 午饭后采购，补早餐、饮料和山上要带的干粮。", maps: "Costco Kahului 540 Haleakala Hwy" },
@@ -303,21 +305,20 @@ window.TRIP = {
       tips: ["BerryBird 今天顺不上（2:30 关门），挪到 12/12。", "Kīlauea Iki、Kaʻū 咖啡园、Punaluʻu 挪到 12/11。"],
       route: [["hilo_stay", "superj", "greenwell", "kona", "mkvis", "hilo_stay"]] },
 
-    { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Hilo（彩虹瀑布）+ 火山公园开车线：Chain of Craters 海崖日落、夜光、The Rim 晚饭", sub: "按攻略图：Hilo 一圈 + 火山公园能开车到的点，全程不走步道",
+    { id: "d7", date: "12/11", dow: "周五", island: "big", title: "Hilo + ʻImiloa 天文中心 + Mauna Kea 日落和星星", sub: "按攻略图：Hilo 一圈 + 火山公园能开车到的点，全程不走步道",
       items: [
         { t: "早上", s: "hiloucare", x: "伤腿的人：不能着地、肿得厉害就去 Hilo Urgent Care（先打 (808) 969-3051）。有破口别下海" },
         { t: "约 12:00 PM", s: "hilo_stay", x: "在家吃火锅" },
         { t: "约 1:30 PM", s: "rainbow", x: "Rainbow Falls：停车场走几步就是观景台" },
         { t: "约 2:00 PM", s: "liliu", x: "Liliʻuokalani 日式公园 + 椰子岛（平地，Hilo 湾）", opt: true },
-        { t: "约 2:30 PM", s: "kvc", x: "开去火山公园（约 1 小时）。Akaka 不去，台阶多" },
-        { t: "约 3:30 PM", s: "kiki", x: "Kīlauea Iki 观景台：车边几步看整个火山口" },
-        { t: "约 3:45–6:00 PM", s: "holei", x: "Chain of Craters Road 开车兜风下到海边，路上在 Pauahi、Kealakomo 等观景点下车看看；路尽头熔岩海崖看日落（约 5:50），尽头有厕所。沿路没信号" },
-        { t: "约 6:45 PM", s: "uekahuna", x: "Kīlauea Overlook 看火山口夜光（铺装路，下车几步；也可以车里看）。正在喷就多待" },
-        { t: "约 7:15 PM", s: "therim", x: "The Rim 晚饭（开到 8:30），要窗边位子。先打 (808) 930-6910 订 7 人" },
-        { t: "约 9:00 PM", s: "hilo_stay", x: "回 Hilo。半夜开喷：看直播，还在喷就 4:30 起床" }
+        { t: "约 2:30–4:00 PM", s: "imiloa", x: "下午改成 Mauna Kea 线：先去 ʻImiloa 天文中心（4:30 关门），天象厅和展览，全程无障碍，看星星前先长点知识" },
+        { t: "约 4:15 PM", s: "puuhuluhulu", x: "走 Saddle Road 上山，在 Puʻu Huluhulu 路口停车场下车看 Mauna Loa 和 Mauna Kea（几分钟）" },
+        { t: "约 5:15 PM", s: "mkvis", x: "Mauna Kea 游客中心（9–9）：先在车边适应 30 分钟，5:50 看日落，6:45 后星星出来。很冷，穿厚外套；带晚饭和水上山。头疼恶心就下山" },
+        { t: "约 7:30 PM", s: "hilo_stay", x: "下山回 Hilo（约 1 小时）。火山公园和 The Rim 今天不去了；开喷了就从山上直接开过去（约 1 小时 40 分）" },
+        { t: "晚上", s: "hilo_stay", x: "半夜开喷：看直播，还在喷就 4:30 起床" }
       ],
       tips: ["随时开喷就直接去 Kīlauea Overlook / Uēkahuna。", "12/9 的公园门票 7 天有效，带好凭证。"],
-      route: [["hilo_stay", "rainbow", "liliu", "kiki", "holei", "uekahuna", "therim", "hilo_stay"]] },
+      route: [["hilo_stay", "rainbow", "imiloa", "puuhuluhulu", "mkvis", "hilo_stay"]] },
 
     { id: "d8", date: "12/12", dow: "周六", island: "big", title: "火山线南下去 Kona：公园 → Punaluʻu 黑沙滩 → 美国最南端 → Kona 海边 → 魔鬼鱼", sub: "按攻略图第二天反着走，一路开到 Kona，傍晚魔鬼鱼浮潜",
       items: [
@@ -356,6 +357,7 @@ window.TRIP = {
     version: "2026-12-05",
     by: "组织者：火山夜景和 Mauna Kea 对调（12/4）、开喷预案（11/28）、茂宜改动（11/9）；下面也保留第 1 轮取舍的改动",
     items: [
+      { x: "12/11 14:10 今天下午改去 Mauna Kea：ʻImiloa 天文中心 → Puʻu Huluhulu → 游客中心看日落和星星；火山公园、Chain of Craters 和 The Rim 今天不去。", day: "d7" },
       { x: "12/11 11:29 按大家发的攻略图重排最后三天：12/11 Hilo 彩虹瀑布 + 火山公园开车线（Chain of Craters 海崖日落、夜光、The Rim）；12/12 从公园往南经 Punaluʻu、South Point 开到 Kona，海边玩，傍晚魔鬼鱼；12/13 Mauna Kea + Hāpuna 白沙滩再去机场。都照顾腿伤，不走步道。", day: "d7" },
       { x: "12/11 确认魔鬼鱼是浮潜：Honokōhau 港 5:30 签到，回程照常走 Saddle Road。", day: "d8" },
       { x: "12/10 20:05 有人冲浪伤了腿，后面几天改成开车到点、少走路：12/11 在家火锅，下午开车看火山、The Rim 窗边晚饭、Kīlauea Overlook 夜光；12/12 不去 Akaka，下午回 Kona 海边；12/13 不去岩画，慢慢去机场。", day: "d7" },
